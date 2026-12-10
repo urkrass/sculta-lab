@@ -6,7 +6,7 @@ const pending = new Map();
 
 function getWorker() {
   if (worker) return worker;
-  worker = new Worker(new URL("./playground-worker.mjs", import.meta.url), {type: "module"});
+  worker = new Worker(new URL("./playground-worker.mjs?v=20261210", import.meta.url), {type: "module"});
   worker.addEventListener("message", ({data: result}) => {
     const job = pending.get(result.id);
     if (!job) return;

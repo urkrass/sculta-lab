@@ -1,4 +1,4 @@
-import { catalog } from './catalog.mjs';
+import { catalog } from './catalog.mjs?v=20261210';
 import { createViewer } from './viewer.mjs';
 
 const dom = Object.fromEntries([
@@ -270,7 +270,7 @@ async function drawPlayground(item, expected) {
   dom.performance.textContent = 'Starting Sculta WASM…';
   stageMessage('Starting Sculta WASM…');
   try {
-    wasm ??= await import('./lab/playground.mjs');
+    wasm ??= await import('./lab/playground.mjs?v=20261210');
     if (expected !== selection) return;
     const fields = wasm.controls[item.id];
     const params = Object.fromEntries(fields.map(field => [field.key, field.value]));
