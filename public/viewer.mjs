@@ -50,8 +50,6 @@ export function createViewer(container) {
   const camera = new THREE.PerspectiveCamera(34, 1, .02, 70);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true;
-  controls.minDistance = 1.35;
-  controls.maxDistance = 15;
   const room = new RoomEnvironment();
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(room, .025).texture;
@@ -66,7 +64,6 @@ export function createViewer(container) {
   rim.position.set(-4, 3, -3);
   scene.add(key, rim);
   const grid = floorGrid();
-  grid.scale.setScalar(.81);
   scene.add(grid);
   const holder = new THREE.Group();
   scene.add(holder);
@@ -79,24 +76,59 @@ export function createViewer(container) {
   let motionOrigin = 0;
   let animatedGears = [];
   let pose = 'oblique';
-  let depthLimits = [-1, 1];
+  const halfSize = new THREE.Vector3();
   let loadNumber = 0;
   let lastFrame = performance.now();
 
-  function resetView() {
-    controls.target.set(0, -.02, 0);
-    const distance = camera.aspect < .8 ? 6.5 : 5.2;
-    const vector = pose === 'front' ? [.38, .13, 1] : [.74, .47, 1];
-    camera.position.set(...vector).normalize().multiplyScalar(distance);
+  function fitDistance(direction) {
+    const right = new THREE.Vector3().crossVectors(camera.up, direction).normalize();
+    const up = new THREE.Vector3().crossVectors(direction, right);
+    const vertical = .84 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    const horizontal = vertical * camera.aspect;
+    const corner = new THREE.Vector3();
+    let distance = camera.near;
+    // Fit every corner at its own depth so tall and wide models use the viewport.
+    for (const x of [-halfSize.x, halfSize.x]) {
+      for (const y of [-halfSize.y, halfSize.y]) {
+        for (const z of [-halfSize.z, halfSize.z]) {
+          corner.set(x, y, z);
+          const offset = Math.max(
+            Math.abs(corner.dot(right)) / horizontal,
+            Math.abs(corner.dot(up)) / vertical
+          );
+          distance = Math.max(distance, corner.dot(direction) + offset);
+        }
+      }
+    }
+    return distance;
+  }
+
+  function positionCamera(direction, zoom = 1) {
+    const distance = fitDistance(direction);
+    controls.minDistance = Math.max(camera.near * 3, distance * .08);
+    controls.maxDistance = distance * 4;
+    camera.position.copy(controls.target).addScaledVector(direction, distance * zoom);
     controls.update();
+  }
+
+  function resetView() {
+    if (!model) return;
+    controls.target.set(0, 0, 0);
+    const direction = pose === 'front' ? [.38, .13, 1] : [.74, .47, 1];
+    positionCamera(new THREE.Vector3(...direction).normalize());
   }
 
   new ResizeObserver(() => {
     const { clientWidth, clientHeight } = container;
     if (!clientWidth || !clientHeight) return;
+    const direction = camera.position.clone().sub(controls.target);
+    const distance = direction.length();
+    direction.normalize();
+    const zoom = model ? distance / fitDistance(direction) : 1;
     camera.aspect = clientWidth / clientHeight;
     camera.updateProjectionMatrix();
     renderer.setSize(clientWidth, clientHeight, false);
+    if (model) positionCamera(direction, zoom);
   }).observe(container);
 
   function clear() {
@@ -123,7 +155,7 @@ export function createViewer(container) {
       const pivot = new THREE.Group();
       pivot.position.set(x, 0, 0);
       part.parent.add(pivot);
-      model.updateMatrixWorld(true);
+      model.updateWorldMatrix(true, true);
       pivot.attach(part);
       animatedGears.push({ pivot, turnRatio });
     }
@@ -153,11 +185,14 @@ export function createViewer(container) {
     holder.add(model);
     if (options.gears) prepGearAnimation();
     const bounds = new THREE.Box3();
-    model.updateMatrixWorld(true);
-    model.traverse(child => {
-      if (!child.isMesh || !child.visible) return;
-      child.geometry.computeBoundingBox();
-      bounds.union(child.geometry.boundingBox.clone().applyMatrix4(child.matrixWorld));
+    const partBounds = new THREE.Box3();
+    // Refresh the holder too, otherwise the next specimen inherits stale framing.
+    model.updateWorldMatrix(true, true);
+    model.traverseVisible(child => {
+      if (!child.isMesh) return;
+      const shape = child.isSkinnedMesh || child.isInstancedMesh ? child : child.geometry;
+      if (!shape.boundingBox) shape.computeBoundingBox();
+      bounds.union(partBounds.copy(shape.boundingBox).applyMatrix4(child.matrixWorld));
     });
     if (bounds.isEmpty()) {
       clear();
@@ -168,8 +203,9 @@ export function createViewer(container) {
     const scale = 2.5 / Math.max(size.x, size.y, size.z, 1e-6);
     holder.scale.setScalar(scale);
     holder.position.copy(center.multiplyScalar(-scale));
-    grid.position.y = -size.y * scale / 2 - .07;
-    depthLimits = [-size.z * scale / 2, size.z * scale / 2];
+    halfSize.copy(size).multiplyScalar(scale / 2);
+    grid.position.y = -halfSize.y - .07;
+    grid.scale.setScalar(Math.max(.75, Math.max(halfSize.x, halfSize.z) * 1.36) / 3);
     pose = options.pose ?? 'oblique';
     if (options.refit ?? true) resetView();
 
@@ -181,7 +217,7 @@ export function createViewer(container) {
   }
 
   function appearance(wireframe, clipped, fraction) {
-    plane.constant = THREE.MathUtils.lerp(...depthLimits, fraction);
+    plane.constant = THREE.MathUtils.lerp(-halfSize.z, halfSize.z, fraction);
     for (const material of modelMaterials) {
       material.clippingPlanes = clipped ? [plane] : [];
       material.wireframe = wireframe;

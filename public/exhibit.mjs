@@ -1,5 +1,5 @@
 import { catalog } from './catalog.mjs?v=20261210';
-import { createViewer } from './viewer.mjs';
+import { createViewer } from './viewer.mjs?v=20261210.2';
 
 const dom = Object.fromEntries([
   'index', 'gallery', 'canvas', 'preview', 'stage-message', 'modes', 'section-depth', 'text-stage',

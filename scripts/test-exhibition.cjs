@@ -54,11 +54,42 @@ async function run() {
       return canvas?.getAttribute('aria-label') && !canvas.hidden &&
         document.getElementById('stage-message').textContent === '';
     });
+    const waitForFrame = () => page.evaluate(() =>
+      new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     const take = async name => {
       if (process.env.SCULTA_QA_CAPTURE) {
-        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+        await waitForFrame();
         await page.screenshot({ path: path.join(process.env.SCULTA_QA_CAPTURE, name) });
       }
+    };
+    const canvas = page.getByLabel('3D model viewport');
+    const marketFrame = async () => {
+      await page.waitForFunction(() => document.getElementById('title').textContent === 'River market');
+      await waitForModel();
+      await waitForFrame();
+      const screenshot = await canvas.screenshot();
+      // The lit buildings are brighter than the grid and stage background.
+      return page.evaluate(async data => {
+        const image = await createImageBitmap(await (await fetch(data)).blob());
+        const { width, height } = image;
+        const surface = document.createElement('canvas');
+        surface.width = width;
+        surface.height = height;
+        const context = surface.getContext('2d');
+        context.drawImage(image, 0, 0);
+        const pixels = context.getImageData(0, 0, width, height).data;
+        let left = width, top = height, right = 0, bottom = 0;
+        for (let offset = 0; offset < pixels.length; offset += 4) {
+          if (pixels[offset] + pixels[offset + 1] + pixels[offset + 2] < 340) continue;
+          const x = (offset / 4) % width;
+          const y = Math.floor(offset / 4 / width);
+          left = Math.min(left, x);
+          right = Math.max(right, x);
+          top = Math.min(top, y);
+          bottom = Math.max(bottom, y);
+        }
+        return [Math.max(0, right - left) / width, Math.max(0, bottom - top) / height];
+      }, 'data:image/png;base64,' + screenshot.toString('base64'));
     };
     await page.goto(base);
     await waitForModel();
@@ -87,6 +118,23 @@ async function run() {
     await activate(page.getByRole('button', { name: 'Inspect source' }));
     await page.waitForFunction(() => /units\("mm"\)/.test(document.getElementById('source-code').textContent));
     await activate(page.getByRole('button', { name: 'Close' }));
+
+    const market = base + '#architecture/river-market';
+    await page.goto(market);
+    const afterSection = await marketFrame();
+    assert(afterSection[0] > .55, `River market after the bottle section fills ${afterSection[0]} of the canvas width`);
+    await page.reload();
+    const coldMarket = await marketFrame();
+    assert(Math.abs(coldMarket[0] - afterSection[0]) < .015, 'The previous specimen must not affect framing');
+    const viewport = await canvas.boundingBox();
+    await page.mouse.move(viewport.x + viewport.width / 2, viewport.y + viewport.height / 2);
+    await page.mouse.wheel(0, -600);
+    const closeMarket = await marketFrame();
+    assert(closeMarket[0] > coldMarket[0] + .06, 'Wheel zoom must bring the buildings closer');
+    await activate(page.getByRole('button', { name: 'Reset camera' }));
+    const resetMarket = await marketFrame();
+    assert(Math.abs(resetMarket[0] - coldMarket[0]) < .015, 'Reset camera must restore the fitted view');
+    await take('exhibit-market.png');
 
     const staticRoutes = [
       'game/staff', 'game/hammer', 'game/workstation', 'game/gothic-arch', 'game/apothecary',
@@ -130,6 +178,9 @@ async function run() {
     await take('exhibit-live.png');
 
     await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(market);
+    const mobileMarket = await marketFrame();
+    assert(mobileMarket[0] > .58 && mobileMarket[0] < .98, `River market mobile framing is ${mobileMarket[0]}`);
     await page.goto(base + '#history');
     await waitForModel();
     await take('exhibit-mobile.png');
@@ -152,6 +203,7 @@ async function run() {
     console.log(JSON.stringify({
       browser: browser.version(), subpath: '/sculta-lab/', staticModelsChecked: staticRoutes.length + 1,
       tested: ['exploded loading', 'section slider', 'wireframe', 'source dialog', 'clip playback',
+        'viewport framing after specimen changes, zoom, reset, and portrait resizing',
         'comparison plates', 'four WASM recipes and regenerated GLB headers',
         'WASM PNG with WebGL disabled', 'mobile width'],
       errors
