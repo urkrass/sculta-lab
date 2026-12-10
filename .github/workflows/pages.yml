@@ -3,85 +3,41 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      import_sha256:
-        description: Optional SHA-256 of the reviewed initial lab archive
-        type: string
 concurrency:
   group: sculta-pages
   cancel-in-progress: false
 permissions:
   contents: read
+  actions: read
+  pages: write
+  id-token: write
 jobs:
-  import:
-    if: github.event_name == 'workflow_dispatch' && inputs.import_sha256 != ''
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    outputs:
-      revision: ${{ steps.ingest.outputs.revision }}
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: main
-          fetch-depth: 0
-      - name: Import reviewed artifact
-        id: ingest
-        env:
-          EXPECTED_SHA256: ${{ inputs.import_sha256 }}
-        run: |
-          set -euo pipefail
-          [[ "$EXPECTED_SHA256" =~ ^[a-f0-9]{64}$ ]]
-          git fetch origin refs/heads/lab-transfer
-          git ls-tree --name-only FETCH_HEAD | sed -n '/^sculta-lab-transfer\.part[0-9][0-9]$/p' > "$RUNNER_TEMP/lab-parts.txt"
-          test -s "$RUNNER_TEMP/lab-parts.txt"
-          while IFS= read -r part; do git show "FETCH_HEAD:$part"; done < "$RUNNER_TEMP/lab-parts.txt" > "$RUNNER_TEMP/sculta-lab.tar.gz"
-          printf '%s  %s\n' "$EXPECTED_SHA256" "$RUNNER_TEMP/sculta-lab.tar.gz" | sha256sum --check
-          python3 - "$RUNNER_TEMP/sculta-lab.tar.gz" <<'PY'
-          import sys, tarfile
-          from pathlib import PurePosixPath
-          with tarfile.open(sys.argv[1], 'r:gz') as archive:
-              for entry in archive.getmembers():
-                  path = PurePosixPath(entry.name)
-                  if path.is_absolute() or '..' in path.parts or any(part in {'.git', '.github'} for part in path.parts):
-                      raise ValueError(f'Unexpected archive path {entry.name}')
-                  if not (entry.isdir() or entry.isfile()):
-                      raise ValueError(f'Unexpected archive object {entry.name}')
-              archive.extractall(filter='data')
-          PY
-          git add -A
-          git -c user.name='sculta-lab release' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Add reproducible geometry experiments and exhibition'
-          git push origin HEAD:main
-          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   publish:
-    if: always() && (needs.import.result == 'success' || needs.import.result == 'skipped')
-    needs: import
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.publish.outputs.page_url }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: ${{ needs.import.outputs.revision || github.sha }}
       - name: Check exhibition
-        id: verify
         run: |
-          if test -f public/index.html; then
-            test -s public/lab/vendor/sculta.wasm
-            test -s public/evidence.json
-            echo 'ready=true' >> "$GITHUB_OUTPUT"
-          fi
-      - if: steps.verify.outputs.ready == 'true'
-        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
-      - if: steps.verify.outputs.ready == 'true'
-        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+          test -s public/index.html
+          test -s public/lab/vendor/sculta.wasm
+          test -s public/evidence.json
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         with:
           path: public
-      - if: steps.verify.outputs.ready == 'true'
-        id: publish
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+      - name: Confirm artifact is visible
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[].name' | grep -qx github-pages; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
+      - id: publish
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
