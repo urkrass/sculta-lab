@@ -26,7 +26,9 @@ export const catalog = [
   { id: 'history', letter: 'B', title: 'Historical reconstruction', models: [
     model('dropper', 'Pharmaceutical dropping bottle', 'history/dropper',
       'An experimental reconstruction of the Stroschein drop-bottle illustrated by L. Webster Fox in 1894. Explore the detachable assembly or view the physical longitudinal section.',
-      { defaultView: 'Explode', pose: 'front', variants: {
+      { defaultView: 'Explode', pose: 'front', png: 'assets/history/dropper-studio.png',
+        previews: { Explode: 'assets/history/dropper-exploded-studio.png' },
+        variants: {
           Explode: 'assets/history/dropper-exploded.glb',
           Section: 'assets/history/dropper-section.glb'
         },

@@ -24,13 +24,16 @@ self.addEventListener("message", async ({data: request}) => {
     if (!observation.ok) throw new Error(observation.error || observation.text || "Strict evaluation failed.");
     const bytes = session.exportSceneBytes("glb");
     const end = performance.now();
+    const preview = request.preview ? session.exportScenePngBytes(480, "iso") : undefined;
+    const transfer = preview ? [bytes.buffer, preview.buffer] : [bytes.buffer];
     self.postMessage({
-      id: request.id, source, metrics, bytes,
+      id: request.id, source, metrics, bytes, preview,
       engineLoadMs: evalStart - t0,
       evalMs: evalEnd - evalStart,
       exportMs: end - evalEnd,
-      workerMs: end - t0,
-    }, [bytes.buffer]);
+      previewMs: preview ? performance.now() - end : 0,
+      workerMs: performance.now() - t0,
+    }, transfer);
   } catch (error) {
     if (error instanceof WebAssembly.RuntimeError) enginePromise = undefined;
     self.postMessage({id: request.id, error: error.message || String(error)});

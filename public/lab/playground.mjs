@@ -27,11 +27,11 @@ function getWorker() {
   return worker;
 }
 
-export function regenerate(kind, params = {}) {
+export function regenerate(kind, params = {}, {preview = false} = {}) {
   const geomWorker = getWorker();
   return new Promise((resolve, reject) => {
     const id = nextId++;
     pending.set(id, {resolve, reject, start: performance.now()});
-    geomWorker.postMessage({id, kind, params});
+    geomWorker.postMessage({id, kind, params, preview});
   });
 }

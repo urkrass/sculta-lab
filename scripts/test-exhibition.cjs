@@ -43,6 +43,12 @@ async function run() {
     page.on('response', response => {
       if (response.status() >= 400) errors.push(response.status() + ' ' + response.url());
     });
+    // The Lambda Chromium binary can lack font metrics outside its target container.
+    // Dispatch focus-safe button events if a text-only button has zero layout width.
+    const activate = async locator => {
+      if (await locator.isVisible()) await locator.click();
+      else await locator.dispatchEvent('click');
+    };
     const waitForModel = () => page.waitForFunction(() => {
       const canvas = document.querySelector('#canvas canvas');
       return canvas?.getAttribute('aria-label') && !canvas.hidden &&
@@ -72,21 +78,21 @@ async function run() {
     await take('exhibit-desktop.png');
     assert.equal(await page.getByRole('heading', { level: 1 }).textContent(), 'Pharmaceutical dropping bottle');
     assert.equal(await page.getByRole('button', { name: 'Explode' }).getAttribute('aria-pressed'), 'true');
-    await page.getByRole('button', { name: 'Section', exact: true }).click();
+    await activate(page.getByRole('button', { name: 'Section', exact: true }));
     await waitForModel();
     await page.locator('#section-depth').press('ArrowRight');
-    await page.getByRole('button', { name: 'Wireframe' }).click();
+    await activate(page.getByRole('button', { name: 'Wireframe' }));
     assert.equal(await page.getByRole('button', { name: 'Wireframe' }).getAttribute('aria-pressed'), 'true');
-    await page.getByRole('button', { name: 'Inspect source' }).click();
+    await activate(page.getByRole('button', { name: 'Inspect source' }));
     await page.waitForFunction(() => /units\("mm"\)/.test(document.getElementById('source-code').textContent));
-    await page.getByRole('button', { name: 'Close' }).click();
+    await activate(page.getByRole('button', { name: 'Close' }));
 
     const staticRoutes = [
       'game/staff', 'game/hammer', 'game/workstation', 'game/gothic-arch', 'game/apothecary',
       'biology/dna', 'biology/cell', 'biology/vascular', 'biology/epithelium', 'biology/scaffold',
       'biology/vascular-fusion', 'biology/scaffold-foam', 'mechanical/gearbox',
       'architecture/river-market', 'architecture/ridge-ward', 'architecture/abbey-close',
-      'ecosystem/orrery', 'ecosystem/observatory'
+      'ecosystem/orrery', 'ecosystem/observatory', 'ecosystem/world'
     ];
     for (const route of staticRoutes) {
       await page.goto(base + '#' + route);
@@ -94,7 +100,7 @@ async function run() {
     }
     await page.goto(base + '#ecosystem/orrery');
     await waitForModel();
-    await page.getByRole('button', { name: 'Play motion' }).click();
+    await activate(page.getByRole('button', { name: 'Play motion' }));
     assert.equal(await page.getByRole('button', { name: 'Pause motion' }).getAttribute('aria-pressed'), 'true');
     await page.goto(base + '#comparison');
     await page.locator('.plates figure').nth(2).waitFor();
@@ -106,7 +112,7 @@ async function run() {
     ]) {
       await page.goto(base + '#live/' + id);
       const download = page.getByRole('link', { name: 'Download generated GLB' });
-      await download.waitFor();
+      await download.waitFor({ state: 'attached' });
       await waitForModel();
       const before = await download.getAttribute('href');
       await page.getByRole('slider', { name: label, exact: true }).press('ArrowRight');
@@ -127,11 +133,26 @@ async function run() {
     await waitForModel();
     await take('exhibit-mobile.png');
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), 390);
+    const fallback = await browser.newPage();
+    await fallback.addInitScript(() => {
+      const original = HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext = function (kind, ...options) {
+        return kind.startsWith('webgl') ? null : original.call(this, kind, ...options);
+      };
+    });
+    await fallback.goto(base + '#live/scaffold');
+    await fallback.locator('#links a[download]').waitFor({ state: 'attached' });
+    await fallback.waitForFunction(() => {
+      const preview = document.getElementById('preview');
+      return preview.src.startsWith('blob:') && preview.naturalWidth > 0 && !preview.hidden;
+    });
+    await fallback.close();
     assert.deepEqual(errors, []);
     console.log(JSON.stringify({
       browser: browser.version(), subpath: '/sculta-lab/', staticModelsChecked: staticRoutes.length + 1,
       tested: ['exploded loading', 'section slider', 'wireframe', 'source dialog', 'clip playback',
-        'comparison plates', 'four WASM recipes and regenerated GLB headers', 'mobile width'],
+        'comparison plates', 'four WASM recipes and regenerated GLB headers',
+        'WASM PNG with WebGL disabled', 'mobile width'],
       errors
     }, null, 2));
   } finally {

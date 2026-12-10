@@ -12,7 +12,7 @@ python3 scripts/interface_smoke.py --help
 python3 -m http.server --directory public 8080
 ```
 
-Open http://localhost:8080. The browser exhibition is entirely static and uses locally hosted Three.js and Sculta WebAssembly. All comparisons and exploratory render settings are documented in their experiment directories.
+Open http://localhost:8080. The browser exhibition is entirely static and uses locally hosted Three.js and Sculta WebAssembly. When WebGL is unavailable, the live controls regenerate Sculta PNG previews as well as GLB downloads. All comparisons and exploratory render settings are documented in their experiment directories.
 
 | Experiment | Evidence |
 | --- | --- |

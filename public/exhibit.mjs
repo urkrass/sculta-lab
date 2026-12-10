@@ -21,6 +21,7 @@ let selection = 0;
 let regeneration = 0;
 let currentOutput;
 let currentObjectUrl;
+let currentPreviewUrl;
 let currentModelPath;
 let findParamsTimer;
 let wasm;
@@ -129,6 +130,7 @@ function getViewer() {
 
 function showPreview(png) {
   dom.preview.hidden = !png;
+  dom.preview.alt = png ? currentItem.name + ' render' : '';
   if (png) dom.preview.src = png;
   else dom.preview.removeAttribute('src');
   if (viewer) viewer.canvas.hidden = Boolean(png);
@@ -156,9 +158,15 @@ dom['section-depth'].addEventListener('input', () => {
 });
 
 function drawModes(item) {
-  const views = ['Orbit', item.variants?.Section ? 'Section' : 'Slice'];
+  dom.gallery.classList.toggle('has-webgl', !!viewer);
+  if (!viewer && !item.variants) {
+    dom.modes.replaceChildren();
+    sectionControl.hidden = true;
+    return;
+  }
+  const views = [viewer ? 'Orbit' : 'Assembled', item.variants?.Section ? 'Section' : 'Slice'];
   if (item.variants?.Explode) views.push('Explode');
-  dom.modes.replaceChildren(...views.map(name => modeButton(name, view === name, !!viewer, async () => {
+  dom.modes.replaceChildren(...views.map(name => modeButton(name, view === name, !!viewer || name === 'Assembled' || !!item.variants?.[name], async () => {
     view = name;
     sliceTouched = false;
     dom['section-depth'].value = 50;
@@ -186,9 +194,12 @@ async function updateAsset(item, expected) {
     applyModes();
     return;
   }
+  const previewPath = item.previews?.[view] ?? (
+    item.variants?.[view] ? path.replace(/\.glb$/, '.png') : item.png
+  );
   if (!viewer) {
-    showPreview(item.png);
-    stageMessage('WebGL is unavailable. Showing the Sculta studio render.');
+    showPreview(previewPath);
+    stageMessage('Rendered preview · WebGL unavailable');
     return;
   }
   stageMessage('Loading model…');
@@ -204,8 +215,8 @@ async function updateAsset(item, expected) {
     applyModes();
   } catch (error) {
     if (expected !== selection) return;
-    showPreview(item.png);
-    stageMessage('Model could not load. Showing the studio render.');
+    showPreview(previewPath);
+    stageMessage('Model could not load. Showing its preview.');
     console.error(error);
   }
 }
@@ -216,7 +227,7 @@ async function regenerate(item, params, expected) {
   const request = ++regeneration;
   dom.performance.textContent = 'Generating…';
   try {
-    const result = await wasm.regenerate(item.id, params);
+    const result = await wasm.regenerate(item.id, params, { preview: !viewer });
     if (expected !== selection || request !== regeneration) return;
     const loadStarted = performance.now();
     const loaded = viewer && await viewer.load(result.bytes, { refit: !currentOutput });
@@ -225,11 +236,17 @@ async function regenerate(item, params, expected) {
     currentOutput = result;
     currentObjectUrl = URL.createObjectURL(new Blob([result.bytes], { type: 'model/gltf-binary' }));
     const download = link('Download generated GLB', currentObjectUrl, true);
-    stageMessage(viewer ? '' : 'WebGL is unavailable. Geometry is generated and available for download.');
+    stageMessage(viewer ? '' : 'Live Sculta render · WebGL unavailable');
+    if (result.preview) {
+      if (currentPreviewUrl) URL.revokeObjectURL(currentPreviewUrl);
+      currentPreviewUrl = URL.createObjectURL(new Blob([result.preview], { type: 'image/png' }));
+      showPreview(currentPreviewUrl);
+    }
     dom.performance.textContent = `WASM ${round(result.evalMs)} ms · GLB ${round(result.exportMs)} ms · round trip ${round(result.totalMs)} ms`;
     if (result.metrics?.nominalPorosityPercent !== undefined) {
       dom.performance.textContent += ` · nominal porosity ${round(result.metrics.nominalPorosityPercent)}%`;
     }
+    if (result.previewMs) dom.performance.textContent += ` · PNG ${round(result.previewMs)} ms`;
     if (viewer) {
       dom.performance.textContent += ` · viewer parse ${round(performance.now() - loadStarted)} ms`;
       showPreview(null);
@@ -297,6 +314,8 @@ async function render() {
   clearTimeout(findParamsTimer);
   if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
   currentObjectUrl = undefined;
+  if (currentPreviewUrl) URL.revokeObjectURL(currentPreviewUrl);
+  currentPreviewUrl = undefined;
   viewer?.cancel();
   playing = false;
   wireframe = false;
@@ -315,6 +334,7 @@ async function render() {
   document.title = `${item?.name ?? group.title} · Sculta Experimental Lab`;
   if (item) {
     getViewer();
+    if (!viewer && view === 'Orbit') view = 'Assembled';
     if (viewer) viewer.canvas.hidden = true;
     dom.preview.hidden = true;
     drawModes(item);
