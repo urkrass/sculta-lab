@@ -1,0 +1,4 @@
+
+# Coaxial disassembly, with travel exaggerated for display.
+pipette = pipette | move(0, 0, 53)
+nipple = nipple | move(0, 0, 78)

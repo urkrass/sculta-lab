@@ -1,0 +1,10 @@
+
+section(flask, 0.9)
+section(flask, 19.8)
+section(flask, 48.0)
+section(pipette, 7.1)
+section(pipette, 48.0)
+section(pipette, 60.0)
+section(nipple, 70.0)
+clearance(flask, pipette)
+clearance(pipette, nipple)

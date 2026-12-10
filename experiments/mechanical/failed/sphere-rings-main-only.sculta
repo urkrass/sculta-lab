@@ -1,0 +1,80 @@
+# Tabletop 20-to-32 spur gear demonstrator, built around two open ball bearings.
+# The pitch radii, fits and linkages are nominal CAD dimensions in millimetres.
+units("mm")
+pitch_module = 1.25
+centres = 32.5
+gear_z = 11.3
+bearing_z = 5.9
+
+def gear_front(teeth, bore) = gear(teeth, module=pitch_module, h=5, pressure_angle=20, bore=bore)
+def tray_hole(radius, height) = cyl(radius, height, segs=48)
+
+base = box(96, 56, 6, at=(19, 0, -3))
+  | bevel(vertical, 3.0, segs=4)
+  | cut(tray_hole(2.15, 8), at=[(-24,-22,-3), (-24,22,-3), (62,-22,-3), (62,22,-3)])
+  | cut(tray_hole(2.6, 4), at=[(0,0,-0.5), (centres,0,-0.5)])
+  | mat("petrol enamel on cast iron", color=(0.17, 0.32, 0.36), metallic=0.36, roughness=0.43)
+
+_cup = cyl(9.95, 8.3, segs=64, z0=0)
+  | cut(cyl(7.10, 6, segs=96, z0=3.1))
+  | cut(cyl(2.60, 5, segs=96, z0=-0.55))
+  | mat("blackened bearing carrier", color=(0.26, 0.32, 0.38), metallic=0.58, roughness=0.34)
+carrier_input = _cup | group("input")
+carrier_output = _cup | move(centres,0,0) | group("output")
+
+# The race groove is a concave meridian with empirical rolling clearance.
+# The cut is limited in depth so the groove remains supported by both shoulders.
+_inner_profile = [
+  (2.55,-2.5), (4.5,-2.5), (4.5,-0.85),
+  (4.31,-0.69), (4.17,-0.55), (4.06,-0.35), (3.995,-0.12), (3.985,0),
+  (3.995,0.12), (4.06,0.35), (4.17,0.55), (4.31,0.69), (4.5,0.85),
+  (4.5,2.5), (2.55,2.5), (2.55,-2.5)
+]
+_outer_profile = [
+  (5.2,-2.5), (7.0,-2.5), (7.0,2.5), (5.2,2.5),
+  (5.2,0.85), (5.39,0.69), (5.53,0.55), (5.64,0.35), (5.705,0.12), (5.715,0),
+  (5.705,-0.12), (5.64,-0.35), (5.53,-0.55), (5.39,-0.69), (5.2,-0.85), (5.2,-2.5)
+]
+_inner = revolve(_inner_profile, segs=96) | move(0,0,bearing_z) | mat("stainless bearing races", color=(0.74, 0.78, 0.81), metallic=0.82, roughness=0.25)
+_outer = revolve(_outer_profile, segs=96) | move(0,0,bearing_z) | mat("stainless bearing races", color=(0.74, 0.78, 0.81), metallic=0.82, roughness=0.25)
+_ball = sphere(0.82, segs=24, rings=12)
+  | smooth(angle=45)
+  | mat("balls", color=(0.81, 0.86, 0.89), metallic=0.92, roughness=0.18)
+
+bearing_input_inner = _inner | group("input")
+bearing_input_outer = _outer | group("input")
+bearing_output_inner = _inner | move(centres,0,0) | group("output")
+bearing_output_outer = _outer | move(centres,0,0) | group("output")
+def balls(cx) = [(cx + 4.85 * cos(i * 2 * pi / 7), 4.85 * sin(i * 2 * pi / 7), bearing_z) for i in range(7)]
+inst(_ball, at=balls(0), group="input/rolling elements", name="input_ball")
+inst(_ball, at=balls(centres), group="output/rolling elements", name="output_ball")
+
+_shaft = cyl(2.45, 18.1, segs=96, z0=-1.65) | mat("ground steel", color=(0.58, 0.63, 0.73), metallic=0.76, roughness=0.32)
+shaft_input = _shaft | group("input")
+shaft_output = _shaft | move(centres,0,0) | group("output")
+
+pinion = gear_front(20, 2.5)
+  | move(0,0,gear_z)
+  | mat("brushed bronze", color=(0.80, 0.57, 0.29), metallic=0.81, roughness=0.29)
+  | group("input")
+wheel = gear_front(32, 2.5)
+  | cut(cyl(2.3, 8, segs=36), at=[(12 * cos(i * pi / 3), 12 * sin(i * pi / 3), 0) for i in range(6)])
+  | rot(0,0,180 / 32)
+  | move(centres,0,gear_z)
+  | mat("satin nickel wheel", color=(0.67, 0.77, 0.77), metallic=0.78, roughness=0.30)
+  | group("output")
+
+# Separate bench fastener. The internal thread is boolean-cut by an oversized
+# matching-pitch continuation. It is a test of digital fit, without ISO fit claims.
+_bolt_x = 48
+_bolt_y = -17
+_pitch = 1.0
+_male = thread(2.0, 2.48, _pitch, 6)
+_head = cyl(3.8, 1.8, segs=6, z0=5.78)
+_female_cutter = thread(2.13, 2.61, _pitch, 8) | move(0,0,-1)
+bolt = _male | add(_head) | move(_bolt_x,_bolt_y,0.15) | mat("brushed bronze", color=(0.80, 0.57, 0.29), metallic=0.81, roughness=0.29) | group("threaded fastener")
+nut = cyl(4.8, 4.60, segs=6, z0=0.2)
+  | cut(_female_cutter)
+  | move(_bolt_x,_bolt_y,0.15)
+  | mat("ground steel", color=(0.58, 0.63, 0.73), metallic=0.76, roughness=0.32)
+  | group("threaded fastener")

@@ -1,0 +1,12 @@
+{
+  "links": 8,
+  "joints": 7,
+  "loops": 0,
+  "total_mass_kg": 367.02647832948304,
+  "clip_name": "Azimuth scan",
+  "clip_frames": 61,
+  "max_loop_residual_m": 0.0,
+  "exported": [
+    "motion.glb"
+  ]
+}

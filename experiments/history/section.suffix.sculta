@@ -1,0 +1,6 @@
+
+# A half-space bisect retains +Y with capped faces and exposes the lumen.
+# Teal and ivory are diagram colors, unrelated to the original glass.
+flask = _flask | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("vessel section", color=(0.31, 0.70, 0.64), roughness=0.33, metallic=0.12)
+pipette = _pipette | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("capillary section", color=(0.9, 0.78, 0.45), roughness=0.38, metallic=0.08)
+nipple = _nipple | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("rubber section", color=(0.48, 0.28, 0.21), roughness=0.59)

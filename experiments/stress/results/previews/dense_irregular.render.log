@@ -1,0 +1,4 @@
+OK [268.59ms] parts=1
+- stone: V=32258 F=64512 WT=ok NM=0 B=0 g=0 vol=496.578 bbox=[-4.75,-4.86,-4.77]..[5.52,4.84,4.93] size=[10.27,9.70,9.70]
+  tags: surface(64512)
+diff: +stone (vol=496.578)

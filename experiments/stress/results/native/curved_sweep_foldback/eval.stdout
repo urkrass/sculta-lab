@@ -1,0 +1,1 @@
+{"error":"line 2: sweep(): sweep: the segment from (4, 0, 0) to (4, 0.7, 0) is too short for the miter joints at its ends, so the sweep self-intersects (lengthen it, soften the turn or shrink the cross-section) (usage: sweep(profile2d, path3d, scale_end=1.0, twist=0.0, closed=false))","ok":false}

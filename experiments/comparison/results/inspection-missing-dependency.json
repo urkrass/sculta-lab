@@ -1,0 +1,115 @@
+{
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "machine_logical_cores": 9,
+  "blender": "Blender 4.3.2",
+  "sculta": "forma 0.4.6",
+  "repeat_count": 2,
+  "method": "Both subprocesses run sequentially, interleaved with the same output path per engine and freshly spawned for each sample. Wall time includes startup and GLB export. Peak RSS is per subprocess.",
+  "objects": {
+    "gear": {
+      "sculta_source": "experiments/mechanical/benchmark-pinion.sculta",
+      "sculta_source_sha256": "f9172fe93349f1035fbcdc1b64dbb935660f964c12830375f43dd5bb2f2d4f1f",
+      "runs": {
+        "sculta": [
+          {
+            "wall_ms": 11.308,
+            "peak_rss_kib": 72140,
+            "cpu_ms": 10.741,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-1.log",
+            "inspection_error": "No module named 'networkx'"
+          },
+          {
+            "wall_ms": 17.659,
+            "peak_rss_kib": 77576,
+            "cpu_ms": 14.538,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-2.log",
+            "inspection_error": "No module named 'networkx'"
+          }
+        ],
+        "blender": [
+          {
+            "wall_ms": 4511.853,
+            "peak_rss_kib": 204172,
+            "cpu_ms": 4461.596,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-1.log",
+            "inspection_error": "No module named 'networkx'"
+          },
+          {
+            "wall_ms": 2831.876,
+            "peak_rss_kib": 231040,
+            "cpu_ms": 2832.823,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-2.log",
+            "inspection_error": "No module named 'networkx'"
+          }
+        ]
+      },
+      "summary": {
+        "sculta": {
+          "successes": 0,
+          "failures": 2
+        },
+        "blender": {
+          "successes": 0,
+          "failures": 2
+        }
+      }
+    },
+    "scaffold": {
+      "sculta_source": "public/assets/biology/scaffold.sculta",
+      "sculta_source_sha256": "84d73f7a0fa23f26860129f08fee077951bb3d53246921a9eb6b274e1fd995d0",
+      "runs": {
+        "sculta": [
+          {
+            "wall_ms": 118.135,
+            "peak_rss_kib": 77576,
+            "cpu_ms": 116.368,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-1.log",
+            "inspection_error": "No module named 'networkx'"
+          },
+          {
+            "wall_ms": 111.101,
+            "peak_rss_kib": 79112,
+            "cpu_ms": 110.53,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-2.log",
+            "inspection_error": "No module named 'networkx'"
+          }
+        ],
+        "blender": [
+          {
+            "wall_ms": 3343.29,
+            "peak_rss_kib": 229856,
+            "cpu_ms": 3319.773,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-1.log",
+            "inspection_error": "No module named 'networkx'"
+          },
+          {
+            "wall_ms": 3101.791,
+            "peak_rss_kib": 228436,
+            "cpu_ms": 3088.363,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-2.log",
+            "inspection_error": "No module named 'networkx'"
+          }
+        ]
+      },
+      "summary": {
+        "sculta": {
+          "successes": 0,
+          "failures": 2
+        },
+        "blender": {
+          "successes": 0,
+          "failures": 2
+        }
+      }
+    }
+  }
+}

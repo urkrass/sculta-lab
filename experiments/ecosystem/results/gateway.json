@@ -1,0 +1,215 @@
+{
+  "requests": [
+    {
+      "jsonrpc": "2.0",
+      "id": 0,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {},
+        "clientInfo": {
+          "name": "sculta-lab",
+          "version": "1"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized"
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/call",
+      "params": {
+        "name": "achieve",
+        "arguments": {
+          "goals": [
+            "preview"
+          ],
+          "geometry": "# A kinetic azimuth instrument for the alchemist's observatory.\n# All dimensions here are in metres. Named parts are the rigging contract.\nbase = cyl(0.49,0.115,segs=48,z0=0) | bevel(top_rim,0.016,segs=2)\n  | mat(\"Obsidian base\",color=(0.18,0.23,0.25),metallic=0.35,roughness=0.53)\npedestal = revolve([(0,0.113),(0.36,0.113),(0.36,0.144),(0.28,0.194),(0.24,0.235),(0,0.235)],segs=48)\n  | mat(\"Dark patinated brass\",color=(0.44,0.29,0.14),metallic=0.77,roughness=0.46)\nfixed_dial = pipe(0.427,0.365,0.036,segs=64,z0=0.234)\n  | mat(\"Copper scale\",color=(0.76,0.49,0.28),metallic=0.70,roughness=0.45)\naxle = cyl(0.068,0.23,segs=24,z0=0.205)\n  | mat(\"Brass spindle\",color=(0.79,0.62,0.37),metallic=0.76,roughness=0.35)\nrotor_annulus = pipe(0.355,0.331,0.035,segs=56,z0=0.291)\n  | mat(\"Polished inner ring\",color=(0.91,0.67,0.32),metallic=0.73,roughness=0.32)\nrotor_pointer = extrude2d([(-0.13,-0.032),(0.250,-0.032),(0.321,0),(0.250,0.032),(-0.13,0.032),(-0.16,0)],0.296,0.326)\n  | mat(\"Blue enameled needle\",color=(0.11,0.46,0.57),metallic=0.37,roughness=0.27)\norb = sphere(0.045,segs=20,at=(0.31,0,0.36)) | smooth(angle=50)\n  | mat(\"Carnelian marker\",color=(0.83,0.32,0.13),metallic=0.39,roughness=0.34)\ncrown = cone(0.068,0.022,0.06,segs=24,z0=0.432)\n  | mat(\"Brass finial\",color=(0.86,0.64,0.34),metallic=0.68,roughness=0.32)\n",
+          "motion": "rig = assembly | rig_from_parts(root=\"base\",name=\"azimuth_instrument\")\n  | joint(\"j_pedestal\",parent=\"base\",child=\"pedestal\",type=\"fixed\")\n  | joint(\"j_dial\",parent=\"base\",child=\"fixed_dial\",type=\"fixed\")\n  | joint(\"j_axle\",parent=\"base\",child=\"axle\",type=\"fixed\")\n  | joint(\"j_crown\",parent=\"axle\",child=\"crown\",type=\"fixed\")\n  | joint(\"j_rotor\",parent=\"base\",child=\"rotor_annulus\",type=\"hinge\",anchor=(0,0,0.31),axis=(0,0,1))\n  | joint(\"j_pointer\",parent=\"rotor_annulus\",child=\"rotor_pointer\",type=\"fixed\")\n  | joint(\"j_orb\",parent=\"rotor_annulus\",child=\"orb\",type=\"fixed\")\nclip = rig | animate(name=\"Azimuth scan\",duration=2.5,fps=24,loop=true)\n  | actuate(\"j_rotor\",from=0,to=150,cyclic=true,ease=\"cubic\")\n  | lint(swept_collision=false)\n",
+          "frames": [
+            0,
+            24
+          ],
+          "preferred_condition": "| weld(preserve_parts=true)"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "achieve",
+        "arguments": {
+          "catalog": "rootcause"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "achieve",
+        "arguments": {
+          "goals": [
+            "preview"
+          ],
+          "revision": 1,
+          "azimuth": -27
+        }
+      }
+    }
+  ],
+  "responses": [
+    {
+      "jsonrpc": "2.0",
+      "id": 0,
+      "result": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {
+          "tools": {}
+        },
+        "serverInfo": {
+          "name": "goal-planner",
+          "version": "1"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": {
+              "directory": "goal-planner-wfohpvna",
+              "files": {
+                "cad": "work-eftl3d58/cad.glb",
+                "visual": "work-eftl3d58/visual.glb",
+                "motion": "work-eftl3d58/motion.glb",
+                "animated": "work-eftl3d58/animated.glb"
+              },
+              "previews": [
+                {
+                  "azimuth": 32,
+                  "frame": 0,
+                  "world": false,
+                  "path": "work-eftl3d58/view-0.png"
+                },
+                {
+                  "azimuth": 32,
+                  "frame": 24,
+                  "world": false,
+                  "path": "work-eftl3d58/view-1.png"
+                }
+              ],
+              "verified": {
+                "maps_preserved": 3,
+                "attached_hulls": {
+                  "rotor_pointer": 1,
+                  "rotor_annulus": 1,
+                  "pedestal": 1,
+                  "orb": 1,
+                  "fixed_dial": 1,
+                  "crown": 1,
+                  "base": 1,
+                  "axle": 1
+                },
+                "samples_matching_motion_per_link": 61
+              },
+              "ran": [
+                "cad",
+                "visual",
+                "visual",
+                "animated",
+                "preview",
+                "preview"
+              ],
+              "repairs": [
+                {
+                  "failed_condition": "| weld(preserve_parts=true)",
+                  "reason": "rotor_pointer has no attached collision hull; omit condition or include decompose(per_part=true)"
+                }
+              ],
+              "revision": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "build rootcause in /tmp/sculta-lab-companions/rootcause or put it on PATH"
+          }
+        ],
+        "isError": true
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": {
+              "directory": "goal-planner-wfohpvna",
+              "files": {
+                "cad": "work-eftl3d58/cad.glb",
+                "visual": "work-eftl3d58/visual.glb",
+                "motion": "work-eftl3d58/motion.glb",
+                "animated": "work-eftl3d58/animated.glb"
+              },
+              "previews": [
+                {
+                  "azimuth": -27,
+                  "frame": 0,
+                  "world": false,
+                  "path": "work-6krhsyjj/view-0.png"
+                },
+                {
+                  "azimuth": -27,
+                  "frame": 24,
+                  "world": false,
+                  "path": "work-6krhsyjj/view-1.png"
+                }
+              ],
+              "verified": {
+                "maps_preserved": 3,
+                "attached_hulls": {
+                  "rotor_pointer": 1,
+                  "rotor_annulus": 1,
+                  "pedestal": 1,
+                  "orb": 1,
+                  "fixed_dial": 1,
+                  "crown": 1,
+                  "base": 1,
+                  "axle": 1
+                },
+                "samples_matching_motion_per_link": 61
+              },
+              "ran": [
+                "preview",
+                "preview"
+              ],
+              "repairs": [],
+              "revision": 2
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "return_code": 0,
+  "stderr": ""
+}

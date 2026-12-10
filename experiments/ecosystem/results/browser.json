@@ -1,0 +1,11 @@
+{
+  "clip": "Azimuth scan",
+  "duration_s": 2.5,
+  "pointer_angle_change_rad": 2.368392233780376,
+  "static_base_delta_rad": 0,
+  "hidden_collision_meshes": 8,
+  "environment_meshes": 7,
+  "draw_calls": 14,
+  "triangles_drawn": 2704,
+  "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+}

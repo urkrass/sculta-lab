@@ -1,0 +1,14 @@
+OK [488.5ms cpu:fast] 800x680 hash=d2fbd400c0fcb972 strict=PASS
+cam: pos=(2.55,-2.80,2.25) fov=39 clear=3.93m clip=0 nan=0
+photo: Y_p05=0.09 p50=0.12 p95=0.68 | black=0.0% blown=0.0% stdev=0.24 | noise_p95=0.000 (100.0% conv)
+objs(15):
+  ground: uv=[0.07..0.93,0.35..0.97] fill=87x62% vis=77% border=0 dom=#898888
+  stage: uv=[0.28..0.72,0.40..0.71] fill=43x31% vis=43% border=0 dom=#aca19b
+  base: uv=[0.36..0.63,0.41..0.60] fill=27x19% vis=36% border=0 dom=#717574
+  pedestal: uv=[0.40..0.60,0.41..0.54] fill=20x13% vis=36% border=0 dom=#886851
+  pillar_c: uv=[0.67..0.72,0.22..0.44] fill=6x23% vis=92% border=0 dom=#9e9f92
+  fixed_dial: uv=[0.38..0.62,0.38..0.52] fill=24x13% vis=24% border=0 dom=#d1a686
+  pillar_d: uv=[0.77..0.83,0.33..0.52] fill=6x19% vis=89% border=0 dom=#9f9f92
+  pillar_e: uv=[0.81..0.88,0.47..0.63] fill=7x16% vis=92% border=0 dom=#a3a294
+  ... (+7 more: 7 visible, 0 occluded, 0 off_screen)
+lights(3): warm_key=65% cool_rim=19% env=16% (shadow_cov=3%)

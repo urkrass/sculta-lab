@@ -1,0 +1,2 @@
+position = 25%24
+part = box(position,2,2)

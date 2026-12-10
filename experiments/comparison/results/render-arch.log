@@ -1,0 +1,236 @@
+19:49:50 | INFO: Data are loaded, start creating Blender stuff
+19:49:50 | INFO: Blender create Mesh node crown_badge
+19:49:50 | INFO: Blender create Mesh node crown_keystone
+19:49:50 | INFO: Blender create Mesh node east_archivolt_0
+19:49:50 | INFO: Blender create Mesh node east_archivolt_1
+19:49:50 | INFO: Blender create Mesh node east_column_0
+19:49:50 | INFO: Blender create Mesh node east_column_1
+19:49:50 | INFO: Blender create Mesh node west_archivolt_0
+19:49:50 | INFO: Blender create Mesh node west_archivolt_1
+19:49:50 | INFO: Blender create Mesh node west_column_0
+19:49:50 | INFO: Blender create Mesh node west_column_1
+19:49:50 | INFO: Blender create Mesh node east_impost
+19:49:50 | INFO: Blender create Mesh node east_jamb_course_0
+19:49:50 | INFO: Blender create Mesh node east_jamb_course_1
+19:49:50 | INFO: Blender create Mesh node east_jamb_course_3
+19:49:50 | INFO: Blender create Mesh node east_plinth
+19:49:50 | INFO: Blender create Mesh node west_impost
+19:49:50 | INFO: Blender create Mesh node west_jamb_course_0
+19:49:50 | INFO: Blender create Mesh node west_jamb_course_1
+19:49:50 | INFO: Blender create Mesh node west_jamb_course_3
+19:49:50 | INFO: Blender create Mesh node west_plinth
+19:49:50 | INFO: Blender create Mesh node east_voussoir_0
+19:49:50 | INFO: Blender create Mesh node east_voussoir_1
+19:49:50 | INFO: Blender create Mesh node east_voussoir_2
+19:49:50 | INFO: Blender create Mesh node east_voussoir_3
+19:49:50 | INFO: Blender create Mesh node east_voussoir_4
+19:49:50 | INFO: Blender create Mesh node east_voussoir_5
+19:49:50 | INFO: Blender create Mesh node east_voussoir_6
+19:49:50 | INFO: Blender create Mesh node west_voussoir_0
+19:49:50 | INFO: Blender create Mesh node west_voussoir_1
+19:49:50 | INFO: Blender create Mesh node west_voussoir_2
+19:49:50 | INFO: Blender create Mesh node west_voussoir_3
+19:49:50 | INFO: Blender create Mesh node west_voussoir_4
+19:49:50 | INFO: Blender create Mesh node west_voussoir_5
+19:49:50 | INFO: Blender create Mesh node west_voussoir_6
+19:49:50 | INFO: glTF import finished in 0.07s
+19:49:50 | INFO: Data are loaded, start creating Blender stuff
+19:49:50 | INFO: Blender create Mesh node east plinth
+19:49:50 | INFO: Blender create Mesh node east course 1
+19:49:50 | INFO: Blender create Mesh node east course 2
+19:49:50 | INFO: Blender create Mesh node east course 3
+19:49:50 | INFO: Blender create Mesh node east course 4
+19:49:50 | INFO: Blender create Mesh node east course 5
+19:49:50 | INFO: Blender create Mesh node east impost
+19:49:50 | INFO: Blender create Mesh node east voussoir 1
+19:49:50 | INFO: Blender create Mesh node east voussoir 2
+19:49:50 | INFO: Blender create Mesh node east voussoir 3
+19:49:50 | INFO: Blender create Mesh node east voussoir 4
+19:49:50 | INFO: Blender create Mesh node east voussoir 5
+19:49:50 | INFO: Blender create Mesh node east voussoir 6
+19:49:50 | INFO: Blender create Mesh node east voussoir 7
+19:49:50 | INFO: Blender create Mesh node east molding 1
+19:49:50 | INFO: Blender create Mesh node east column 1
+19:49:50 | INFO: Blender create Mesh node east molding 2
+19:49:50 | INFO: Blender create Mesh node east column 2
+19:49:50 | INFO: Blender create Mesh node west plinth
+19:49:50 | INFO: Blender create Mesh node west course 1
+19:49:50 | INFO: Blender create Mesh node west course 2
+19:49:50 | INFO: Blender create Mesh node west course 3
+19:49:50 | INFO: Blender create Mesh node west course 4
+19:49:50 | INFO: Blender create Mesh node west course 5
+19:49:50 | INFO: Blender create Mesh node west impost
+19:49:50 | INFO: Blender create Mesh node west voussoir 1
+19:49:50 | INFO: Blender create Mesh node west voussoir 2
+19:49:50 | INFO: Blender create Mesh node west voussoir 3
+19:49:50 | INFO: Blender create Mesh node west voussoir 4
+19:49:50 | INFO: Blender create Mesh node west voussoir 5
+19:49:50 | INFO: Blender create Mesh node west voussoir 6
+19:49:50 | INFO: Blender create Mesh node west voussoir 7
+19:49:50 | INFO: Blender create Mesh node west molding 1
+19:49:50 | INFO: Blender create Mesh node west column 1
+19:49:50 | INFO: Blender create Mesh node west molding 2
+19:49:50 | INFO: Blender create Mesh node west column 2
+19:49:50 | INFO: Blender create Mesh node Crown keystone
+19:49:50 | INFO: Blender create Mesh node Crown badge
+19:49:50 | INFO: glTF import finished in 0.08s
+Blender 4.3.2
+Fra:1 Mem:15.67M (Peak 15.67M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | crown_badge
+Fra:1 Mem:16.68M (Peak 16.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | crown_keystone
+Fra:1 Mem:17.68M (Peak 17.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_archivolt_0
+Fra:1 Mem:17.69M (Peak 17.69M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_voussoir_6
+Fra:1 Mem:17.84M (Peak 17.84M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_archivolt_1
+Fra:1 Mem:18.07M (Peak 18.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_column_0
+Fra:1 Mem:18.01M (Peak 18.07M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_column_1
+Fra:1 Mem:18.14M (Peak 18.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_archivolt_0
+Fra:1 Mem:18.02M (Peak 18.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_archivolt_1
+Fra:1 Mem:18.05M (Peak 18.14M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_voussoir_4
+Fra:1 Mem:18.21M (Peak 18.21M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_column_0
+Fra:1 Mem:18.23M (Peak 18.23M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_column_1
+Fra:1 Mem:18.25M (Peak 18.25M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_voussoir_3
+Fra:1 Mem:18.40M (Peak 18.40M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_impost
+Fra:1 Mem:18.40M (Peak 18.40M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_voussoir_2
+Fra:1 Mem:18.52M (Peak 18.52M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_voussoir_1
+Fra:1 Mem:18.61M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_jamb_course_0
+Fra:1 Mem:18.59M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_jamb_course_1
+Fra:1 Mem:18.49M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_jamb_course_3
+Fra:1 Mem:18.48M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_plinth
+Fra:1 Mem:18.50M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_impost
+Fra:1 Mem:18.54M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_jamb_course_0
+Fra:1 Mem:18.53M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_jamb_course_1
+Fra:1 Mem:18.54M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_jamb_course_3
+Fra:1 Mem:18.55M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west_plinth
+Fra:1 Mem:18.55M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_0
+Fra:1 Mem:18.55M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_1
+Fra:1 Mem:18.56M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_2
+Fra:1 Mem:18.56M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_3
+Fra:1 Mem:18.58M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_4
+Fra:1 Mem:18.59M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_5
+Fra:1 Mem:18.59M (Peak 18.61M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east_voussoir_6
+Fra:1 Mem:18.44M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.04M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.04M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.04M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.04M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.12M (Peak 18.61M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.13M (Peak 18.61M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.13M (Peak 18.61M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.13M (Peak 18.61M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.13M (Peak 18.61M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.19M (Peak 18.61M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.35M (Peak 18.61M) | Time:00:00.04 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.04 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Geometry BVH west_jamb_course_1 4/4 | Building BVH
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.04 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Geometry BVH east_jamb_course_0 1/4 | Building BVH
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.04 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Geometry BVH east_jamb_course_1 2/4 | Building BVH
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.04 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Geometry BVH west_jamb_course_0 3/4 | Building BVH
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.16 | Mem:0.16M, Peak:0.16M | Scene, ViewLayer | Updating Geometry BVH west_jamb_course_0 3/4 | Building BVH 0%
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.16 | Mem:0.17M, Peak:0.17M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.16 | Mem:0.17M, Peak:0.17M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.18 | Mem:0.42M, Peak:0.55M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.34M (Peak 18.61M) | Time:00:00.18 | Mem:0.42M, Peak:0.55M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.42M, Peak:0.55M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.89M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:17.80M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:17.81M (Peak 18.61M) | Time:00:00.18 | Mem:0.89M, Peak:0.97M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:17.81M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:17.81M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:17.81M (Peak 18.61M) | Time:00:00.18 | Mem:0.97M, Peak:0.97M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:34.26M (Peak 34.26M) | Time:00:00.36 | Remaining:00:04.21 | Mem:17.41M, Peak:17.41M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:41.57M (Peak 56.18M) | Time:00:02.78 | Mem:17.41M, Peak:17.41M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:41.57M (Peak 56.18M) | Time:00:02.78 | Mem:17.41M, Peak:17.41M | Scene, ViewLayer | Finished
+Saved: 'experiments/comparison/results/renders/arch-sculta.png'
+Time: 00:03.30 (Saving: 00:00.51)
+
+Fra:1 Mem:17.84M (Peak 17.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east plinth
+Fra:1 Mem:17.84M (Peak 17.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east course 2
+Fra:1 Mem:17.84M (Peak 17.84M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east course 3
+Fra:1 Mem:17.85M (Peak 17.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east course 4
+Fra:1 Mem:17.86M (Peak 17.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east course 5
+Fra:1 Mem:17.85M (Peak 17.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east impost
+Fra:1 Mem:17.86M (Peak 17.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 1
+Fra:1 Mem:17.86M (Peak 17.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 2
+Fra:1 Mem:17.87M (Peak 17.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 3
+Fra:1 Mem:17.88M (Peak 17.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 4
+Fra:1 Mem:17.88M (Peak 17.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 5
+Fra:1 Mem:17.89M (Peak 17.89M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 6
+Fra:1 Mem:17.90M (Peak 17.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east voussoir 7
+Fra:1 Mem:17.91M (Peak 17.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east molding 1
+Fra:1 Mem:17.93M (Peak 17.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown badge
+Fra:1 Mem:18.16M (Peak 18.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east column 1
+Fra:1 Mem:18.25M (Peak 18.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown keystone
+Fra:1 Mem:18.05M (Peak 18.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east molding 2
+Fra:1 Mem:18.05M (Peak 18.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west column 2
+Fra:1 Mem:18.20M (Peak 18.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west molding 2
+Fra:1 Mem:18.54M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | east column 2
+Fra:1 Mem:18.50M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west plinth
+Fra:1 Mem:18.50M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west course 1
+Fra:1 Mem:18.32M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west course 2
+Fra:1 Mem:18.33M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west course 3
+Fra:1 Mem:18.33M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west course 4
+Fra:1 Mem:18.33M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west course 5
+Fra:1 Mem:18.34M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west impost
+Fra:1 Mem:18.34M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 1
+Fra:1 Mem:18.35M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 2
+Fra:1 Mem:18.35M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 3
+Fra:1 Mem:18.49M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 4
+Fra:1 Mem:18.49M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 5
+Fra:1 Mem:18.50M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 6
+Fra:1 Mem:18.51M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west voussoir 7
+Fra:1 Mem:18.45M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west molding 1
+Fra:1 Mem:18.48M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | west column 1
+Fra:1 Mem:18.49M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.04M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.04M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.04M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.04M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.13M (Peak 18.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.14M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.14M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.14M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.14M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.19M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.01 | Mem:0.14M, Peak:0.14M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.01 | Mem:0.14M, Peak:0.14M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.01 | Mem:0.25M, Peak:0.25M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.02 | Mem:0.34M, Peak:0.45M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.32M (Peak 18.54M) | Time:00:00.02 | Mem:0.34M, Peak:0.45M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.34M, Peak:0.45M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.74M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.74M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.74M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.74M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.74M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.82M, Peak:0.82M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.82M, Peak:0.82M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.82M, Peak:0.82M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:17.71M (Peak 18.54M) | Time:00:00.02 | Mem:0.82M, Peak:0.82M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:17.72M (Peak 18.54M) | Time:00:00.02 | Mem:0.74M, Peak:0.82M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:17.72M (Peak 18.54M) | Time:00:00.02 | Mem:0.83M, Peak:0.83M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:17.72M (Peak 18.54M) | Time:00:00.02 | Mem:0.83M, Peak:0.83M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:17.72M (Peak 18.54M) | Time:00:00.02 | Mem:0.83M, Peak:0.83M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:34.17M (Peak 34.17M) | Time:00:00.17 | Remaining:00:03.52 | Mem:17.27M, Peak:17.27M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:41.48M (Peak 56.09M) | Time:00:02.37 | Mem:17.27M, Peak:17.27M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:41.48M (Peak 56.09M) | Time:00:02.37 | Mem:17.27M, Peak:17.27M | Scene, ViewLayer | Finished
+Saved: 'experiments/comparison/results/renders/arch-blender.png'
+Time: 00:02.47 (Saving: 00:00.09)
+
+
+Blender quit

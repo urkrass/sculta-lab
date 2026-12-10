@@ -1,0 +1,10 @@
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+19:51:28 | INFO: Starting glTF 2.0 export
+19:51:28 | INFO: Extracting primitive: 20-degree pressure-angle spur gear
+19:51:28 | INFO: Primitives created: 1
+19:51:28 | INFO: Finished glTF 2.0 export in 0.010384798049926758 s
+
+BENCHMARK model_ms=107.910 model_and_export_ms=439.172
+Blender 4.3.2
+
+Blender quit

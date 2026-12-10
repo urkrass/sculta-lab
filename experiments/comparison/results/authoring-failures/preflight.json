@@ -1,0 +1,895 @@
+{
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "machine_logical_cores": 9,
+  "blender": "Blender 4.3.2",
+  "sculta": "forma 0.4.6",
+  "repeat_count": 5,
+  "method": "Both subprocesses run sequentially, interleaved with the same output path per engine and freshly spawned for each sample. Wall time includes startup and GLB export. Peak RSS is per subprocess.",
+  "objects": {
+    "arch": {
+      "sculta_source": "public/assets/game/gothic-arch.forma",
+      "sculta_source_sha256": "3ceb3d3075f563f05450ad2f3e1cb6d1b7cc33c8563ba3d006bbfdfbdf65e49b",
+      "runs": {
+        "sculta": [
+          {
+            "wall_ms": 117.239,
+            "peak_rss_kib": 83632,
+            "cpu_ms": 114.834,
+            "returncode": 0,
+            "log": "experiments/comparison/results/arch-sculta-1.log",
+            "inspection": {
+              "glb_bytes": 156960,
+              "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+              "geometry_nodes": 38,
+              "triangles": 4288,
+              "watertight_mesh_nodes": 38,
+              "connected_mesh_shells": 38,
+              "edge_incidence": {
+                "2": 6432
+              },
+              "dimensional_checks": {
+                "opening_at_1m_height_m": 2.4000000953674316,
+                "envelope_m": [
+                  3.5139999389648438,
+                  4.440000057220459,
+                  0.9630000293254852
+                ]
+              }
+            }
+          },
+          {
+            "wall_ms": 114.877,
+            "peak_rss_kib": 89812,
+            "cpu_ms": 114.536,
+            "returncode": 0,
+            "log": "experiments/comparison/results/arch-sculta-2.log",
+            "inspection": {
+              "glb_bytes": 156960,
+              "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+              "geometry_nodes": 38,
+              "triangles": 4288,
+              "watertight_mesh_nodes": 38,
+              "connected_mesh_shells": 38,
+              "edge_incidence": {
+                "2": 6432
+              },
+              "dimensional_checks": {
+                "opening_at_1m_height_m": 2.4000000953674316,
+                "envelope_m": [
+                  3.5139999389648438,
+                  4.440000057220459,
+                  0.9630000293254852
+                ]
+              }
+            }
+          },
+          {
+            "wall_ms": 107.144,
+            "peak_rss_kib": 92756,
+            "cpu_ms": 106.459,
+            "returncode": 0,
+            "log": "experiments/comparison/results/arch-sculta-3.log",
+            "inspection": {
+              "glb_bytes": 156960,
+              "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+              "geometry_nodes": 38,
+              "triangles": 4288,
+              "watertight_mesh_nodes": 38,
+              "connected_mesh_shells": 38,
+              "edge_incidence": {
+                "2": 6432
+              },
+              "dimensional_checks": {
+                "opening_at_1m_height_m": 2.4000000953674316,
+                "envelope_m": [
+                  3.5139999389648438,
+                  4.440000057220459,
+                  0.9630000293254852
+                ]
+              }
+            }
+          },
+          {
+            "wall_ms": 119.275,
+            "peak_rss_kib": 93012,
+            "cpu_ms": 115.731,
+            "returncode": 0,
+            "log": "experiments/comparison/results/arch-sculta-4.log",
+            "inspection": {
+              "glb_bytes": 156960,
+              "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+              "geometry_nodes": 38,
+              "triangles": 4288,
+              "watertight_mesh_nodes": 38,
+              "connected_mesh_shells": 38,
+              "edge_incidence": {
+                "2": 6432
+              },
+              "dimensional_checks": {
+                "opening_at_1m_height_m": 2.4000000953674316,
+                "envelope_m": [
+                  3.5139999389648438,
+                  4.440000057220459,
+                  0.9630000293254852
+                ]
+              }
+            }
+          },
+          {
+            "wall_ms": 140.102,
+            "peak_rss_kib": 93012,
+            "cpu_ms": 136.321,
+            "returncode": 0,
+            "log": "experiments/comparison/results/arch-sculta-5.log",
+            "inspection": {
+              "glb_bytes": 156960,
+              "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+              "geometry_nodes": 38,
+              "triangles": 4288,
+              "watertight_mesh_nodes": 38,
+              "connected_mesh_shells": 38,
+              "edge_incidence": {
+                "2": 6432
+              },
+              "dimensional_checks": {
+                "opening_at_1m_height_m": 2.4000000953674316,
+                "envelope_m": [
+                  3.5139999389648438,
+                  4.440000057220459,
+                  0.9630000293254852
+                ]
+              }
+            }
+          }
+        ],
+        "blender": [
+          {
+            "wall_ms": 2048.06,
+            "peak_rss_kib": 199588,
+            "cpu_ms": 2080.002,
+            "returncode": 1,
+            "log": "experiments/comparison/results/arch-blender-1.log"
+          },
+          {
+            "wall_ms": 2785.871,
+            "peak_rss_kib": 212092,
+            "cpu_ms": 2788.598,
+            "returncode": 1,
+            "log": "experiments/comparison/results/arch-blender-2.log"
+          },
+          {
+            "wall_ms": 3432.923,
+            "peak_rss_kib": 200176,
+            "cpu_ms": 3433.761,
+            "returncode": 1,
+            "log": "experiments/comparison/results/arch-blender-3.log"
+          },
+          {
+            "wall_ms": 2259.354,
+            "peak_rss_kib": 199464,
+            "cpu_ms": 2255.158,
+            "returncode": 1,
+            "log": "experiments/comparison/results/arch-blender-4.log"
+          },
+          {
+            "wall_ms": 2350.699,
+            "peak_rss_kib": 218992,
+            "cpu_ms": 2304.606,
+            "returncode": 1,
+            "log": "experiments/comparison/results/arch-blender-5.log"
+          }
+        ]
+      },
+      "summary": {
+        "sculta": {
+          "successes": 5,
+          "failures": 0,
+          "median_wall_ms": 117.239,
+          "median_peak_rss_kib": 92756,
+          "median_cpu_ms": 114.834,
+          "consistent_file_hash": true,
+          "inspection": {
+            "glb_bytes": 156960,
+            "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+            "geometry_nodes": 38,
+            "triangles": 4288,
+            "watertight_mesh_nodes": 38,
+            "connected_mesh_shells": 38,
+            "edge_incidence": {
+              "2": 6432
+            },
+            "dimensional_checks": {
+              "opening_at_1m_height_m": 2.4000000953674316,
+              "envelope_m": [
+                3.5139999389648438,
+                4.440000057220459,
+                0.9630000293254852
+              ]
+            }
+          }
+        },
+        "blender": {
+          "successes": 0,
+          "failures": 5
+        }
+      }
+    },
+    "gear": {
+      "sculta_source": "experiments/mechanical/benchmark-pinion.sculta",
+      "sculta_source_sha256": "f9172fe93349f1035fbcdc1b64dbb935660f964c12830375f43dd5bb2f2d4f1f",
+      "runs": {
+        "sculta": [
+          {
+            "wall_ms": 23.662,
+            "peak_rss_kib": 93780,
+            "cpu_ms": 17.965,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-1.log",
+            "inspection": {
+              "glb_bytes": 37592,
+              "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+              "geometry_nodes": 1,
+              "triangles": 1088,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 1632
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.50000081679012,
+                "root_diameter_mm": 21.863220668300116,
+                "bore_diameter_mm": 5.000000109277819,
+                "thickness_mm": 4.999999888241291,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 11.542,
+            "peak_rss_kib": 96468,
+            "cpu_ms": 11.287,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-2.log",
+            "inspection": {
+              "glb_bytes": 37592,
+              "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+              "geometry_nodes": 1,
+              "triangles": 1088,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 1632
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.50000081679012,
+                "root_diameter_mm": 21.863220668300116,
+                "bore_diameter_mm": 5.000000109277819,
+                "thickness_mm": 4.999999888241291,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 10.137,
+            "peak_rss_kib": 96852,
+            "cpu_ms": 9.808,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-3.log",
+            "inspection": {
+              "glb_bytes": 37592,
+              "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+              "geometry_nodes": 1,
+              "triangles": 1088,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 1632
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.50000081679012,
+                "root_diameter_mm": 21.863220668300116,
+                "bore_diameter_mm": 5.000000109277819,
+                "thickness_mm": 4.999999888241291,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 10.958,
+            "peak_rss_kib": 97108,
+            "cpu_ms": 10.547,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-4.log",
+            "inspection": {
+              "glb_bytes": 37592,
+              "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+              "geometry_nodes": 1,
+              "triangles": 1088,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 1632
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.50000081679012,
+                "root_diameter_mm": 21.863220668300116,
+                "bore_diameter_mm": 5.000000109277819,
+                "thickness_mm": 4.999999888241291,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 12.467,
+            "peak_rss_kib": 97620,
+            "cpu_ms": 11.774,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-sculta-5.log",
+            "inspection": {
+              "glb_bytes": 37592,
+              "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+              "geometry_nodes": 1,
+              "triangles": 1088,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 1632
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.50000081679012,
+                "root_diameter_mm": 21.863220668300116,
+                "bore_diameter_mm": 5.000000109277819,
+                "thickness_mm": 4.999999888241291,
+                "tooth_peaks": 20
+              }
+            }
+          }
+        ],
+        "blender": [
+          {
+            "wall_ms": 3868.716,
+            "peak_rss_kib": 225484,
+            "cpu_ms": 3830.591,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-1.log",
+            "inspection": {
+              "glb_bytes": 69056,
+              "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+              "geometry_nodes": 1,
+              "triangles": 1616,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 2424
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.500002568298548,
+                "root_diameter_mm": 21.86392869863281,
+                "bore_diameter_mm": 5.000000406481674,
+                "thickness_mm": 5.000000353902578,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 2900.688,
+            "peak_rss_kib": 244540,
+            "cpu_ms": 2851.732,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-2.log",
+            "inspection": {
+              "glb_bytes": 69056,
+              "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+              "geometry_nodes": 1,
+              "triangles": 1616,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 2424
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.500002568298548,
+                "root_diameter_mm": 21.86392869863281,
+                "bore_diameter_mm": 5.000000406481674,
+                "thickness_mm": 5.000000353902578,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 2968.574,
+            "peak_rss_kib": 231204,
+            "cpu_ms": 2976.195,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-3.log",
+            "inspection": {
+              "glb_bytes": 69056,
+              "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+              "geometry_nodes": 1,
+              "triangles": 1616,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 2424
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.500002568298548,
+                "root_diameter_mm": 21.86392869863281,
+                "bore_diameter_mm": 5.000000406481674,
+                "thickness_mm": 5.000000353902578,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 2398.042,
+            "peak_rss_kib": 207484,
+            "cpu_ms": 2390.028,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-4.log",
+            "inspection": {
+              "glb_bytes": 69056,
+              "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+              "geometry_nodes": 1,
+              "triangles": 1616,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 2424
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.500002568298548,
+                "root_diameter_mm": 21.86392869863281,
+                "bore_diameter_mm": 5.000000406481674,
+                "thickness_mm": 5.000000353902578,
+                "tooth_peaks": 20
+              }
+            }
+          },
+          {
+            "wall_ms": 2565.073,
+            "peak_rss_kib": 226684,
+            "cpu_ms": 2562.458,
+            "returncode": 0,
+            "log": "experiments/comparison/results/gear-blender-5.log",
+            "inspection": {
+              "glb_bytes": 69056,
+              "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+              "geometry_nodes": 1,
+              "triangles": 1616,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 2424
+              },
+              "dimensional_checks": {
+                "outside_diameter_mm": 27.500002568298548,
+                "root_diameter_mm": 21.86392869863281,
+                "bore_diameter_mm": 5.000000406481674,
+                "thickness_mm": 5.000000353902578,
+                "tooth_peaks": 20
+              }
+            }
+          }
+        ]
+      },
+      "summary": {
+        "sculta": {
+          "successes": 5,
+          "failures": 0,
+          "median_wall_ms": 11.542,
+          "median_peak_rss_kib": 96852,
+          "median_cpu_ms": 11.287,
+          "consistent_file_hash": true,
+          "inspection": {
+            "glb_bytes": 37592,
+            "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+            "geometry_nodes": 1,
+            "triangles": 1088,
+            "watertight_mesh_nodes": 1,
+            "connected_mesh_shells": 1,
+            "edge_incidence": {
+              "2": 1632
+            },
+            "dimensional_checks": {
+              "outside_diameter_mm": 27.50000081679012,
+              "root_diameter_mm": 21.863220668300116,
+              "bore_diameter_mm": 5.000000109277819,
+              "thickness_mm": 4.999999888241291,
+              "tooth_peaks": 20
+            }
+          }
+        },
+        "blender": {
+          "successes": 5,
+          "failures": 0,
+          "median_wall_ms": 2900.688,
+          "median_peak_rss_kib": 226684,
+          "median_cpu_ms": 2851.732,
+          "consistent_file_hash": true,
+          "inspection": {
+            "glb_bytes": 69056,
+            "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+            "geometry_nodes": 1,
+            "triangles": 1616,
+            "watertight_mesh_nodes": 1,
+            "connected_mesh_shells": 1,
+            "edge_incidence": {
+              "2": 2424
+            },
+            "dimensional_checks": {
+              "outside_diameter_mm": 27.500002568298548,
+              "root_diameter_mm": 21.86392869863281,
+              "bore_diameter_mm": 5.000000406481674,
+              "thickness_mm": 5.000000353902578,
+              "tooth_peaks": 20
+            }
+          }
+        }
+      }
+    },
+    "scaffold": {
+      "sculta_source": "public/assets/biology/scaffold.sculta",
+      "sculta_source_sha256": "84d73f7a0fa23f26860129f08fee077951bb3d53246921a9eb6b274e1fd995d0",
+      "runs": {
+        "sculta": [
+          {
+            "wall_ms": 121.92,
+            "peak_rss_kib": 97620,
+            "cpu_ms": 119.37,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-1.log",
+            "inspection": {
+              "glb_bytes": 60416,
+              "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+              "geometry_nodes": 1,
+              "triangles": 2050,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3075
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  29.999999329447746,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002308127782,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.031019988211
+              }
+            }
+          },
+          {
+            "wall_ms": 105.296,
+            "peak_rss_kib": 98004,
+            "cpu_ms": 104.915,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-2.log",
+            "inspection": {
+              "glb_bytes": 60416,
+              "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+              "geometry_nodes": 1,
+              "triangles": 2050,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3075
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  29.999999329447746,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002308127782,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.031019988211
+              }
+            }
+          },
+          {
+            "wall_ms": 86.625,
+            "peak_rss_kib": 98004,
+            "cpu_ms": 86.274,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-3.log",
+            "inspection": {
+              "glb_bytes": 60416,
+              "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+              "geometry_nodes": 1,
+              "triangles": 2050,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3075
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  29.999999329447746,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002308127782,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.031019988211
+              }
+            }
+          },
+          {
+            "wall_ms": 197.151,
+            "peak_rss_kib": 98004,
+            "cpu_ms": 196.823,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-4.log",
+            "inspection": {
+              "glb_bytes": 60416,
+              "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+              "geometry_nodes": 1,
+              "triangles": 2050,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3075
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  29.999999329447746,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002308127782,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.031019988211
+              }
+            }
+          },
+          {
+            "wall_ms": 224.196,
+            "peak_rss_kib": 98004,
+            "cpu_ms": 220.187,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-sculta-5.log",
+            "inspection": {
+              "glb_bytes": 60416,
+              "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+              "geometry_nodes": 1,
+              "triangles": 2050,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3075
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  29.999999329447746,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002308127782,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.031019988211
+              }
+            }
+          }
+        ],
+        "blender": [
+          {
+            "wall_ms": 2734.002,
+            "peak_rss_kib": 223792,
+            "cpu_ms": 2725.981,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-1.log",
+            "inspection": {
+              "glb_bytes": 85696,
+              "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+              "geometry_nodes": 1,
+              "triangles": 2118,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3177
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  30.000001192092896,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002696178854,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.0315132433225
+              }
+            }
+          },
+          {
+            "wall_ms": 2866.863,
+            "peak_rss_kib": 230260,
+            "cpu_ms": 2866.022,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-2.log",
+            "inspection": {
+              "glb_bytes": 85696,
+              "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+              "geometry_nodes": 1,
+              "triangles": 2118,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3177
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  30.000001192092896,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002696178854,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.0315132433225
+              }
+            }
+          },
+          {
+            "wall_ms": 2346.328,
+            "peak_rss_kib": 226928,
+            "cpu_ms": 2361.697,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-3.log",
+            "inspection": {
+              "glb_bytes": 85696,
+              "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+              "geometry_nodes": 1,
+              "triangles": 2118,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3177
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  30.000001192092896,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002696178854,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.0315132433225
+              }
+            }
+          },
+          {
+            "wall_ms": 3528.143,
+            "peak_rss_kib": 227804,
+            "cpu_ms": 3516.817,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-4.log",
+            "inspection": {
+              "glb_bytes": 85696,
+              "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+              "geometry_nodes": 1,
+              "triangles": 2118,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3177
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  30.000001192092896,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002696178854,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.0315132433225
+              }
+            }
+          },
+          {
+            "wall_ms": 3125.006,
+            "peak_rss_kib": 230592,
+            "cpu_ms": 3124.399,
+            "returncode": 0,
+            "log": "experiments/comparison/results/scaffold-blender-5.log",
+            "inspection": {
+              "glb_bytes": 85696,
+              "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+              "geometry_nodes": 1,
+              "triangles": 2118,
+              "watertight_mesh_nodes": 1,
+              "connected_mesh_shells": 1,
+              "edge_incidence": {
+                "2": 3177
+              },
+              "dimensional_checks": {
+                "envelope_mm": [
+                  30.000001192092896,
+                  12.000000104308128,
+                  24.000000208616257
+                ],
+                "midplane_pore_loops": 24,
+                "pore_mean_diameter_mm": 2.0000002696178854,
+                "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+                "volume_mm3": 7750.0315132433225
+              }
+            }
+          }
+        ]
+      },
+      "summary": {
+        "sculta": {
+          "successes": 5,
+          "failures": 0,
+          "median_wall_ms": 121.92,
+          "median_peak_rss_kib": 98004,
+          "median_cpu_ms": 119.37,
+          "consistent_file_hash": true,
+          "inspection": {
+            "glb_bytes": 60416,
+            "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+            "geometry_nodes": 1,
+            "triangles": 2050,
+            "watertight_mesh_nodes": 1,
+            "connected_mesh_shells": 1,
+            "edge_incidence": {
+              "2": 3075
+            },
+            "dimensional_checks": {
+              "envelope_mm": [
+                29.999999329447746,
+                12.000000104308128,
+                24.000000208616257
+              ],
+              "midplane_pore_loops": 24,
+              "pore_mean_diameter_mm": 2.0000002308127782,
+              "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+              "volume_mm3": 7750.031019988211
+            }
+          }
+        },
+        "blender": {
+          "successes": 5,
+          "failures": 0,
+          "median_wall_ms": 2866.863,
+          "median_peak_rss_kib": 227804,
+          "median_cpu_ms": 2866.022,
+          "consistent_file_hash": true,
+          "inspection": {
+            "glb_bytes": 85696,
+            "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+            "geometry_nodes": 1,
+            "triangles": 2118,
+            "watertight_mesh_nodes": 1,
+            "connected_mesh_shells": 1,
+            "edge_incidence": {
+              "2": 3177
+            },
+            "dimensional_checks": {
+              "envelope_mm": [
+                30.000001192092896,
+                12.000000104308128,
+                24.000000208616257
+              ],
+              "midplane_pore_loops": 24,
+              "pore_mean_diameter_mm": 2.0000002696178854,
+              "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+              "volume_mm3": 7750.0315132433225
+            }
+          }
+        }
+      }
+    }
+  }
+}

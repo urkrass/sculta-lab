@@ -1,0 +1,4 @@
+OK [88.87ms] parts=1 unit=mm
+- scaffold: V=976 F=2044 WT=ok NM=0 B=0 g=24 vol=6895.661 bbox=[-15.00,-12.00,-6.00]..[15.00,12.00,6.00] size=[30.00,24.00,12.00]
+  tags: back(2) bottom(538) front(2) left(2) right(2) side(960) top(538)
+diff: +scaffold (vol=6895.661)

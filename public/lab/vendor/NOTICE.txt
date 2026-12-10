@@ -1,0 +1,11 @@
+Sculta browser runtime
+Upstream: https://github.com/wrong-nebula/sculta
+Source revision c2d1aa94b5be42c4445678d0114efd30eaaed51a
+GPL version 3; see COPYING.
+Corresponding upstream tree and build scripts: sculta-source-c2d1aa9.tar.gz
+Upstream build: npm run build:wasm from the extracted tree, with Rust wasm32 target.
+Lab-side browser source is available in ../ and the GitHub repository.
+Source artifact is the exact source-tree revision from which the distributed
+upstream-tracked WASM and loader were obtained. The upstream npm WASM build has a
+different hash. A byte-identical rebuild with the upstream build environment
+has not been established.

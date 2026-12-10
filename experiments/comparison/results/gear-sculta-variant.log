@@ -1,0 +1,4 @@
+OK [8.12ms] parts=1 unit=mm
+- pinion: V=640 F=960 WT=ok NM=0 B=0 g=1 vol=3346.835 bbox=[-16.25,-16.25,-2.50]..[16.25,16.25,2.50] size=[32.50,32.50,5.00]
+  tags: bottom(320) hole(32) side(288) top(320)
+diff: +pinion (vol=3346.835)

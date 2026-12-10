@@ -1,0 +1,2 @@
+position = floor(2.5)
+part = box(position,2,2)

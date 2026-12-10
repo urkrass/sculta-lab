@@ -1,0 +1,165 @@
+{
+  "native_cli": {
+    "version": "forma 0.4.6",
+    "parts": {
+      "base": {
+        "tris": 216,
+        "genus": 2,
+        "volume": 3472.3803450314213,
+        "size": [
+          42.0,
+          21.999999999999996,
+          4.0
+        ]
+      },
+      "cap": {
+        "tris": 256,
+        "genus": 1,
+        "volume": 618.0461401470933,
+        "size": [
+          14.0,
+          14.0,
+          6.0
+        ]
+      }
+    },
+    "files": {
+      "step": {
+        "bytes": 15545,
+        "sha256": "aaa41572c1c3db3d1f6a2c79304911c2aa9e7e730e2e629a92ca39e16bbcd1c3"
+      },
+      "svg": {
+        "bytes": 56224,
+        "sha256": "488efceeff197ca45700ccb9e3decebf13beed439570b903ed298ecd87c1142f"
+      },
+      "png": {
+        "bytes": 11069,
+        "sha256": "343c393e4f71efb9ebbd7f8a1d28171fe43375b4ef2af1b0f8de9bfd381944f8"
+      },
+      "glb": {
+        "bytes": 21244,
+        "sha256": "a5930fd0d651627d59bf26f3117e4dc9917236ae424acde07bb4a46526dd0dad"
+      }
+    }
+  },
+  "wasm_cli": {
+    "version": "sculta 0.4.6",
+    "parts": {
+      "base": {
+        "tris": 216,
+        "genus": 2,
+        "volume": 3472.3803450314213,
+        "size": [
+          42,
+          21.999999999999996,
+          4
+        ]
+      },
+      "cap": {
+        "tris": 256,
+        "genus": 1,
+        "volume": 618.0461401470933,
+        "size": [
+          14,
+          14,
+          6
+        ]
+      }
+    },
+    "files": {
+      "step": {
+        "bytes": 15554,
+        "sha256": "1f8ed2e3fdbf273fc3b85d3e5d69eff6df1778001ee8f607d5b57b1a9fdc3b6a"
+      },
+      "svg": {
+        "bytes": 56226,
+        "sha256": "1d260cd065a6782d8e3ae86f8f188509f4ab6b9ef1b17393847e2a27562e931d"
+      },
+      "png": {
+        "bytes": 11069,
+        "sha256": "343c393e4f71efb9ebbd7f8a1d28171fe43375b4ef2af1b0f8de9bfd381944f8"
+      },
+      "glb": {
+        "bytes": 21244,
+        "sha256": "2fbd10eb42c971d0e706c0056ec0a681e75795e9e2b7267764ac53ce0a3c3c1f"
+      }
+    }
+  },
+  "native_mcp": {
+    "server": {
+      "name": "forma-mcp",
+      "version": "0.4.6"
+    },
+    "protocol": "2024-11-05",
+    "tools": [
+      "eval",
+      "inspect",
+      "tx",
+      "export"
+    ],
+    "checkpoint_parse_error_and_strict_failure_rollback": "byte-identical GLB before and after",
+    "part_inspection": "- cap: V=128 F=128 WT=ok NM=0 B=0 g=1 vol=618.046 bbox=[-7.00,-7.00,4.00]..[7.00,7.00,10.00] size=[14.00,14.00,6.00]\n  tags: bore(32) bottom(32) side(32) top(32)\nunit=mm\nsync: rev=r3 render=r1(stale) export=r1(stale)\nfeatures(cap): size=[14.000,14.000,6.000] center=[0.000,0.000,7.000] sym=XYZ wall_min=2.986 wall_p01=2.986 wall_med=6.000 unit=mm\n  planes(2):\n    +z @ z=10.000 area=103.008 center=[0.000,0.000,10.000] span=[14.000,14.000,0.000]\n    -z @ z=4.000 area=103.008 center=[0.000,0.000,4.000] span=[14.000,14.000,0.000]\n  cylinders(2):\n    bore axis=+z r=4.000 d=8.000 h=6.000 center=[0.000,0.000,7.000] arc=360deg\n    boss axis=+z r=7.000 d=14.000 h=6.000 center=[0.000,0.000,7.000] arc=360deg",
+    "fused_export": {
+      "bytes": 21308,
+      "sha256": "c7326b34ba731cd3e62bc81219d18d11b92cc6bfc6436b44fa9914eb7459717a"
+    },
+    "step": {
+      "bytes": 15545,
+      "sha256": "aaa41572c1c3db3d1f6a2c79304911c2aa9e7e730e2e629a92ca39e16bbcd1c3"
+    }
+  },
+  "wasm_mcp": {
+    "server": {
+      "name": "sculta-mcp",
+      "version": "0.4.6"
+    },
+    "protocol": "2024-11-05",
+    "tools": [
+      "eval",
+      "inspect",
+      "tx",
+      "export"
+    ],
+    "checkpoint_parse_error_and_strict_failure_rollback": "byte-identical GLB before and after",
+    "part_inspection": "- cap: V=128 F=128 WT=ok NM=0 B=0 g=1 vol=618.046 bbox=[-7.00,-7.00,4.00]..[7.00,7.00,10.00] size=[14.00,14.00,6.00]\n  tags: bore(32) bottom(32) side(32) top(32)\nunit=mm\nsync: rev=r3 render=r1(stale) export=r1(stale)\nfeatures(cap): size=[14.000,14.000,6.000] center=[0.000,0.000,7.000] sym=XYZ wall_min=2.986 wall_p01=2.986 wall_med=4.493 unit=mm\n  planes(2):\n    +z @ z=10.000 area=103.008 center=[0.000,0.000,10.000] span=[14.000,14.000,0.000]\n    -z @ z=4.000 area=103.008 center=[0.000,0.000,4.000] span=[14.000,14.000,0.000]\n  cylinders(2):\n    bore axis=+z r=4.000 d=8.000 h=6.000 center=[0.000,0.000,7.000] arc=360deg\n    boss axis=+z r=7.000 d=14.000 h=6.000 center=[0.000,0.000,7.000] arc=360deg",
+    "fused_export": {
+      "bytes": 21244,
+      "sha256": "2fbd10eb42c971d0e706c0056ec0a681e75795e9e2b7267764ac53ce0a3c3c1f"
+    },
+    "step": {
+      "bytes": 15554,
+      "sha256": "1f8ed2e3fdbf273fc3b85d3e5d69eff6df1778001ee8f607d5b57b1a9fdc3b6a"
+    }
+  },
+  "native_glb_reimport_bore_diameters_mm": [
+    8.000000004967086,
+    5.99999996809053,
+    5.9999999680905285
+  ],
+  "wasm_embed": {
+    "observation": "strict parts=2 base_genus=2 bytes=21244 rollback=byte-identical",
+    "glb": {
+      "bytes": 21244,
+      "sha256": "2fbd10eb42c971d0e706c0056ec0a681e75795e9e2b7267764ac53ce0a3c3c1f"
+    }
+  },
+  "native_embed": {
+    "observation": "strict parts=2 base_genus=2 bytes=21308 rollback=byte-identical\nrollback input error: line 2: absent(): unknown function 'absent'; accepted: box, cyl, cylinder, prism, cone, frustum, sphere, torus, revolve, arc_tube, tube, extrude2d, pipe, hollow_cyl, loft, sheet, thread, helix, sweep, text3d, text, gear, load, import, load_scene, load_solid, bezier, nurbs, bspline, clearance, section, features, facts, checkpoint, rollback, undo, units, unit, del, remove, group, inst, instance, sqrt, sin, cos, tan, asin, acos, atan, atan2, abs, deg, rad, add, union, cut, sub, diff, intersect, bevel, shell, extrude, inset, subsurf, subdiv, move, translate, rot, rotate, scale, align_z0, align, on, place_on, mat, material, color, mirror, pattern_linear, array, pattern_radial, radial, decimate, lod, smooth, flat, solidify, deform, unwrap, uv, remesh, bisect, group",
+    "glb": {
+      "bytes": 21308,
+      "sha256": "c7326b34ba731cd3e62bc81219d18d11b92cc6bfc6436b44fa9914eb7459717a"
+    }
+  },
+  "cli_cross_runtime_byte_identical": {
+    "glb": false,
+    "png": true,
+    "step": false,
+    "svg": false
+  },
+  "cli_cross_runtime_payload_comparison": {
+    "glb_binary_chunk_equal": true,
+    "glb_manifest_equal_without_exporter_metadata": true,
+    "step_equal_after_brand_normalization": true,
+    "svg_equal_after_brand_normalization": true
+  }
+}

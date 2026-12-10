@@ -1,0 +1,58 @@
+# Stroschein-type drop bottle, after L. Webster Fox, 1894, Fig. 7.
+# Exact dimensions and internal profile are experimental assumptions in mm.
+units("mm")
+
+# The meridian goes up the outer wall and back down the inner wall.
+_flask_profile = [
+  (0, 0), (10.5, 0), (12.8, 0.45), (15.1, 1.4), (17.5, 3.1),
+  (19.6, 5.5), (21.3, 8.5), (22.6, 11.9), (23.4, 15.7), (23.7, 19.8),
+  (23.5, 23.8), (22.8, 27.8), (21.5, 31.6), (19.6, 35.1), (17.0, 38.3),
+  (14.2, 40.9), (11.1, 43.0), (8.3, 44.4), (6.5, 45.1), (5.7, 46.0),
+  (5.65, 48.5), (6.15, 49.0), (6.25, 49.65), (5.8, 50.15),
+  (4.8, 50.15), (4.73, 49.6), (4.73, 46.0), (5.35, 44.4), (7.8, 43.2),
+  (10.6, 41.9), (13.55, 39.85), (16.15, 37.4), (18.6, 34.3), (20.4, 31.0),
+  (21.65, 27.5), (22.38, 23.7), (22.55, 19.8), (22.3, 15.9), (21.5, 12.2),
+  (20.25, 8.95), (18.6, 6.1), (16.6, 4.15), (14.5, 2.7), (12.3, 1.9), (0, 1.9)
+]
+
+# Repeated first vertex closes the annular meridian away from the axis.
+# Capillary stays open through both expanded bulbs.
+_pipette_profile = [
+  (0.85, 6.0), (1.1, 6.8), (1.15, 15.0), (1.33, 32.4), (1.55, 37.2),
+  (2.05, 39.5), (2.9, 41.5), (3.65, 43.8), (4.20, 46.1), (4.55, 48.6),
+  (4.55, 50.28), (5.72, 50.44), (6.02, 50.74), (5.7, 51.23), (4.75, 51.55),
+  (2.9, 52.45), (2.30, 53.55), (2.25, 55.2), (2.43, 56.7), (3.65, 58.05),
+  (4.25, 59.5), (4.26, 61.6), (3.95, 64.9), (3.57, 67.25), (3.10, 68.05),
+  (2.60, 68.55), (2.32, 69.2), (2.32, 71.55),
+  (1.43, 71.55), (1.48, 68.65), (2.35, 67.2), (2.76, 66.3), (3.36, 61.5),
+  (3.37, 59.7), (2.95, 58.8), (1.65, 57.15), (1.37, 55.5), (1.39, 53.45),
+  (1.85, 52.20), (2.8, 51.10), (3.55, 49.8), (3.56, 48.65), (3.27, 46.25),
+  (2.8, 44.0), (2.1, 41.9), (1.24, 39.65), (0.72, 37.2), (0.59, 32.4),
+  (0.48, 15.0), (0.42, 6.0), (0.85, 6.0)
+]
+
+# Closed crown and open socket. The observed object shows a rubber nipple,
+# while the chosen wall profile, color and insertion depth are inferred.
+_nipple_profile = [
+  (2.95, 69.1), (3.74, 69.0), (4.12, 69.9), (3.92, 71.12), (3.42, 72.3),
+  (3.48, 73.12), (4.15, 74.4), (4.6, 76.0), (4.45, 78.0), (4.07, 80.0),
+  (4.17, 82.0), (4.75, 84.5), (5.05, 87.5), (5.05, 90.7), (4.72, 94.0),
+  (4.12, 96.5), (3.15, 98.2), (1.76, 99.12), (0, 99.4), (0, 98.0),
+  (1.43, 97.7), (2.55, 96.9), (3.28, 95.6), (3.7, 93.8), (3.95, 90.7),
+  (3.96, 87.55), (3.65, 84.65), (3.08, 82.2), (2.98, 80.0), (3.32, 77.9),
+  (3.48, 76.05), (3.03, 74.5), (2.50, 73.3), (2.48, 71.1), (2.55, 69.1), (2.95, 69.1)
+]
+
+_flask = revolve(_flask_profile, segs=96)
+_pipette = revolve(_pipette_profile, segs=96)
+_nipple = revolve(_nipple_profile, segs=72)
+
+flask = _flask | smooth(angle=43) | mat("thin blown glass", color=(0.82, 0.96, 0.95), transmission=0.99, roughness=0.065, ior=1.49)
+pipette = _pipette | smooth(angle=42) | mat("pipette glass", color=(0.75, 0.91, 0.95), transmission=0.98, roughness=0.075, ior=1.49)
+nipple = _nipple | smooth(angle=42) | mat("dark brown rubber, conjectural color", color=(0.25, 0.13, 0.093), roughness=0.61)
+
+# A half-space bisect retains +Y with capped faces and exposes the lumen.
+# Teal and ivory are diagram colors, unrelated to the original glass.
+flask = _flask | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("vessel section", color=(0.31, 0.70, 0.64), roughness=0.33, metallic=0.12)
+pipette = _pipette | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("capillary section", color=(0.9, 0.78, 0.45), roughness=0.38, metallic=0.08)
+nipple = _nipple | bisect(normal=(0,1,0), offset=0, clear_inner=true) | smooth(angle=30) | mat("rubber section", color=(0.48, 0.28, 0.21), roughness=0.59)

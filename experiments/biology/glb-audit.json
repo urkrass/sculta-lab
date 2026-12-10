@@ -1,0 +1,1185 @@
+{
+  "dna": {
+    "bytes": 95024,
+    "meshNodes": 46,
+    "uniqueMeshes": 6,
+    "instantiatedTriangles": 6008,
+    "meshes": [
+      {
+        "name": "A_1",
+        "triangles": 44,
+        "bounds": [
+          0.1448754370212555,
+          0.9648745656013489,
+          -0.06499999761581421,
+          0.06499999761581421,
+          -0.37910211086273193,
+          0.060052115470170975
+        ],
+        "vertices": 24,
+        "signedVolumeM3": 0.01056731685769429,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "C_10",
+        "triangles": 44,
+        "bounds": [
+          0.04279034212231636,
+          0.3985096514225006,
+          2.994999885559082,
+          3.125,
+          -0.9520841836929321,
+          -0.11496580392122269
+        ],
+        "vertices": 24,
+        "signedVolumeM3": 0.010567325442718675,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "G_10",
+        "triangles": 44,
+        "bounds": [
+          0.29282039403915405,
+          0.6485396027565002,
+          2.994999885559082,
+          3.125,
+          -0.08419439941644669,
+          0.7529144287109375
+        ],
+        "vertices": 24,
+        "signedVolumeM3": 0.010567203781613632,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "T_1",
+        "triangles": 44,
+        "bounds": [
+          -0.6895545721054077,
+          0.13044455647468567,
+          -0.06499999761581421,
+          0.06499999761581421,
+          -0.7247321009635925,
+          -0.2855778932571411
+        ],
+        "vertices": 24,
+        "signedVolumeM3": 0.010567317194298301,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "backbone_A",
+        "triangles": 2036,
+        "bounds": [
+          -1.0438263416290283,
+          1.0442079305648804,
+          -0.08891043066978455,
+          7.227538585662842,
+          -1.0423616170883179,
+          1.0422635078430176
+        ],
+        "vertices": 1020,
+        "signedVolumeM3": 0.4562092517041824,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "backbone_B",
+        "triangles": 2036,
+        "bounds": [
+          -1.0444759130477905,
+          1.0444345474243164,
+          -0.08982285857200623,
+          7.228526592254639,
+          -1.042461633682251,
+          1.0432674884796143
+        ],
+        "vertices": 1020,
+        "signedVolumeM3": 0.45620947149631036,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 4248,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "cell": {
+    "bytes": 161640,
+    "meshNodes": 30,
+    "uniqueMeshes": 13,
+    "instantiatedTriangles": 12108,
+    "meshes": [
+      {
+        "name": "cell_cutaway_base",
+        "triangles": 188,
+        "bounds": [
+          -4.06804895401001,
+          4.22907018661499,
+          -1.399999976158142,
+          -0.20000000298023224,
+          -2.6589138507843018,
+          3.010258436203003
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 24.85628810367022,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "cristae_0",
+        "triangles": 740,
+        "bounds": [
+          1.868098497390747,
+          2.8337740898132324,
+          0.2199999988079071,
+          0.2800000011920929,
+          0.4818822145462036,
+          1.4191131591796875
+        ],
+        "vertices": 372,
+        "signedVolumeM3": 0.006288679270974549,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "cristae_1",
+        "triangles": 740,
+        "bounds": [
+          -2.790121555328369,
+          -1.7108474969863892,
+          0.2199999988079071,
+          0.2800000011920929,
+          0.5911454558372498,
+          1.4633362293243408
+        ],
+        "vertices": 372,
+        "signedVolumeM3": 0.006288748222652938,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "er_cisterna_0",
+        "triangles": 596,
+        "bounds": [
+          -1.6964259147644043,
+          1.079885721206665,
+          0.0061390213668346405,
+          0.37263932824134827,
+          -0.8719340562820435,
+          0.8866384029388428
+        ],
+        "vertices": 300,
+        "signedVolumeM3": 0.08779019667161364,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "er_cisterna_1",
+        "triangles": 596,
+        "bounds": [
+          -1.716097116470337,
+          1.1384886503219604,
+          0.14550992846488953,
+          0.5139064192771912,
+          -1.0268335342407227,
+          0.9141350984573364
+        ],
+        "vertices": 300,
+        "signedVolumeM3": 0.0924904736953472,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "er_cisterna_2",
+        "triangles": 596,
+        "bounds": [
+          -1.7344874143600464,
+          1.1950565576553345,
+          0.2874647080898285,
+          0.6543525457382202,
+          -1.3492560386657715,
+          0.9432010054588318
+        ],
+        "vertices": 300,
+        "signedVolumeM3": 0.09770934690395236,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "er_cisterna_3",
+        "triangles": 596,
+        "bounds": [
+          -1.7515556812286377,
+          1.2412323951721191,
+          0.42597633600234985,
+          0.7942311763763428,
+          -1.624796748161316,
+          0.9686189293861389
+        ],
+        "vertices": 300,
+        "signedVolumeM3": 0.10356208946989093,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "golgi_cisterna_0",
+        "triangles": 260,
+        "bounds": [
+          1.2881605625152588,
+          2.7224507331848145,
+          0.0785437747836113,
+          0.25363123416900635,
+          -0.9685477614402771,
+          -0.3843330144882202
+        ],
+        "vertices": 132,
+        "signedVolumeM3": 0.023571572096911755,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "membrane_rim",
+        "triangles": 720,
+        "bounds": [
+          -4.1598029136657715,
+          4.327767848968506,
+          -0.25,
+          -0.07000000029802322,
+          -2.7571659088134766,
+          3.172217607498169
+        ],
+        "vertices": 360,
+        "signedVolumeM3": 0.5402718578115467,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "mitochondrion_0",
+        "triangles": 140,
+        "bounds": [
+          1.7274377346038818,
+          2.9677364826202393,
+          -0.10000000149011612,
+          0.23000000417232513,
+          0.3970872461795807,
+          1.5456701517105103
+        ],
+        "vertices": 72,
+        "signedVolumeM3": 0.20716273535465646,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "nucleolus",
+        "triangles": 528,
+        "bounds": [
+          -1.1299999952316284,
+          -0.3700000047683716,
+          1.149999976158142,
+          1.5499999523162842,
+          -0.3499999940395355,
+          0.27000001072883606
+        ],
+        "vertices": 266,
+        "signedVolumeM3": 0.0959022232308411,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "nucleus",
+        "triangles": 960,
+        "bounds": [
+          -1.899999976158142,
+          0.800000011920929,
+          -0.4000000059604645,
+          1.440000057220459,
+          -1.2200000286102295,
+          0.9200000166893005
+        ],
+        "vertices": 482,
+        "signedVolumeM3": 5.477813171671642,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "vesicle_0",
+        "triangles": 308,
+        "bounds": [
+          3,
+          3.319999933242798,
+          -0.10000000149011612,
+          0.14000000059604645,
+          -0.13648991286754608,
+          0.13648991286754608
+        ],
+        "vertices": 156,
+        "signedVolumeM3": 0.010699820185308781,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 6968,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "vascular": {
+    "bytes": 45156,
+    "meshNodes": 15,
+    "uniqueMeshes": 8,
+    "instantiatedTriangles": 2068,
+    "meshes": [
+      {
+        "name": "ascending_trunk",
+        "triangles": 164,
+        "bounds": [
+          -0.2521415948867798,
+          0.5711091160774231,
+          -0.11830620467662811,
+          2.468306303024292,
+          -0.2595839202404022,
+          0.5104827880859375
+        ],
+        "vertices": 84,
+        "signedVolumeM3": 0.5456206993882735,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_1",
+        "triangles": 136,
+        "bounds": [
+          -0.1649838536977768,
+          2.0130176544189453,
+          2.1711833477020264,
+          3.989877223968506,
+          -0.5146797895431519,
+          0.607126772403717
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.30876314874324107,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_10",
+        "triangles": 136,
+        "bounds": [
+          1.6257883310317993,
+          2.789158821105957,
+          4.5760722160339355,
+          5.305490970611572,
+          -2.7970972061157227,
+          -2.1187727451324463
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.04254509247911111,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_12",
+        "triangles": 136,
+        "bounds": [
+          -0.5932053327560425,
+          0.4565620720386505,
+          3.722665786743164,
+          4.77021598815918,
+          -3.243251085281372,
+          -1.7731108665466309
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.11108269880160451,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_13",
+        "triangles": 136,
+        "bounds": [
+          -0.5288512110710144,
+          0.27246853709220886,
+          4.576503753662109,
+          5.319500923156738,
+          -4.192577838897705,
+          -3.150664806365967
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.042721247515301236,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_2",
+        "triangles": 136,
+        "bounds": [
+          1.8040581941604614,
+          2.8867433071136475,
+          3.719857692718506,
+          4.681987762451172,
+          0.36017853021621704,
+          1.7765817642211914
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.10893813290123135,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_3",
+        "triangles": 136,
+        "bounds": [
+          2.1128363609313965,
+          2.879102945327759,
+          4.496714115142822,
+          5.547082901000977,
+          1.675890326499939,
+          2.7704920768737793
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.04737744355032033,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "branch_6",
+        "triangles": 136,
+        "bounds": [
+          2.958768367767334,
+          4.198832988739014,
+          4.491260528564453,
+          5.368714332580566,
+          -0.7408173680305481,
+          -0.18977923691272736
+        ],
+        "vertices": 70,
+        "signedVolumeM3": 0.04457831012251525,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 1116,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "epithelium": {
+    "bytes": 204332,
+    "meshNodes": 61,
+    "uniqueMeshes": 32,
+    "instantiatedTriangles": 16292,
+    "meshes": [
+      {
+        "name": "basal_substrate",
+        "triangles": 92,
+        "bounds": [
+          -4.86116886138916,
+          5.268159866333008,
+          -0.23999999463558197,
+          -0.10000000149011612,
+          -3.365830898284912,
+          3.916943311691284
+        ],
+        "vertices": 48,
+        "signedVolumeM3": 7.661131765973299,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_0",
+        "triangles": 188,
+        "bounds": [
+          -3.91621994972229,
+          -3.134495496749878,
+          -0.10000000149011612,
+          0.6800000071525574,
+          1.9160929918289185,
+          2.425816774368286
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.14924791923744282,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_1",
+        "triangles": 188,
+        "bounds": [
+          -3.15732741355896,
+          -1.516861915588379,
+          -0.10000000149011612,
+          0.6411499977111816,
+          1.9494742155075073,
+          3.347382068634033
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.061471447471896,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_10",
+        "triangles": 188,
+        "bounds": [
+          1.6851099729537964,
+          3.6039977073669434,
+          -0.10000000149011612,
+          0.6528000235557556,
+          0.5594111680984497,
+          2.151553153991699
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.627822127985805,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_11",
+        "triangles": 188,
+        "bounds": [
+          3.6339399814605713,
+          4.703588485717773,
+          -0.10000000149011612,
+          0.6668300032615662,
+          0.5544866919517517,
+          1.7936559915542603
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.36183442970892676,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_12",
+        "triangles": 188,
+        "bounds": [
+          -4.8189802169799805,
+          -3.356855630874634,
+          -0.10000000149011612,
+          0.7291200160980225,
+          -0.7548191547393799,
+          0.8744691610336304
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.4532269791581942,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_13",
+        "triangles": 188,
+        "bounds": [
+          -3.294022798538208,
+          -1.413204550743103,
+          -0.10000000149011612,
+          0.6114599704742432,
+          -0.787604808807373,
+          0.7273958325386047
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.4264801444794415,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_14",
+        "triangles": 188,
+        "bounds": [
+          -1.4457900524139404,
+          0.010302684269845486,
+          -0.10000000149011612,
+          0.7449100017547607,
+          -0.8716480135917664,
+          0.7490410208702087
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.458880175837111,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_15",
+        "triangles": 188,
+        "bounds": [
+          0.024704154580831528,
+          1.3983912467956543,
+          -0.10000000149011612,
+          0.6405500173568726,
+          -0.6919835805892944,
+          0.6785936951637268
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.0774261207651123,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_16",
+        "triangles": 188,
+        "bounds": [
+          1.3139464855194092,
+          3.248028039932251,
+          -0.10000000149011612,
+          0.6807199716567993,
+          -0.7903357744216919,
+          0.8267771601676941
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.7524057799510482,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_17",
+        "triangles": 188,
+        "bounds": [
+          3.2984471321105957,
+          5.202070236206055,
+          -0.10000000149011612,
+          0.7182499766349792,
+          -0.7005044221878052,
+          0.9163515567779541
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.7203784319585342,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_18",
+        "triangles": 188,
+        "bounds": [
+          -4.814119815826416,
+          -2.9384655952453613,
+          -0.10000000149011612,
+          0.6156399846076965,
+          -2.337723731994629,
+          -0.6426163911819458
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.579158955250874,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_19",
+        "triangles": 188,
+        "bounds": [
+          -2.9114937782287598,
+          -0.9144218564033508,
+          -0.10000000149011612,
+          0.7488200068473816,
+          -2.121663808822632,
+          -0.48344749212265015
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 2.0223333872279525,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_2",
+        "triangles": 188,
+        "bounds": [
+          -1.5645500421524048,
+          0.39539796113967896,
+          -0.10000000149011612,
+          0.7446399927139282,
+          1.7732205390930176,
+          3.8609819412231445
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 2.3736388415756986,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_20",
+        "triangles": 188,
+        "bounds": [
+          -0.9709879755973816,
+          0.38728177547454834,
+          -0.10000000149011612,
+          0.6298699975013733,
+          -1.9142578840255737,
+          -0.5947277545928955
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.9320870168550894,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_21",
+        "triangles": 188,
+        "bounds": [
+          0.23869000375270844,
+          1.8445029258728027,
+          -0.10000000149011612,
+          0.6945800185203552,
+          -2.096222162246704,
+          -0.530692994594574
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.4083045216893133,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_22",
+        "triangles": 188,
+        "bounds": [
+          1.809209942817688,
+          3.6955599784851074,
+          -0.10000000149011612,
+          0.7058699727058411,
+          -2.1234731674194336,
+          -0.560482919216156
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.6615015809742875,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_23",
+        "triangles": 188,
+        "bounds": [
+          3.6391677856445312,
+          4.989480018615723,
+          -0.10000000149011612,
+          0.6223800182342529,
+          -1.998964786529541,
+          -0.5545900464057922
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.9040748304504288,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_24",
+        "triangles": 188,
+        "bounds": [
+          -4.839102268218994,
+          -3.289645195007324,
+          -0.10000000149011612,
+          0.7499899864196777,
+          -2.6768486499786377,
+          -1.6265220642089844
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.4542378616968257,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_25",
+        "triangles": 188,
+        "bounds": [
+          -3.2292675971984863,
+          -1.3189141750335693,
+          -0.10000000149011612,
+          0.62117999792099,
+          -3.1712000370025635,
+          -1.9431275129318237
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.196989815713757,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_26",
+        "triangles": 188,
+        "bounds": [
+          -1.3674812316894531,
+          0.08124999701976776,
+          -0.10000000149011612,
+          0.707859992980957,
+          -3.3353099822998047,
+          -1.8981289863586426
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.0854190339778247,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_27",
+        "triangles": 188,
+        "bounds": [
+          -0.317390501499176,
+          1.5041005611419678,
+          -0.10000000149011612,
+          0.6924700140953064,
+          -3.312598705291748,
+          -1.8732908964157104
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.5155370595577524,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_28",
+        "triangles": 188,
+        "bounds": [
+          1.4852945804595947,
+          3.320533037185669,
+          -0.10000000149011612,
+          0.6313999891281128,
+          -3.238952875137329,
+          -1.7526308298110962
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.423930714400304,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_29",
+        "triangles": 188,
+        "bounds": [
+          3.3130242824554443,
+          4.234376430511475,
+          -0.10000000149011612,
+          0.7483900189399719,
+          -2.668445587158203,
+          -1.871094822883606
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.28422136164264966,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_3",
+        "triangles": 188,
+        "bounds": [
+          0.1469263881444931,
+          1.3646286725997925,
+          -0.10000000149011612,
+          0.6113200187683105,
+          1.911594033241272,
+          3.7193310260772705
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.0533049026552923,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_4",
+        "triangles": 188,
+        "bounds": [
+          1.177837610244751,
+          3.1754980087280273,
+          -0.10000000149011612,
+          0.7296199798583984,
+          1.8718115091323853,
+          3.517601251602173
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.68061570361219,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_5",
+        "triangles": 188,
+        "bounds": [
+          3.225097417831421,
+          3.6804635524749756,
+          -0.10000000149011612,
+          0.6661199927330017,
+          1.8453160524368286,
+          2.381669044494629
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 0.03843989750557599,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_6",
+        "triangles": 188,
+        "bounds": [
+          -4.407559871673584,
+          -2.906595468521118,
+          -0.10000000149011612,
+          0.6534600257873535,
+          0.4964912235736847,
+          1.9902383089065552
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.1803127114266818,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_7",
+        "triangles": 188,
+        "bounds": [
+          -2.9218599796295166,
+          -1.0768382549285889,
+          -0.10000000149011612,
+          0.7380300164222717,
+          0.4259638786315918,
+          2.130000114440918
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.9221240021858632,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_8",
+        "triangles": 188,
+        "bounds": [
+          -1.1104017496109009,
+          0.529198169708252,
+          -0.10000000149011612,
+          0.6100000143051147,
+          0.6296291947364807,
+          2.0489869117736816
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.219238039387144,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "epithelial_cell_9",
+        "triangles": 188,
+        "bounds": [
+          0.5040005445480347,
+          1.7914170026779175,
+          -0.10000000149011612,
+          0.7384300231933594,
+          0.6085060834884644,
+          2.0883560180664062
+        ],
+        "vertices": 96,
+        "signedVolumeM3": 1.1607432547693348,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      },
+      {
+        "name": "nucleus_0",
+        "triangles": 352,
+        "bounds": [
+          -3.6854300498962402,
+          -3.2254300117492676,
+          0.6100000143051147,
+          0.800000011920929,
+          1.9405100345611572,
+          2.3405098915100098
+        ],
+        "vertices": 178,
+        "signedVolumeM3": 0.017534240961532277,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 6084,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "scaffold": {
+    "bytes": 60416,
+    "meshNodes": 1,
+    "uniqueMeshes": 1,
+    "instantiatedTriangles": 2050,
+    "meshes": [
+      {
+        "name": "scaffold",
+        "triangles": 2050,
+        "bounds": [
+          -0.014999999664723873,
+          0.014999999664723873,
+          -0.006000000052154064,
+          0.006000000052154064,
+          -0.012000000104308128,
+          0.012000000104308128
+        ],
+        "vertices": 979,
+        "signedVolumeM3": 0.000007750031019988165,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 2050,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "vascular-fusion": {
+    "bytes": 86664,
+    "meshNodes": 1,
+    "uniqueMeshes": 1,
+    "instantiatedTriangles": 2528,
+    "meshes": [
+      {
+        "name": "fused_vascular_cast",
+        "triangles": 2528,
+        "bounds": [
+          -1.4110788106918335,
+          4.198832988739014,
+          -0.11830620467662811,
+          5.547082901000977,
+          -4.192577838897705,
+          2.7704920768737793
+        ],
+        "vertices": 1266,
+        "signedVolumeM3": 1.8715783427810115,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 2528,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "scaffold-tortuous": {
+    "bytes": 85736,
+    "meshNodes": 1,
+    "uniqueMeshes": 1,
+    "instantiatedTriangles": 3022,
+    "meshes": [
+      {
+        "name": "scaffold",
+        "triangles": 3022,
+        "bounds": [
+          -0.014999999664723873,
+          0.014999999664723873,
+          -0.006000000052154064,
+          0.006000000052154064,
+          -0.012000000104308128,
+          0.012000000104308128
+        ],
+        "vertices": 1443,
+        "signedVolumeM3": 0.000007577033313113913,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 3022,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  },
+  "scaffold-foam": {
+    "bytes": 147644,
+    "meshNodes": 1,
+    "uniqueMeshes": 1,
+    "instantiatedTriangles": 5774,
+    "meshes": [
+      {
+        "name": "foam",
+        "triangles": 5774,
+        "bounds": [
+          -0.012753310613334179,
+          0.013208553194999695,
+          -0.006000000052154064,
+          0.006500000134110451,
+          -0.00856840144842863,
+          0.009716442786157131
+        ],
+        "vertices": 2779,
+        "signedVolumeM3": 0.0000025031915191511067,
+        "nonTwoValenceEdges": 0,
+        "degenerateTrianglesAtRoundedPositions": 0,
+        "inconsistentWindingEdges": 0
+      }
+    ],
+    "totals": {
+      "triangles": 5774,
+      "nonTwoValenceEdges": 0,
+      "degenerateTrianglesAtRoundedPositions": 0,
+      "inconsistentWindingEdges": 0
+    }
+  }
+}

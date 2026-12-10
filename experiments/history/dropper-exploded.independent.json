@@ -1,0 +1,129 @@
+{
+  "meshes": 3,
+  "material_extensions": [
+    "KHR_materials_ior",
+    "KHR_materials_transmission"
+  ],
+  "materials": [
+    {
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4900000095367432
+        },
+        "KHR_materials_transmission": {
+          "transmissionFactor": 0.9900000095367432
+        }
+      },
+      "name": "thin blown glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6382832527160645,
+          0.9114076495170593,
+          0.8900055289268494,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.06499999761581421
+      }
+    },
+    {
+      "name": "dark brown rubber, conjectural color",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.05087608844041824,
+          0.015325203537940979,
+          0.008970615454018116,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.6100000143051147
+      }
+    },
+    {
+      "extensions": {
+        "KHR_materials_ior": {
+          "ior": 1.4900000095367432
+        },
+        "KHR_materials_transmission": {
+          "transmissionFactor": 0.9800000190734863
+        }
+      },
+      "name": "pipette glass",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.5225216150283813,
+          0.8073461055755615,
+          0.8900055289268494,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.07500000298023224
+      }
+    }
+  ],
+  "parts": {
+    "flask": {
+      "triangles": 8256,
+      "welded_vertices": 4130,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 8766.9655399,
+      "bounds_mm": [
+        [
+          -23.7,
+          -23.7,
+          0.0
+        ],
+        [
+          23.7,
+          23.7,
+          50.15
+        ]
+      ]
+    },
+    "nipple": {
+      "triangles": 4752,
+      "welded_vertices": 2378,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 825.5338625,
+      "bounds_mm": [
+        [
+          -5.05,
+          -5.05,
+          147.0
+        ],
+        [
+          5.05,
+          5.05,
+          177.39999
+        ]
+      ]
+    },
+    "pipette": {
+      "triangles": 9600,
+      "welded_vertices": 4800,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 802.3223852,
+      "bounds_mm": [
+        [
+          -6.02,
+          -6.02,
+          59.0
+        ],
+        [
+          6.02,
+          6.02,
+          124.55
+        ]
+      ]
+    }
+  }
+}

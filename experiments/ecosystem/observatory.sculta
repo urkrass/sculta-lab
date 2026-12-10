@@ -1,0 +1,11 @@
+# Ersatz environment generated using Sculta only after the RootCause availability test.
+ground = cyl(1.55,0.14,segs=48,z0=-0.31)
+  | mat("Basalt",color=(0.20,0.24,0.27),roughness=0.91)
+stage = cyl(0.79,0.17,segs=12,z0=-0.17) | bevel(top_rim,0.014)
+  | mat("Cinder slab",color=(0.33,0.34,0.35),roughness=0.87)
+def post(x,y,h) = cyl(0.095,h,segs=6,at=(x,y,-0.17+h/2))
+pillar_a = post(-0.91,0.70,0.43) | mat("Weathered basalt",color=(0.35,0.42,0.41),roughness=0.89)
+pillar_b = post(-0.52,1.12,0.61) | mat("Weathered basalt",color=(0.35,0.42,0.41),roughness=0.89)
+pillar_c = post(0.04,1.18,0.80) | mat("Weathered basalt",color=(0.35,0.42,0.41),roughness=0.89)
+pillar_d = post(0.66,0.99,0.61) | mat("Weathered basalt",color=(0.35,0.42,0.41),roughness=0.89)
+pillar_e = post(1.08,0.56,0.43) | mat("Weathered basalt",color=(0.35,0.42,0.41),roughness=0.89)

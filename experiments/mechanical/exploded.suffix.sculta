@@ -1,0 +1,11 @@
+
+# Pull up the gears, keyed shafts and rings so the uncaged balls can be inspected.
+bearing_input_outer = bearing_input_outer | move(0,0,7)
+bearing_output_outer = bearing_output_outer | move(0,0,7)
+bearing_input_inner = bearing_input_inner | move(0,0,15)
+bearing_output_inner = bearing_output_inner | move(0,0,15)
+pinion = pinion | move(0,0,22)
+wheel = wheel | move(0,0,22)
+shaft_input = shaft_input | move(0,0,35)
+shaft_output = shaft_output | move(0,0,35)
+bolt = bolt | move(0,0,11)

@@ -1,0 +1,84 @@
+{
+  "history": {
+    "observation": [
+      ["Geometry audit", "All three STEP solids passed an independent Open CASCADE import and validity check. The minimum modelled channel diameter is 0.84 mm."]
+    ]
+  },
+  "mechanical": {
+    "observation": [
+      ["Motion checks", "The exported gear profiles cleared 181 sampled coupled poses with a minimum gap of 0.0498 mm. A separate 25-pose check covered one turn of the threaded assembly."],
+      ["STEP validation", "Open CASCADE accepted 27 closed solids. Editable feature history remains in the Sculta recipe."]
+    ]
+  },
+  "architecture": {
+    "observation": [
+      ["Seed batch", "100 strict successes and 100 distinct geometry signatures. Native process median 31.8 ms, p95 79.0 ms and median 4.25 MiB peak RSS. No welded boundary or edge-valence defects in the exported meshes."]
+    ],
+    "links": [
+      ["Download all 100 assets", "assets/architecture/architecture-100-building-assets.zip", true],
+      ["Per-seed measurements", "assets/architecture/benchmark.csv", true]
+    ]
+  },
+  "live": {
+    "observation": [
+      ["Browser measurements", "48 mixed values and 14 boundary cases generated and drew successfully using headless Chromium with software WebGL. Native hardware performance remains unmeasured."]
+    ]
+  },
+  "ecosystem": {
+    "observation": [
+      ["Executed", "Hullyeah conditioned the mesh, BoneDry generated a GLB animation, and Jolteon rendered the scene. The final rig used an explicit swept-collision lint bypass after the strict run rejected collisions."],
+      ["Environment", "RootCause was unavailable at the public surfaces tested. Sculta generated the separate stone observatory."]
+    ],
+    "links": [["Companion result JSON", "records/companions-summary.json", true]],
+    "plates": [
+      ["assets/ecosystem/pose-rest.png", "Jolteon · original azimuth"],
+      ["assets/ecosystem/pose-24.png", "Jolteon · alternate animation sample"]
+    ]
+  },
+  "stress": {
+    "description": "Two release builds faced large cuts, narrow walls, irregular geometry and retained-state edits. A successful topology check was sometimes compatible with an incorrect shape.",
+    "observation": [
+      ["Large workloads", "Both backends produced exports for 240 separate cutters, 240 intersecting cutters, a 64,512-triangle specimen and 320 named parts. The intersecting case contained 208 disconnected components."],
+      ["Thin walls", "The 100 nm wall case passed strict checks but retained 2.8333 mm³ against an analytical 5.0 mm³. The tested 1 µm case failed."],
+      ["Transactions", "Both MCP backends handled 120 edits and retained a byte-identical previous export after two rejected edits. Explicit rollback restored the baseline."]
+    ],
+    "links": [
+      ["Download raw stress summary", "records/stress-summary.json", true],
+      ["Inputs, errors and export audits", "https://github.com/urkrass/sculta-lab/tree/main/experiments/stress"]
+    ]
+  },
+  "comparison": {
+    "description": "Three matched models made independently in Blender Python and Sculta, then posed and lit consistently. Each backend and object ran five times in a fresh application process including GLB export.",
+    "observation": [
+      ["Gothic arch", "Median 131.49 ms in Sculta and 2,411.63 ms in Blender. The paired renders had 99.89% silhouette overlap."],
+      ["Spur gear", "Median 11.31 ms in Sculta and 2,326.57 ms in Blender. The paired renders had 99.68% silhouette overlap."],
+      ["Porous scaffold", "Median 93.02 ms in Sculta and 2,631.05 ms in Blender. The paired renders had 100% silhouette overlap."],
+      ["Interpretation", "All final outputs passed the independent validation. Startup time is included. Resident-process speed and AI agent token usage were unmeasured."]
+    ],
+    "links": [
+      ["Download measurements", "assets/compare/comparison-summary.json", true],
+      ["Comparison source and methodology", "https://github.com/urkrass/sculta-lab/tree/main/experiments/comparison"]
+    ],
+    "plates": [
+      ["assets/compare/arch-comparison.webp", "Gothic arch · Sculta left, Blender right"],
+      ["assets/compare/gear-comparison.webp", "Spur gear · Sculta left, Blender right"],
+      ["assets/compare/scaffold-comparison.webp", "Through-pore scaffold · Sculta left, Blender right"]
+    ]
+  },
+  "research": {
+    "description": "Sculta is useful as a fast, scripted geometry stage for bounded asset families. Promote each output after independent validation of dimensions, topology and target-engine behaviour.",
+    "observation": [
+      ["Game production", "Prototype modular assets and environment variations. Verify movement, draw calls and UV requirements in the destination game."],
+      ["History and science", "Keep measured evidence, geometry assumptions and visual styling separately traceable. Use reference geometry for quantitative claims."],
+      ["Teaching", "Expose one parameter at a time, show the measured result and label schematic scale. Keep the source and a static render available."],
+      ["Distribution", "The browser distributes a GPLv3 Sculta engine with its pinned source. Review the integration and asset rights before incorporating the lab into another product."]
+    ],
+    "links": [
+      ["Full assessment", "https://github.com/urkrass/sculta-lab/blob/main/docs/assessment.md"],
+      ["Agent knowledge base", "https://github.com/urkrass/sculta-lab/blob/main/AGENTS.md"],
+      ["Browser benchmark data", "records/browser-benchmark.json", true],
+      ["Sculta corresponding source", "lab/vendor/sculta-source-c2d1aa9.tar.gz", true],
+      ["Sculta GPL notice", "lab/vendor/NOTICE.txt"]
+    ]
+  }
+}

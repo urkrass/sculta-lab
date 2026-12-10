@@ -1,0 +1,3 @@
+units("mm")
+vessel = box(100,100,100) | shell(0.0001,open_top=true)
+section(vessel,0)

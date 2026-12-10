@@ -1,0 +1,1 @@
+mesh = sphere(5,segs=64,rings=32)

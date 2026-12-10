@@ -1,0 +1,18 @@
+{
+  "byte_count": {
+    "native": 436724,
+    "wasm": 436724
+  },
+  "sha256": {
+    "native": "220872b58cdae377367ed0b5e16a609d28058bb3c952c235749f2b9884a05f83",
+    "wasm": "e5913fc3a5ceb256fab99474f778c6c128da4a698fa81b6645543aad8bcbf56e"
+  },
+  "different_bytes": 2018,
+  "same_materials": false,
+  "same_mesh_observations": true,
+  "volume_delta_mm3": {
+    "flask": 0.0,
+    "nipple": 0.0,
+    "pipette": 0.0
+  }
+}

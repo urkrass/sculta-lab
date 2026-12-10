@@ -1,0 +1,1 @@
+{"clean":true,"contacts":[{"a":"base","b":"cap","kind":"FlushContact","min_distance":0}],"critique":null,"findings":[],"text":"OK lint: 0 findings\ncontacts: base<->cap=CONTACT"}

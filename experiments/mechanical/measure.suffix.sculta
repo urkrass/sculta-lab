@@ -1,0 +1,11 @@
+
+section(pinion, 11.3)
+section(wheel, 11.3)
+section(bearing_input_inner, 5.9)
+section(bearing_input_outer, 5.9)
+section(nut, 2.0)
+clearance(pinion, wheel)
+clearance(pinion, shaft_input)
+clearance(bearing_input_inner, shaft_input)
+clearance(carrier_input, bearing_input_outer)
+clearance(bolt, nut)

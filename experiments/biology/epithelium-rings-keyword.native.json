@@ -1,0 +1,1 @@
+{"error":"line 5: sphere(): unknown keyword argument 'rings' (valid: r, radius, segs, segments, rot, rotate, at, center, z0)","ok":false}

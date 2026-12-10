@@ -1,0 +1,24 @@
+{
+  "format": "binary STL",
+  "mesh": {
+    "triangles": 32078,
+    "welded_vertices": 15959,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflicts": 0,
+    "collapsed_triangles": 0,
+    "signed_volume_mm3": 45092.6073353,
+    "bounds_mm": [
+      [
+        -29.0,
+        -28.0,
+        -6.0
+      ],
+      [
+        67.0,
+        28.0,
+        16.45
+      ]
+    ]
+  }
+}

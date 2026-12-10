@@ -1,0 +1,12 @@
+# gothic-arch compound box collision proxy. Units metres. Export separately from visible mesh.
+units("m")
+west_pier = box(0.48,0.84,1.9) | move(-1.43,0,0.95) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+west_arch_0 = extrude2d([(-1.56,1.9),(-1.4523223,2.6634043),(-1.118222,2.5211657),(-1.2,1.9)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+west_arch_1 = extrude2d([(-1.4523223,2.6634043),(-1.1376912,3.3672423),(-0.878461,3.1),(-1.118222,2.5211657)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+west_arch_2 = extrude2d([(-1.1376912,3.3672423),(-0.6406563,3.9565953),(-0.4970563,3.5970563),(-0.878461,3.1)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+west_arch_3 = extrude2d([(-0.6406563,3.9565953),(0,4.3854778),(0,3.978461),(-0.4970563,3.5970563)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+east_pier = box(0.48,0.84,1.9) | move(1.43,0,0.95) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+east_arch_0 = extrude2d([(1.56,1.9),(1.4523223,2.6634043),(1.118222,2.5211657),(1.2,1.9)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+east_arch_1 = extrude2d([(1.4523223,2.6634043),(1.1376912,3.3672423),(0.878461,3.1),(1.118222,2.5211657)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+east_arch_2 = extrude2d([(1.1376912,3.3672423),(0.6406563,3.9565953),(0.4970563,3.5970563),(0.878461,3.1)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")
+east_arch_3 = extrude2d([(0.6406563,3.9565953),(0,4.3854778),(0,3.978461),(0.4970563,3.5970563)],-0.375,0.375) | rot(90,0,0) | move(0,0,0) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("GateCollision")

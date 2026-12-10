@@ -1,0 +1,1422 @@
+{
+  "native": {
+    "bores_240": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 1887.041,
+      "peak_rss_kib": 12056,
+      "engine_ms": 1866.37777,
+      "parts": 1,
+      "engine_triangles": 8686,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 3865,
+        "edges": 13029,
+        "faces": 8686,
+        "tris": 8686,
+        "euler": -478,
+        "genus": 240,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 780.4499117137628,
+        "volume": 780.4499117137628,
+        "surface_area": 1293.1309629814448,
+        "bbox_min": [
+          -10.000000000000027,
+          -10.000000000000027,
+          -1.0000000000000007
+        ],
+        "bbox_max": [
+          10.000000000000027,
+          10.000000000000027,
+          1.0
+        ],
+        "size": [
+          20.000000000000053,
+          20.000000000000053,
+          2.000000000000001
+        ],
+        "tags": {
+          "back": 2,
+          "bottom": 2418,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 3840,
+          "top": 2420
+        }
+      },
+      "warnings": [],
+      "queries": [
+        "query: section(plate, z=0.000): loops=241 area=390.2250 perim=256.3405 xy=[-10.000,-10.000]..[10.000,10.000] size=[20.000,20.000]"
+      ],
+      "obj": {
+        "sha256": "15c86710c5a7df08815cc23a82847aafe72f5ac3ab22623d618667c69845245b",
+        "bytes": 258076,
+        "objects": 1,
+        "vertices": 3865,
+        "faces": 8686,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "intersecting_bores_240": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 1930.37,
+      "peak_rss_kib": 10372,
+      "engine_ms": 1811.560097,
+      "parts": 1,
+      "engine_triangles": 6872,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 3850,
+        "edges": 10308,
+        "faces": 6872,
+        "tris": 6872,
+        "euler": 414,
+        "genus": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 208,
+        "signed_volume": 756.2650371015985,
+        "volume": 756.2650371015985,
+        "surface_area": 1148.3495355012376,
+        "bbox_min": [
+          -9.999999999999998,
+          -9.999999999999998,
+          -1.0
+        ],
+        "bbox_max": [
+          9.999999999999998,
+          9.999999999999998,
+          0.9999999999999998
+        ],
+        "size": [
+          19.999999999999996,
+          19.999999999999996,
+          1.9999999999999998
+        ],
+        "tags": {
+          "back": 2,
+          "bottom": 1511,
+          "front": 2,
+          "left": 4,
+          "right": 2,
+          "side": 3840,
+          "top": 1511
+        }
+      },
+      "warnings": [],
+      "queries": [
+        "query: section(plate, z=0.000): loops=209 area=378.1325 perim=196.0422 xy=[-10.000,-10.000]..[10.000,10.000] size=[20.000,20.000]"
+      ],
+      "obj": {
+        "sha256": "e11dd9007305a6cafc82623b2523ccfc400d3e3f00213df06e24d8363a4f3e05",
+        "bytes": 231627,
+        "objects": 1,
+        "vertices": 3850,
+        "faces": 6872,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_100um": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 6.605,
+      "peak_rss_kib": 2372,
+      "engine_ms": 1.520905,
+      "parts": 1,
+      "engine_triangles": 28,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 16,
+        "edges": 42,
+        "faces": 28,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 4992.003999999647,
+        "volume": 4992.003999999647,
+        "surface_area": 99880.08,
+        "bbox_min": [
+          -50.0,
+          -50.0,
+          -50.0
+        ],
+        "bbox_max": [
+          50.0,
+          50.0,
+          50.00000000000001
+        ],
+        "size": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "tags": {
+          "back": 2,
+          "bool:cavity": 10,
+          "bottom": 4,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 8,
+          "top": 8
+        }
+      },
+      "analytic_volume_mm3": 4992.004000000074,
+      "volume_relative_error": 8.544725026892948e-14,
+      "warnings": [],
+      "queries": [
+        "query: section(vessel, z=0.000): loops=2 area=39.9600 perim=799.2000 xy=[-50.000,-50.000]..[50.000,50.000] size=[100.000,100.000]"
+      ],
+      "obj": {
+        "sha256": "5a183dae5c4389fc5cd7c88452c2a7e8a36f94b72f82b7ae1190d1e33df30518",
+        "bytes": 855,
+        "objects": 1,
+        "vertices": 16,
+        "faces": 28,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_1um": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 2.731,
+      "peak_rss_kib": 2116
+    },
+    "wall_100nm": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 2.497,
+      "peak_rss_kib": 2372,
+      "engine_ms": 1.159103,
+      "parts": 1,
+      "engine_triangles": 20,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 12,
+        "edges": 30,
+        "faces": 20,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.8333281665691175,
+        "volume": 2.8333281665691175,
+        "surface_area": 99999.83000013,
+        "bbox_min": [
+          -50.0,
+          -50.0,
+          -50.0
+        ],
+        "bbox_max": [
+          50.0,
+          50.0,
+          50.00000000000001
+        ],
+        "size": [
+          100.0,
+          100.0,
+          100.0
+        ],
+        "tags": {
+          "back": 2,
+          "bool:cavity": 10,
+          "bottom": 4,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 8
+        }
+      },
+      "analytic_volume_mm3": 4.999992000171915,
+      "volume_relative_error": 0.4333334600391962,
+      "warnings": [],
+      "queries": [
+        "query: section(vessel, z=0.000): loops=2 area=0.0175 perim=799.9991 xy=[-50.000,-50.000]..[50.000,50.000] size=[100.000,100.000]"
+      ],
+      "obj": {
+        "sha256": "d639a9fb592d1da7062fb20b5643615f986a4f531a5fb310b35e67647f863422",
+        "bytes": 637,
+        "objects": 1,
+        "vertices": 12,
+        "faces": 20,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_100pm": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 4.472,
+      "peak_rss_kib": 2116
+    },
+    "dense_irregular": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 737.854,
+      "peak_rss_kib": 37576,
+      "engine_ms": 613.8258920000001,
+      "parts": 1,
+      "engine_triangles": 64512,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 32258,
+        "edges": 96768,
+        "faces": 64512,
+        "tris": 64512,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 496.57780088590977,
+        "volume": 496.57780088590977,
+        "surface_area": 305.0981812567687,
+        "bbox_min": [
+          -4.748406848749599,
+          -4.860836307018723,
+          -4.770229047010812
+        ],
+        "bbox_max": [
+          5.524325896171635,
+          4.835313763498504,
+          4.927779858369583
+        ],
+        "size": [
+          10.272732744921234,
+          9.696150070517227,
+          9.698008905380394
+        ],
+        "tags": {
+          "surface": 64512
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "fc292ad38303353d44ab9d259534b63935421270ab3e6e95af1f81fd1b02bb4b",
+        "bytes": 2204141,
+        "objects": 1,
+        "vertices": 32258,
+        "faces": 64512,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "curved_sweep_100": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 27.235,
+      "peak_rss_kib": 3024,
+      "engine_ms": 21.756958,
+      "parts": 1,
+      "engine_triangles": 3996,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 2000,
+        "edges": 3980,
+        "faces": 1982,
+        "tris": 3996,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.3402108252447866,
+        "volume": 2.3402108252447866,
+        "surface_area": 39.46261033766596,
+        "bbox_min": [
+          -2.3872873091932574,
+          -2.8718390877874,
+          -0.12019262573707913
+        ],
+        "bbox_max": [
+          2.40930170519803,
+          2.899566525337488,
+          9.036540803753796
+        ],
+        "size": [
+          4.796589014391287,
+          5.771405613124887,
+          9.156733429490876
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "sweep": 1980
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "f6ac70906310ad2df2cfbfeea719d0d3f0f049c50d840bab5096be6b18b67bae",
+        "bytes": 99344,
+        "objects": 1,
+        "vertices": 2000,
+        "faces": 1982,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "curved_sweep_foldback": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 1.381,
+      "peak_rss_kib": 1604
+    },
+    "assembly_320": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 34.326,
+      "peak_rss_kib": 4248,
+      "engine_ms": 19.74182,
+      "parts": 320,
+      "engine_triangles": 3840,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 320,
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "92fd04d26ce9e308f967fd2eab4958e2b320bebc64f2382f8996e747dd914d41",
+        "bytes": 120249,
+        "objects": 320,
+        "vertices": 2560,
+        "faces": 1920,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "sequential_edits_120": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 11.236,
+      "peak_rss_kib": 1860,
+      "engine_ms": 7.4488840000000005,
+      "parts": 1,
+      "engine_triangles": 12,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 8,
+        "edges": 12,
+        "faces": 6,
+        "tris": 12,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 7.999999999999985,
+        "volume": 7.999999999999985,
+        "surface_area": 23.999999999999964,
+        "bbox_min": [
+          0.2000000000000008,
+          -1.0,
+          -1.0
+        ],
+        "bbox_max": [
+          2.1999999999999966,
+          1.0,
+          1.0
+        ],
+        "size": [
+          1.9999999999999958,
+          2.0,
+          2.0
+        ],
+        "tags": {
+          "back": 1,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "00518b2d842860c0b993a317c61cd0567f4a809190d5debc986048a51913d122",
+        "bytes": 358,
+        "objects": 1,
+        "vertices": 8,
+        "faces": 6,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "head_modulo_syntax": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 1.351,
+      "peak_rss_kib": 1092
+    },
+    "head_floor_syntax": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 1.005,
+      "peak_rss_kib": 1348
+    },
+    "head_sphere_rings": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 1.716,
+      "peak_rss_kib": 1220
+    },
+    "empty_strict_cut": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 1.201,
+      "peak_rss_kib": 1732
+    },
+    "touching_union": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 2.658,
+      "peak_rss_kib": 1988,
+      "engine_ms": 1.608703,
+      "parts": 1,
+      "engine_triangles": 38,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 21,
+        "edges": 57,
+        "faces": 38,
+        "tris": 38,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 16.000436075215486,
+        "volume": 16.000436075215486,
+        "surface_area": 48.00070353738834,
+        "bbox_min": [
+          -1.0,
+          -1.0,
+          -1.0000016999999999
+        ],
+        "bbox_max": [
+          3.0000326999999998,
+          2.9999979,
+          1.0000363
+        ],
+        "size": [
+          4.0000327,
+          3.9999979,
+          2.000038
+        ],
+        "tags": {
+          "back": 4,
+          "bottom": 9,
+          "front": 6,
+          "left": 8,
+          "right": 4,
+          "top": 7
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "f28b969060a7e0c4e981dd38a253ebd8820ad4210235926805d1d0cc4bc4deda",
+        "bytes": 1052,
+        "objects": 1,
+        "vertices": 21,
+        "faces": 38,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "healed_union": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 2.628,
+      "peak_rss_kib": 1988,
+      "engine_ms": 0.7424569999999999,
+      "parts": 1,
+      "engine_triangles": 32,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 18,
+        "edges": 48,
+        "faces": 32,
+        "tris": 32,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 15.999800000000006,
+        "volume": 15.999800000000006,
+        "surface_area": 47.919800000000016,
+        "bbox_min": [
+          -1.0,
+          -1.0,
+          -1.0
+        ],
+        "bbox_max": [
+          2.99,
+          2.99,
+          1.0
+        ],
+        "size": [
+          3.99,
+          3.99,
+          2.0
+        ],
+        "tags": {
+          "back": 4,
+          "bottom": 8,
+          "front": 4,
+          "left": 4,
+          "right": 4,
+          "top": 8
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "1d4ecfd4ffbe1bf4c3c15d917946b6a1968f194dd0cdc360d95c9dff28d7fa22",
+        "bytes": 901,
+        "objects": 1,
+        "vertices": 18,
+        "faces": 32,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    }
+  },
+  "wasm": {
+    "bores_240": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 2376.447,
+      "peak_rss_kib": 85548,
+      "engine_ms": 2192.03,
+      "parts": 1,
+      "engine_triangles": 8686,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 3865,
+        "edges": 13029,
+        "faces": 8686,
+        "tris": 8686,
+        "euler": -478,
+        "genus": 240,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 780.4499117137628,
+        "volume": 780.4499117137628,
+        "surface_area": 1293.1309629814448,
+        "bbox_min": [
+          -10.000000000000027,
+          -10.000000000000027,
+          -1.0000000000000007
+        ],
+        "bbox_max": [
+          10.000000000000027,
+          10.000000000000027,
+          1
+        ],
+        "size": [
+          20.000000000000053,
+          20.000000000000053,
+          2.000000000000001
+        ],
+        "tags": {
+          "back": 2,
+          "bottom": 2418,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 3840,
+          "top": 2420
+        }
+      },
+      "warnings": [],
+      "queries": [
+        "query: section(plate, z=0.000): loops=241 area=390.2250 perim=256.3405 xy=[-10.000,-10.000]..[10.000,10.000] size=[20.000,20.000]"
+      ],
+      "obj": {
+        "sha256": "6f6da229ecc6c396f642018d98bf95b7fb48e805d06bae798041d719e9b188c4",
+        "bytes": 258077,
+        "objects": 1,
+        "vertices": 3865,
+        "faces": 8686,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "intersecting_bores_240": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 2139.352,
+      "peak_rss_kib": 82700,
+      "engine_ms": 1957.74,
+      "parts": 1,
+      "engine_triangles": 6872,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 3850,
+        "edges": 10308,
+        "faces": 6872,
+        "tris": 6872,
+        "euler": 414,
+        "genus": 1,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 208,
+        "signed_volume": 756.2650371015985,
+        "volume": 756.2650371015985,
+        "surface_area": 1148.3495355012376,
+        "bbox_min": [
+          -9.999999999999998,
+          -9.999999999999998,
+          -1
+        ],
+        "bbox_max": [
+          9.999999999999998,
+          9.999999999999998,
+          0.9999999999999998
+        ],
+        "size": [
+          19.999999999999996,
+          19.999999999999996,
+          1.9999999999999998
+        ],
+        "tags": {
+          "back": 2,
+          "bottom": 1511,
+          "front": 2,
+          "left": 4,
+          "right": 2,
+          "side": 3840,
+          "top": 1511
+        }
+      },
+      "warnings": [],
+      "queries": [
+        "query: section(plate, z=0.000): loops=209 area=378.1325 perim=196.0422 xy=[-10.000,-10.000]..[10.000,10.000] size=[20.000,20.000]"
+      ],
+      "obj": {
+        "sha256": "1b1459e0a8ceea4dabf1894e6d49acb17ee594b0e4a376402cd66610ee9e3717",
+        "bytes": 231628,
+        "objects": 1,
+        "vertices": 3850,
+        "faces": 6872,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_100um": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 142.963,
+      "peak_rss_kib": 48976,
+      "engine_ms": 27.92,
+      "parts": 1,
+      "engine_triangles": 28,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 16,
+        "edges": 42,
+        "faces": 28,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 4992.003999999647,
+        "volume": 4992.003999999647,
+        "surface_area": 99880.08,
+        "bbox_min": [
+          -50,
+          -50,
+          -50
+        ],
+        "bbox_max": [
+          50,
+          50,
+          50.00000000000001
+        ],
+        "size": [
+          100,
+          100,
+          100
+        ],
+        "tags": {
+          "back": 2,
+          "bool:cavity": 10,
+          "bottom": 4,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 8,
+          "top": 8
+        }
+      },
+      "analytic_volume_mm3": 4992.004000000074,
+      "volume_relative_error": 8.544725026892948e-14,
+      "warnings": [],
+      "queries": [
+        "query: section(vessel, z=0.000): loops=2 area=39.9600 perim=799.2000 xy=[-50.000,-50.000]..[50.000,50.000] size=[100.000,100.000]"
+      ],
+      "obj": {
+        "sha256": "8fa80296d24a5c56a94277d63e6eadb6de408eb9247e6a3249fd995e7d54ead7",
+        "bytes": 856,
+        "objects": 1,
+        "vertices": 16,
+        "faces": 28,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_1um": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 162.418,
+      "peak_rss_kib": 51768
+    },
+    "wall_100nm": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 243.433,
+      "peak_rss_kib": 47628,
+      "engine_ms": 38.23,
+      "parts": 1,
+      "engine_triangles": 20,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 12,
+        "edges": 30,
+        "faces": 20,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.8333281665691175,
+        "volume": 2.8333281665691175,
+        "surface_area": 99999.83000013,
+        "bbox_min": [
+          -50,
+          -50,
+          -50
+        ],
+        "bbox_max": [
+          50,
+          50,
+          50.00000000000001
+        ],
+        "size": [
+          100,
+          100,
+          100
+        ],
+        "tags": {
+          "back": 2,
+          "bool:cavity": 10,
+          "bottom": 4,
+          "front": 2,
+          "left": 2,
+          "right": 2,
+          "side": 8
+        }
+      },
+      "analytic_volume_mm3": 4.999992000171915,
+      "volume_relative_error": 0.4333334600391962,
+      "warnings": [],
+      "queries": [
+        "query: section(vessel, z=0.000): loops=2 area=0.0175 perim=799.9991 xy=[-50.000,-50.000]..[50.000,50.000] size=[100.000,100.000]"
+      ],
+      "obj": {
+        "sha256": "23c5739997ccc52af82530c20449f16db4d3e09439006294f4597c2118b38542",
+        "bytes": 638,
+        "objects": 1,
+        "vertices": 12,
+        "faces": 20,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "wall_100pm": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 153.881,
+      "peak_rss_kib": 47928
+    },
+    "dense_irregular": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 652.459,
+      "peak_rss_kib": 117724,
+      "engine_ms": 486.39,
+      "parts": 1,
+      "engine_triangles": 64512,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 32258,
+        "edges": 96768,
+        "faces": 64512,
+        "tris": 64512,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 496.57780088590977,
+        "volume": 496.57780088590977,
+        "surface_area": 305.0981812567687,
+        "bbox_min": [
+          -4.748406848749599,
+          -4.860836307018723,
+          -4.770229047010812
+        ],
+        "bbox_max": [
+          5.524325896171635,
+          4.835313763498504,
+          4.927779858369583
+        ],
+        "size": [
+          10.272732744921234,
+          9.696150070517227,
+          9.698008905380394
+        ],
+        "tags": {
+          "surface": 64512
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "2d947cf085c900c4942742a4273786161bc5e268d9d7905b2b2aa198fbbd9153",
+        "bytes": 2204142,
+        "objects": 1,
+        "vertices": 32258,
+        "faces": 64512,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "curved_sweep_100": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 226.428,
+      "peak_rss_kib": 71980,
+      "engine_ms": 51.3,
+      "parts": 1,
+      "engine_triangles": 3996,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 2000,
+        "edges": 3980,
+        "faces": 1982,
+        "tris": 3996,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2.3402108252447866,
+        "volume": 2.3402108252447866,
+        "surface_area": 39.46261033766596,
+        "bbox_min": [
+          -2.3872873091932574,
+          -2.8718390877874,
+          -0.12019262573707913
+        ],
+        "bbox_max": [
+          2.40930170519803,
+          2.899566525337488,
+          9.036540803753796
+        ],
+        "size": [
+          4.796589014391287,
+          5.771405613124887,
+          9.156733429490876
+        ],
+        "tags": {
+          "cap_end": 1,
+          "cap_start": 1,
+          "sweep": 1980
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "c7653d696670ef91804c1e497b9b84fe07a40dba9f7d3b5ebf78b1527deabc6c",
+        "bytes": 99345,
+        "objects": 1,
+        "vertices": 2000,
+        "faces": 1982,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "curved_sweep_foldback": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 284.592,
+      "peak_rss_kib": 52364
+    },
+    "assembly_320": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 358.991,
+      "peak_rss_kib": 90844,
+      "engine_ms": 63.84,
+      "parts": 320,
+      "engine_triangles": 3840,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 320,
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "448e43ff846065c74b2d18b48d2214ec4722cc86ab22103b2382f1f5f0d14159",
+        "bytes": 120250,
+        "objects": 320,
+        "vertices": 2560,
+        "faces": 1920,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "sequential_edits_120": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 484.59,
+      "peak_rss_kib": 71888,
+      "engine_ms": 73.99,
+      "parts": 1,
+      "engine_triangles": 12,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 8,
+        "edges": 12,
+        "faces": 6,
+        "tris": 12,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 7.999999999999985,
+        "volume": 7.999999999999985,
+        "surface_area": 23.999999999999964,
+        "bbox_min": [
+          0.2000000000000008,
+          -1,
+          -1
+        ],
+        "bbox_max": [
+          2.1999999999999966,
+          1,
+          1
+        ],
+        "size": [
+          1.9999999999999958,
+          2,
+          2
+        ],
+        "tags": {
+          "back": 1,
+          "bottom": 1,
+          "front": 1,
+          "left": 1,
+          "right": 1,
+          "top": 1
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "b09508bc65b10c03e2eadf773cf106277c2b8cf03a6d996359be936022761479",
+        "bytes": 359,
+        "objects": 1,
+        "vertices": 8,
+        "faces": 6,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "head_modulo_syntax": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 121.617,
+      "peak_rss_kib": 44092
+    },
+    "head_floor_syntax": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 133.446,
+      "peak_rss_kib": 47676
+    },
+    "head_sphere_rings": {
+      "return_code": 1,
+      "timeout": false,
+      "wall_ms": 149.802,
+      "peak_rss_kib": 47544
+    },
+    "empty_strict_cut": {
+      "return_code": 3,
+      "timeout": false,
+      "wall_ms": 113.625,
+      "peak_rss_kib": 47628
+    },
+    "touching_union": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 212.696,
+      "peak_rss_kib": 53192,
+      "engine_ms": 37.66,
+      "parts": 1,
+      "engine_triangles": 38,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 21,
+        "edges": 57,
+        "faces": 38,
+        "tris": 38,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 16.000436075215486,
+        "volume": 16.000436075215486,
+        "surface_area": 48.00070353738834,
+        "bbox_min": [
+          -1,
+          -1,
+          -1.0000016999999999
+        ],
+        "bbox_max": [
+          3.0000326999999998,
+          2.9999979,
+          1.0000363
+        ],
+        "size": [
+          4.0000327,
+          3.9999979,
+          2.000038
+        ],
+        "tags": {
+          "back": 4,
+          "bottom": 9,
+          "front": 6,
+          "left": 8,
+          "right": 4,
+          "top": 7
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "bcd2571bc41172bc9c6aabeb5c28cded4d485e74c7b32e3b61407eddf9a2d8f0",
+        "bytes": 1053,
+        "objects": 1,
+        "vertices": 21,
+        "faces": 38,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    },
+    "healed_union": {
+      "return_code": 0,
+      "timeout": false,
+      "wall_ms": 134.548,
+      "peak_rss_kib": 47740,
+      "engine_ms": 28.7,
+      "parts": 1,
+      "engine_triangles": 32,
+      "engine_nonmanifold_edges": 0,
+      "engine_closed_parts": 1,
+      "engine_single_part": {
+        "verts": 18,
+        "edges": 48,
+        "faces": 32,
+        "tris": 32,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 15.999800000000006,
+        "volume": 15.999800000000006,
+        "surface_area": 47.919800000000016,
+        "bbox_min": [
+          -1,
+          -1,
+          -1
+        ],
+        "bbox_max": [
+          2.99,
+          2.99,
+          1
+        ],
+        "size": [
+          3.99,
+          3.99,
+          2
+        ],
+        "tags": {
+          "back": 4,
+          "bottom": 8,
+          "front": 4,
+          "left": 4,
+          "right": 4,
+          "top": 8
+        }
+      },
+      "warnings": [],
+      "queries": [],
+      "obj": {
+        "sha256": "e041ffb629f11ad9c0e310a965ec793112008469ea7f832e8ca1d71918f83d30",
+        "bytes": 902,
+        "objects": 1,
+        "vertices": 18,
+        "faces": 32,
+        "nonfinite_vertices": 0,
+        "zero_area_triangles": 0,
+        "single_incidence_edges": 0,
+        "overused_edges": 0
+      }
+    }
+  },
+  "mcp_wasm": {
+    "successful_updates": 120,
+    "edit_median_ms": 0.796,
+    "edit_p95_ms": 2.541,
+    "moved": true,
+    "script_error_signaled": true,
+    "script_failure_preserved_glb": true,
+    "strict_error_signaled": true,
+    "strict_failure_preserved_glb": true,
+    "checkpoint_restored_identical_glb": true,
+    "subsequent_edit_produced_new_glb": true,
+    "end_state_before_failures": {
+      "content": [
+        {
+          "type": "text",
+          "text": "- block: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=8.000 bbox=[0.20,-1.00,-1.00]..[2.20,1.00,1.00] size=[2.00,2.00,2.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\nsync: rev=r121 render=none export=r121(ok)\nfeatures(block): size=[2.000,2.000,2.000] center=[1.200,0.000,0.000] sym=XYZ wall_min=2.000 wall_p01=2.000 wall_med=2.000\n  planes(6):\n    +x @ x=2.200 area=4.000 center=[2.200,0.000,0.000] span=[0.000,2.000,2.000]\n    -x @ x=0.200 area=4.000 center=[0.200,0.000,0.000] span=[0.000,2.000,2.000]\n    +y @ y=1.000 area=4.000 center=[1.200,1.000,0.000] span=[2.000,0.000,2.000]\n    +z @ z=1.000 area=4.000 center=[1.200,0.000,1.000] span=[2.000,2.000,0.000]\n    -y @ y=-1.000 area=4.000 center=[1.200,-1.000,0.000] span=[2.000,0.000,2.000]\n    -z @ z=-1.000 area=4.000 center=[1.200,0.000,-1.000] span=[2.000,2.000,0.000]"
+        }
+      ],
+      "isError": false
+    },
+    "script_error": {
+      "content": [
+        {
+          "type": "text",
+          "text": "ERR: line 2: nonexistent_primitive(): unknown function 'nonexistent_primitive'; accepted: box, cyl, cylinder, prism, cone, frustum, sphere, torus, revolve, arc_tube, tube, extrude2d, pipe, hollow_cyl, loft, sheet, thread, helix, sweep, text3d, text, gear, load, import, load_scene, load_solid, bezier, nurbs, bspline, clearance, section, features, facts, checkpoint, rollback, undo, units, unit, del, remove, group, inst, instance, sqrt, sin, cos, tan, asin, acos, atan, atan2, abs, deg, rad, add, union, cut, sub, diff, intersect, bevel, shell, extrude, inset, subsurf, subdiv, move, translate, rot, rotate, scale, align_z0, align, on, place_on, mat, material, color, mirror, pattern_linear, array, pattern_radial, radial, decimate, lod, smooth, flat, solidify, deform, unwrap, uv, remesh, bisect, group"
+        }
+      ],
+      "isError": true
+    },
+    "strict_error": {
+      "content": [
+        {
+          "type": "text",
+          "text": "ERR: line 1: invariant violation on 'part': empty result: no geometry is left (for cut/intersect the tool contains the part, the operands do not overlap, or what remains is thinner than the boolean tolerance) (auto-rolled back)"
+        }
+      ],
+      "isError": true
+    }
+  },
+  "mcp_native": {
+    "successful_updates": 120,
+    "edit_median_ms": 0.105,
+    "edit_p95_ms": 0.301,
+    "moved": true,
+    "script_error_signaled": true,
+    "script_failure_preserved_glb": true,
+    "strict_error_signaled": true,
+    "strict_failure_preserved_glb": true,
+    "checkpoint_restored_identical_glb": true,
+    "subsequent_edit_produced_new_glb": true,
+    "end_state_before_failures": {
+      "content": [
+        {
+          "text": "- block: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=8.000 bbox=[0.20,-1.00,-1.00]..[2.20,1.00,1.00] size=[2.00,2.00,2.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\nsync: rev=r121 render=none export=r121(ok)\nfeatures(block): size=[2.000,2.000,2.000] center=[1.200,0.000,0.000] sym=XYZ wall_min=2.000 wall_p01=2.000 wall_med=2.000\n  planes(6):\n    +x @ x=2.200 area=4.000 center=[2.200,0.000,0.000] span=[0.000,2.000,2.000]\n    -x @ x=0.200 area=4.000 center=[0.200,0.000,0.000] span=[0.000,2.000,2.000]\n    +y @ y=1.000 area=4.000 center=[1.200,1.000,0.000] span=[2.000,0.000,2.000]\n    +z @ z=1.000 area=4.000 center=[1.200,0.000,1.000] span=[2.000,2.000,0.000]\n    -y @ y=-1.000 area=4.000 center=[1.200,-1.000,0.000] span=[2.000,0.000,2.000]\n    -z @ z=-1.000 area=4.000 center=[1.200,0.000,-1.000] span=[2.000,2.000,0.000]",
+          "type": "text"
+        }
+      ],
+      "isError": false
+    },
+    "script_error": {
+      "content": [
+        {
+          "text": "ERR: line 2: nonexistent_primitive(): unknown function 'nonexistent_primitive'; accepted: box, cyl, cylinder, prism, cone, frustum, sphere, torus, revolve, arc_tube, tube, extrude2d, pipe, hollow_cyl, loft, sheet, thread, helix, sweep, text3d, text, gear, load, import, load_scene, load_solid, bezier, nurbs, bspline, clearance, section, features, facts, checkpoint, rollback, undo, units, unit, del, remove, group, inst, instance, sqrt, sin, cos, tan, asin, acos, atan, atan2, abs, deg, rad, add, union, cut, sub, diff, intersect, bevel, shell, extrude, inset, subsurf, subdiv, move, translate, rot, rotate, scale, align_z0, align, on, place_on, mat, material, color, mirror, pattern_linear, array, pattern_radial, radial, decimate, lod, smooth, flat, solidify, deform, unwrap, uv, remesh, bisect, group",
+          "type": "text"
+        }
+      ],
+      "isError": true
+    },
+    "strict_error": {
+      "content": [
+        {
+          "text": "ERR: line 1: invariant violation on 'part': empty result: no geometry is left (for cut/intersect the tool contains the part, the operands do not overlap, or what remains is thinner than the boolean tolerance) (auto-rolled back)",
+          "type": "text"
+        }
+      ],
+      "isError": true
+    }
+  }
+}

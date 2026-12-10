@@ -1,0 +1,6 @@
+asset = load("cad.glb")
+  | weld(preserve_parts=true)
+  | fix_normals()
+  | uv_pack()
+  | bake_maps(res=128)
+  | decompose(per_part=true,max_hulls=6)

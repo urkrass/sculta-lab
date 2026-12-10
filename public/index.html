@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Eight practical experiments with Sculta, from historic glass to live procedural geometry.">
+  <meta name="theme-color" content="#f4f0e8">
+  <title>Sculta Experimental Lab</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+  <script type="module" src="./exhibit.mjs"></script>
+</head>
+<body>
+  <aside class="spine">
+    <a class="wordmark" href="#history" aria-label="Sculta Experimental Lab home">Sculta<br> Experimental Lab</a>
+    <nav id="index" aria-label="Experiments"></nav>
+    <a class="repo-link" href="https://github.com/urkrass/sculta-lab">Repository <span aria-hidden="true">↗</span></a>
+  </aside>
+  <main id="main">
+    <section class="stage" id="gallery" aria-label="Interactive exhibit" hidden>
+      <div class="canvas" id="canvas">
+        <img id="preview" alt="" hidden>
+        <p id="stage-message" role="status"></p>
+      </div>
+      <div class="stage-tools">
+        <div class="modes" id="modes" aria-label="Model view"></div>
+        <label class="section-control" hidden>Slice <input id="section-depth" type="range" min="0" max="100" value="50"></label>
+        <span class="orbit-help">Drag to orbit · Scroll to zoom</span>
+      </div>
+    </section>
+    <section class="text-stage" id="text-stage" hidden></section>
+    <article class="specimen" id="specimen">
+      <div id="model-index" class="model-index" aria-label="Specimens" hidden></div>
+      <h1 id="title">Sculta Experimental Lab</h1>
+      <p id="description" class="description">Loading the exhibition…</p>
+      <div id="observation" class="observation" hidden></div>
+      <form id="parameters" class="parameters" hidden></form>
+      <div class="resources" id="resources" hidden><div id="links"></div><p id="performance" role="status"></p></div>
+      <div id="plates" class="plates" hidden></div>
+    </article>
+    <noscript><p class="noscript">Enable JavaScript to view and manipulate the models. The source files and benchmark records are available in the repository.</p></noscript>
+  </main>
+  <dialog id="source-dialog">
+    <form method="dialog"><button>Close</button></form>
+    <h2 id="source-title">Model source</h2>
+    <pre><code id="source-code"></code></pre>
+  </dialog>
+</body>
+</html>

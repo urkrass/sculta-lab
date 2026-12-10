@@ -1,0 +1,174 @@
+{
+  "arch": {
+    "sculta": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 131.488,
+      "median_peak_rss_kib": 4604,
+      "median_cpu_ms": 130.287,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 156960,
+        "sha256": "0eb9b3979d5243f5bdf9e1068525c070cc431c3f9404ad8f6768b74d0b7d00ee",
+        "geometry_nodes": 38,
+        "triangles": 4288,
+        "watertight_mesh_nodes": 38,
+        "connected_mesh_shells": 38,
+        "edge_incidence": {
+          "2": 6432
+        },
+        "dimensional_checks": {
+          "opening_at_1m_height_m": 2.4000000953674316,
+          "envelope_m": [
+            3.5139999389648438,
+            4.440000057220459,
+            0.9630000293254852
+          ]
+        }
+      }
+    },
+    "blender": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 2411.632,
+      "median_peak_rss_kib": 233908,
+      "median_cpu_ms": 2411.4,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 198536,
+        "sha256": "c48d047e3dc36b8455a32ec096258397c6b730193bb47343305866d80e029ddb",
+        "geometry_nodes": 38,
+        "triangles": 3584,
+        "watertight_mesh_nodes": 38,
+        "connected_mesh_shells": 38,
+        "edge_incidence": {
+          "2": 5376
+        },
+        "dimensional_checks": {
+          "opening_at_1m_height_m": 2.4000000953674316,
+          "envelope_m": [
+            3.5139999389648438,
+            4.440000057220459,
+            0.9630000088363886
+          ]
+        }
+      }
+    }
+  },
+  "gear": {
+    "sculta": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 11.313,
+      "median_peak_rss_kib": 2940,
+      "median_cpu_ms": 11.207,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 37592,
+        "sha256": "2ea9f622a668f98fe018a2ad39e2acde29d0e5aaff3608101cefed3dafe73999",
+        "geometry_nodes": 1,
+        "triangles": 1088,
+        "watertight_mesh_nodes": 1,
+        "connected_mesh_shells": 1,
+        "edge_incidence": {
+          "2": 1632
+        },
+        "dimensional_checks": {
+          "outside_diameter_mm": 27.50000081679012,
+          "root_diameter_mm": 21.863220668300116,
+          "bore_diameter_mm": 5.000000109277819,
+          "thickness_mm": 4.999999888241291,
+          "tooth_peaks": 20
+        }
+      }
+    },
+    "blender": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 2326.574,
+      "median_peak_rss_kib": 221208,
+      "median_cpu_ms": 2315.207,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 69056,
+        "sha256": "22fc4deda7a03be1b8c02a6367bd1395701731c2508597d880decd1ac457d06b",
+        "geometry_nodes": 1,
+        "triangles": 1616,
+        "watertight_mesh_nodes": 1,
+        "connected_mesh_shells": 1,
+        "edge_incidence": {
+          "2": 2424
+        },
+        "dimensional_checks": {
+          "outside_diameter_mm": 27.500002568298548,
+          "root_diameter_mm": 21.86392869863281,
+          "bore_diameter_mm": 5.000000406481674,
+          "thickness_mm": 5.000000353902578,
+          "tooth_peaks": 20
+        }
+      }
+    }
+  },
+  "scaffold": {
+    "sculta": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 93.02,
+      "median_peak_rss_kib": 4680,
+      "median_cpu_ms": 92.777,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 60416,
+        "sha256": "72af0721d5f3d047bc35bcdbd2217ffb6bee11efb50bea1e03f6dbcc24aa73f6",
+        "geometry_nodes": 1,
+        "triangles": 2050,
+        "watertight_mesh_nodes": 1,
+        "connected_mesh_shells": 1,
+        "edge_incidence": {
+          "2": 3075
+        },
+        "dimensional_checks": {
+          "envelope_mm": [
+            29.999999329447746,
+            12.000000104308128,
+            24.000000208616257
+          ],
+          "midplane_pore_loops": 24,
+          "pore_mean_diameter_mm": 2.0000002308127782,
+          "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+          "volume_mm3": 7750.031019988211
+        }
+      }
+    },
+    "blender": {
+      "successes": 5,
+      "failures": 0,
+      "median_wall_ms": 2631.049,
+      "median_peak_rss_kib": 228840,
+      "median_cpu_ms": 2636.067,
+      "consistent_file_hash": true,
+      "inspection": {
+        "glb_bytes": 85696,
+        "sha256": "4d898e465eded743d78119662c21eb63248a7c267d40c0fbcaff3a0c70635d39",
+        "geometry_nodes": 1,
+        "triangles": 2118,
+        "watertight_mesh_nodes": 1,
+        "connected_mesh_shells": 1,
+        "edge_incidence": {
+          "2": 3177
+        },
+        "dimensional_checks": {
+          "envelope_mm": [
+            30.000001192092896,
+            12.000000104308128,
+            24.000000208616257
+          ],
+          "midplane_pore_loops": 24,
+          "pore_mean_diameter_mm": 2.0000002696178854,
+          "pore_max_diameter_error_mm": 3.2782554626464844e-07,
+          "volume_mm3": 7750.0315132433225
+        }
+      }
+    }
+  }
+}

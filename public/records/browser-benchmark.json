@@ -1,0 +1,1666 @@
+{
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.7339.0 Safari/537.36",
+  "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "resolution": [
+    960,
+    540
+  ],
+  "methodology": "One worker and WASM instance, isolated fresh session per job. First scaffold cold; 12 sequential warm mixed parameter attempts per recipe; parse and GPU submit measured separately; default 35 frame intervals sampled.",
+  "cold": {
+    "params": {},
+    "metrics": {
+      "count": 24,
+      "poreDiameterMm": 2,
+      "targetPorosityPercent": 10.3,
+      "nominalPorosityPercent": 10.30057
+    },
+    "totalMs": 511.6,
+    "engineLoadMs": 70.3,
+    "evalMs": 379.3,
+    "exportMs": 20.3,
+    "parseMs": 13.8,
+    "renderCpuSubmitMs": 62.4,
+    "renderGpuWaitTotalMs": 62.4,
+    "nodes": 1,
+    "triangles": 2050,
+    "bytes": 60420,
+    "bounds": [
+      0.029999999329447746,
+      0.012000000104308128,
+      0.024000000208616257
+    ]
+  },
+  "samples": {
+    "scaffold": [
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 2,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 2.62879
+        },
+        "totalMs": 13.2,
+        "engineLoadMs": 0.4,
+        "evalMs": 8.9,
+        "exportMs": 2.7,
+        "parseMs": 2.8,
+        "renderCpuSubmitMs": 19.2,
+        "renderGpuWaitTotalMs": 21.6,
+        "nodes": 1,
+        "triangles": 182,
+        "bytes": 6652,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 10.3,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 10.3,
+          "nominalPorosityPercent": 6.59236
+        },
+        "totalMs": 147.2,
+        "engineLoadMs": 0.3,
+        "evalMs": 138.9,
+        "exportMs": 6.6,
+        "parseMs": 0.9,
+        "renderCpuSubmitMs": 10.4,
+        "renderGpuWaitTotalMs": 10.5,
+        "nodes": 1,
+        "triangles": 2036,
+        "bytes": 60168,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 2
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 2,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 10.30057
+        },
+        "totalMs": 180.3,
+        "engineLoadMs": 0.3,
+        "evalMs": 158.7,
+        "exportMs": 16.7,
+        "parseMs": 1.7,
+        "renderCpuSubmitMs": 31.6,
+        "renderGpuWaitTotalMs": 31.8,
+        "nodes": 1,
+        "triangles": 2050,
+        "bytes": 60420,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 2,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 2.62879
+        },
+        "totalMs": 51,
+        "engineLoadMs": 1,
+        "evalMs": 10.1,
+        "exportMs": 18.2,
+        "parseMs": 7.1,
+        "renderCpuSubmitMs": 18.5,
+        "renderGpuWaitTotalMs": 18.5,
+        "nodes": 1,
+        "triangles": 182,
+        "bytes": 6652,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 10.3,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 10.3,
+          "nominalPorosityPercent": 6.59236
+        },
+        "totalMs": 122.1,
+        "engineLoadMs": 0.1,
+        "evalMs": 115.7,
+        "exportMs": 5.3,
+        "parseMs": 1.4,
+        "renderCpuSubmitMs": 28.4,
+        "renderGpuWaitTotalMs": 28.4,
+        "nodes": 1,
+        "triangles": 2036,
+        "bytes": 60168,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 2
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 2,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 10.30057
+        },
+        "totalMs": 144,
+        "engineLoadMs": 0.2,
+        "evalMs": 134.8,
+        "exportMs": 6.9,
+        "parseMs": 1.2,
+        "renderCpuSubmitMs": 11,
+        "renderGpuWaitTotalMs": 11.1,
+        "nodes": 1,
+        "triangles": 2050,
+        "bytes": 60420,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 2,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 2.62879
+        },
+        "totalMs": 6.2,
+        "engineLoadMs": 0.2,
+        "evalMs": 5,
+        "exportMs": 0.7,
+        "parseMs": 0.7,
+        "renderCpuSubmitMs": 17.4,
+        "renderGpuWaitTotalMs": 17.4,
+        "nodes": 1,
+        "triangles": 182,
+        "bytes": 6652,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 10.3,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 10.3,
+          "nominalPorosityPercent": 6.59236
+        },
+        "totalMs": 130.8,
+        "engineLoadMs": 0.4,
+        "evalMs": 124.1,
+        "exportMs": 5.9,
+        "parseMs": 2,
+        "renderCpuSubmitMs": 41.7,
+        "renderGpuWaitTotalMs": 41.7,
+        "nodes": 1,
+        "triangles": 2036,
+        "bytes": 60168,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 2
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 2,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 10.30057
+        },
+        "totalMs": 136.1,
+        "engineLoadMs": 0.2,
+        "evalMs": 127.9,
+        "exportMs": 5.3,
+        "parseMs": 2,
+        "renderCpuSubmitMs": 14.7,
+        "renderGpuWaitTotalMs": 14.7,
+        "nodes": 1,
+        "triangles": 2050,
+        "bytes": 60420,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 2,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 2.62879
+        },
+        "totalMs": 8.3,
+        "engineLoadMs": 0.2,
+        "evalMs": 5.3,
+        "exportMs": 1.1,
+        "parseMs": 1.4,
+        "renderCpuSubmitMs": 22.8,
+        "renderGpuWaitTotalMs": 22.8,
+        "nodes": 1,
+        "triangles": 182,
+        "bytes": 6652,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 10.3,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 10.3,
+          "nominalPorosityPercent": 6.59236
+        },
+        "totalMs": 176.6,
+        "engineLoadMs": 0.1,
+        "evalMs": 169.2,
+        "exportMs": 5.2,
+        "parseMs": 1.6,
+        "renderCpuSubmitMs": 11.9,
+        "renderGpuWaitTotalMs": 11.9,
+        "nodes": 1,
+        "triangles": 2036,
+        "bytes": 60168,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 2
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 2,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 10.30057
+        },
+        "totalMs": 165.1,
+        "engineLoadMs": 0.2,
+        "evalMs": 152.6,
+        "exportMs": 11.5,
+        "parseMs": 0.6,
+        "renderCpuSubmitMs": 6.2,
+        "renderGpuWaitTotalMs": 6.2,
+        "nodes": 1,
+        "triangles": 2050,
+        "bytes": 60420,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      }
+    ],
+    "building": [
+      {
+        "params": {
+          "height": 1,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 30
+        },
+        "totalMs": 23.9,
+        "engineLoadMs": 1.4,
+        "evalMs": 11.6,
+        "exportMs": 1.6,
+        "parseMs": 16.2,
+        "renderCpuSubmitMs": 85.9,
+        "renderGpuWaitTotalMs": 85.9,
+        "nodes": 30,
+        "triangles": 360,
+        "bytes": 10888,
+        "bounds": [
+          5.799999834798996,
+          4.869999991753048,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 2,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 2,
+          "parts": 12
+        },
+        "totalMs": 13.9,
+        "engineLoadMs": 0.3,
+        "evalMs": 1.7,
+        "exportMs": 1.1,
+        "parseMs": 2.2,
+        "renderCpuSubmitMs": 104.2,
+        "renderGpuWaitTotalMs": 104.5,
+        "nodes": 12,
+        "triangles": 144,
+        "bytes": 7480,
+        "bounds": [
+          5.800000190734863,
+          7.264999866485596,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 2
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 57
+        },
+        "totalMs": 22.5,
+        "engineLoadMs": 1.5,
+        "evalMs": 12.7,
+        "exportMs": 6.7,
+        "parseMs": 5.2,
+        "renderCpuSubmitMs": 80.1,
+        "renderGpuWaitTotalMs": 80.2,
+        "nodes": 57,
+        "triangles": 684,
+        "bytes": 15104,
+        "bounds": [
+          5.800000190734863,
+          14.614999771118164,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 1,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 30
+        },
+        "totalMs": 4.1,
+        "engineLoadMs": 0.2,
+        "evalMs": 2.6,
+        "exportMs": 1,
+        "parseMs": 3.8,
+        "renderCpuSubmitMs": 54.5,
+        "renderGpuWaitTotalMs": 54.5,
+        "nodes": 30,
+        "triangles": 360,
+        "bytes": 10888,
+        "bounds": [
+          5.799999834798996,
+          4.869999991753048,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 2,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 2,
+          "parts": 12
+        },
+        "totalMs": 10.5,
+        "engineLoadMs": 0.1,
+        "evalMs": 1.3,
+        "exportMs": 0.8,
+        "parseMs": 4.4,
+        "renderCpuSubmitMs": 27.8,
+        "renderGpuWaitTotalMs": 27.8,
+        "nodes": 12,
+        "triangles": 144,
+        "bytes": 7480,
+        "bounds": [
+          5.800000190734863,
+          7.264999866485596,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 2
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 57
+        },
+        "totalMs": 14.3,
+        "engineLoadMs": 0.2,
+        "evalMs": 11.9,
+        "exportMs": 1.6,
+        "parseMs": 3.2,
+        "renderCpuSubmitMs": 35.4,
+        "renderGpuWaitTotalMs": 35.4,
+        "nodes": 57,
+        "triangles": 684,
+        "bytes": 15104,
+        "bounds": [
+          5.800000190734863,
+          14.614999771118164,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 1,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 30
+        },
+        "totalMs": 5,
+        "engineLoadMs": 0.5,
+        "evalMs": 3.4,
+        "exportMs": 0.8,
+        "parseMs": 1.6,
+        "renderCpuSubmitMs": 43.1,
+        "renderGpuWaitTotalMs": 43.1,
+        "nodes": 30,
+        "triangles": 360,
+        "bytes": 10888,
+        "bounds": [
+          5.799999834798996,
+          4.869999991753048,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 2,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 2,
+          "parts": 12
+        },
+        "totalMs": 11.2,
+        "engineLoadMs": 0.1,
+        "evalMs": 5.8,
+        "exportMs": 0.6,
+        "parseMs": 1.5,
+        "renderCpuSubmitMs": 37,
+        "renderGpuWaitTotalMs": 37,
+        "nodes": 12,
+        "triangles": 144,
+        "bytes": 7480,
+        "bounds": [
+          5.800000190734863,
+          7.264999866485596,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 2
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 57
+        },
+        "totalMs": 18.2,
+        "engineLoadMs": 0.3,
+        "evalMs": 7.4,
+        "exportMs": 6.5,
+        "parseMs": 4.4,
+        "renderCpuSubmitMs": 26.7,
+        "renderGpuWaitTotalMs": 26.8,
+        "nodes": 57,
+        "triangles": 684,
+        "bytes": 15104,
+        "bounds": [
+          5.800000190734863,
+          14.614999771118164,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 1,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 30
+        },
+        "totalMs": 3.4,
+        "engineLoadMs": 0.2,
+        "evalMs": 2.1,
+        "exportMs": 0.5,
+        "parseMs": 2.3,
+        "renderCpuSubmitMs": 41.2,
+        "renderGpuWaitTotalMs": 41.2,
+        "nodes": 30,
+        "triangles": 360,
+        "bytes": 10888,
+        "bounds": [
+          5.799999834798996,
+          4.869999991753048,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 2,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 2,
+          "parts": 12
+        },
+        "totalMs": 23.3,
+        "engineLoadMs": 0.2,
+        "evalMs": 16.4,
+        "exportMs": 0.7,
+        "parseMs": 2.1,
+        "renderCpuSubmitMs": 33.9,
+        "renderGpuWaitTotalMs": 33.9,
+        "nodes": 12,
+        "triangles": 144,
+        "bytes": 7480,
+        "bounds": [
+          5.800000190734863,
+          7.264999866485596,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 2
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 57
+        },
+        "totalMs": 7.3,
+        "engineLoadMs": 0.3,
+        "evalMs": 5.2,
+        "exportMs": 1.2,
+        "parseMs": 2.8,
+        "renderCpuSubmitMs": 47.3,
+        "renderGpuWaitTotalMs": 47.3,
+        "nodes": 57,
+        "triangles": 684,
+        "bytes": 15104,
+        "bounds": [
+          5.800000190734863,
+          14.614999771118164,
+          4.75
+        ]
+      }
+    ],
+    "gear": [
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 0.59524,
+          "teeth": 42
+        },
+        "totalMs": 86.4,
+        "engineLoadMs": 0.5,
+        "evalMs": 74.7,
+        "exportMs": 6.9,
+        "parseMs": 2.4,
+        "renderCpuSubmitMs": 39.2,
+        "renderGpuWaitTotalMs": 39.2,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63436,
+        "bounds": [
+          0.026190560311079025,
+          0.006000000052154064,
+          0.02614593133330345
+        ]
+      },
+      {
+        "params": {
+          "diameter": 50,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 50,
+          "moduleMm": 4.16667,
+          "teeth": 12
+        },
+        "totalMs": 29.6,
+        "engineLoadMs": 0.1,
+        "evalMs": 20.7,
+        "exportMs": 8.1,
+        "parseMs": 1.2,
+        "renderCpuSubmitMs": 17.8,
+        "renderGpuWaitTotalMs": 17.8,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24544,
+        "bounds": [
+          0.0583333782851696,
+          0.006000000052154064,
+          0.0583333782851696
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 24
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 3.75,
+          "teeth": 24
+        },
+        "totalMs": 22.8,
+        "engineLoadMs": 0.1,
+        "evalMs": 15.8,
+        "exportMs": 4.6,
+        "parseMs": 0.9,
+        "renderCpuSubmitMs": 6.9,
+        "renderGpuWaitTotalMs": 7,
+        "nodes": 1,
+        "triangles": 1280,
+        "bytes": 44136,
+        "bounds": [
+          0.09749999642372131,
+          0.006000000052154064,
+          0.09749999642372131
+        ]
+      },
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 0.59524,
+          "teeth": 42
+        },
+        "totalMs": 66,
+        "engineLoadMs": 0.1,
+        "evalMs": 54.3,
+        "exportMs": 7.9,
+        "parseMs": 0.8,
+        "renderCpuSubmitMs": 7.1,
+        "renderGpuWaitTotalMs": 7.1,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63436,
+        "bounds": [
+          0.026190560311079025,
+          0.006000000052154064,
+          0.02614593133330345
+        ]
+      },
+      {
+        "params": {
+          "diameter": 50,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 50,
+          "moduleMm": 4.16667,
+          "teeth": 12
+        },
+        "totalMs": 10.5,
+        "engineLoadMs": 0.1,
+        "evalMs": 6.3,
+        "exportMs": 3.6,
+        "parseMs": 0.4,
+        "renderCpuSubmitMs": 26.9,
+        "renderGpuWaitTotalMs": 26.9,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24544,
+        "bounds": [
+          0.0583333782851696,
+          0.006000000052154064,
+          0.0583333782851696
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 24
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 3.75,
+          "teeth": 24
+        },
+        "totalMs": 22.7,
+        "engineLoadMs": 0.5,
+        "evalMs": 16.6,
+        "exportMs": 4.9,
+        "parseMs": 0.6,
+        "renderCpuSubmitMs": 10,
+        "renderGpuWaitTotalMs": 10,
+        "nodes": 1,
+        "triangles": 1280,
+        "bytes": 44136,
+        "bounds": [
+          0.09749999642372131,
+          0.006000000052154064,
+          0.09749999642372131
+        ]
+      },
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 0.59524,
+          "teeth": 42
+        },
+        "totalMs": 39.2,
+        "engineLoadMs": 0.1,
+        "evalMs": 28.7,
+        "exportMs": 7.9,
+        "parseMs": 1.4,
+        "renderCpuSubmitMs": 11.6,
+        "renderGpuWaitTotalMs": 11.6,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63436,
+        "bounds": [
+          0.026190560311079025,
+          0.006000000052154064,
+          0.02614593133330345
+        ]
+      },
+      {
+        "params": {
+          "diameter": 50,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 50,
+          "moduleMm": 4.16667,
+          "teeth": 12
+        },
+        "totalMs": 12.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 7.1,
+        "exportMs": 2.7,
+        "parseMs": 0.7,
+        "renderCpuSubmitMs": 57.6,
+        "renderGpuWaitTotalMs": 57.6,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24544,
+        "bounds": [
+          0.0583333782851696,
+          0.006000000052154064,
+          0.0583333782851696
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 24
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 3.75,
+          "teeth": 24
+        },
+        "totalMs": 20.7,
+        "engineLoadMs": 0.2,
+        "evalMs": 15.5,
+        "exportMs": 3.9,
+        "parseMs": 0.6,
+        "renderCpuSubmitMs": 22.9,
+        "renderGpuWaitTotalMs": 22.9,
+        "nodes": 1,
+        "triangles": 1280,
+        "bytes": 44136,
+        "bounds": [
+          0.09749999642372131,
+          0.006000000052154064,
+          0.09749999642372131
+        ]
+      },
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 0.59524,
+          "teeth": 42
+        },
+        "totalMs": 50.1,
+        "engineLoadMs": 0.2,
+        "evalMs": 41.2,
+        "exportMs": 7,
+        "parseMs": 0.9,
+        "renderCpuSubmitMs": 5,
+        "renderGpuWaitTotalMs": 5.1,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63436,
+        "bounds": [
+          0.026190560311079025,
+          0.006000000052154064,
+          0.02614593133330345
+        ]
+      },
+      {
+        "params": {
+          "diameter": 50,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 50,
+          "moduleMm": 4.16667,
+          "teeth": 12
+        },
+        "totalMs": 9.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 6.8,
+        "exportMs": 2.5,
+        "parseMs": 0.5,
+        "renderCpuSubmitMs": 28.3,
+        "renderGpuWaitTotalMs": 28.3,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24544,
+        "bounds": [
+          0.0583333782851696,
+          0.006000000052154064,
+          0.0583333782851696
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 24
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 3.75,
+          "teeth": 24
+        },
+        "totalMs": 18.2,
+        "engineLoadMs": 0,
+        "evalMs": 12.2,
+        "exportMs": 5.8,
+        "parseMs": 0.8,
+        "renderCpuSubmitMs": 16.9,
+        "renderGpuWaitTotalMs": 17,
+        "nodes": 1,
+        "triangles": 1280,
+        "bytes": 44136,
+        "bounds": [
+          0.09749999642372131,
+          0.006000000052154064,
+          0.09749999642372131
+        ]
+      }
+    ],
+    "vascular": [
+      {
+        "params": {
+          "branching": 1
+        },
+        "metrics": {
+          "generations": 1,
+          "sweptBranches": 2
+        },
+        "totalMs": 7,
+        "engineLoadMs": 2,
+        "evalMs": 3.4,
+        "exportMs": 1.1,
+        "parseMs": 0.7,
+        "renderCpuSubmitMs": 50,
+        "renderGpuWaitTotalMs": 50,
+        "nodes": 3,
+        "triangles": 436,
+        "bytes": 10476,
+        "bounds": [
+          2.704996829179721,
+          4.108184588159725,
+          2.666205622356761
+        ]
+      },
+      {
+        "params": {
+          "branching": 3
+        },
+        "metrics": {
+          "generations": 3,
+          "sweptBranches": 14
+        },
+        "totalMs": 12.3,
+        "engineLoadMs": 1.6,
+        "evalMs": 7.3,
+        "exportMs": 2.5,
+        "parseMs": 1.7,
+        "renderCpuSubmitMs": 34.8,
+        "renderGpuWaitTotalMs": 34.8,
+        "nodes": 15,
+        "triangles": 2068,
+        "bytes": 45160,
+        "bounds": [
+          5.612967281651985,
+          5.665390465663007,
+          6.963069915771484
+        ]
+      },
+      {
+        "params": {
+          "branching": 5
+        },
+        "metrics": {
+          "generations": 5,
+          "sweptBranches": 62
+        },
+        "totalMs": 79.6,
+        "engineLoadMs": 5.4,
+        "evalMs": 42.9,
+        "exportMs": 27.3,
+        "parseMs": 7.7,
+        "renderCpuSubmitMs": 12.3,
+        "renderGpuWaitTotalMs": 12.4,
+        "nodes": 63,
+        "triangles": 8596,
+        "bytes": 267628,
+        "bounds": [
+          8.044055461883545,
+          6.634292647242546,
+          9.518567564587816
+        ]
+      },
+      {
+        "params": {
+          "branching": 1
+        },
+        "metrics": {
+          "generations": 1,
+          "sweptBranches": 2
+        },
+        "totalMs": 4.6,
+        "engineLoadMs": 0.3,
+        "evalMs": 2.2,
+        "exportMs": 1.3,
+        "parseMs": 0.8,
+        "renderCpuSubmitMs": 32.6,
+        "renderGpuWaitTotalMs": 32.6,
+        "nodes": 3,
+        "triangles": 436,
+        "bytes": 10476,
+        "bounds": [
+          2.704996829179721,
+          4.108184588159725,
+          2.666205622356761
+        ]
+      },
+      {
+        "params": {
+          "branching": 3
+        },
+        "metrics": {
+          "generations": 3,
+          "sweptBranches": 14
+        },
+        "totalMs": 18.1,
+        "engineLoadMs": 0.7,
+        "evalMs": 10.2,
+        "exportMs": 6.6,
+        "parseMs": 2.7,
+        "renderCpuSubmitMs": 16.1,
+        "renderGpuWaitTotalMs": 16.2,
+        "nodes": 15,
+        "triangles": 2068,
+        "bytes": 45160,
+        "bounds": [
+          5.612967281651985,
+          5.665390465663007,
+          6.963069915771484
+        ]
+      },
+      {
+        "params": {
+          "branching": 5
+        },
+        "metrics": {
+          "generations": 5,
+          "sweptBranches": 62
+        },
+        "totalMs": 77,
+        "engineLoadMs": 2.6,
+        "evalMs": 46.3,
+        "exportMs": 27.5,
+        "parseMs": 7.1,
+        "renderCpuSubmitMs": 12.6,
+        "renderGpuWaitTotalMs": 12.6,
+        "nodes": 63,
+        "triangles": 8596,
+        "bytes": 267628,
+        "bounds": [
+          8.044055461883545,
+          6.634292647242546,
+          9.518567564587816
+        ]
+      },
+      {
+        "params": {
+          "branching": 1
+        },
+        "metrics": {
+          "generations": 1,
+          "sweptBranches": 2
+        },
+        "totalMs": 5.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 3.2,
+        "exportMs": 1.7,
+        "parseMs": 2.5,
+        "renderCpuSubmitMs": 18.3,
+        "renderGpuWaitTotalMs": 18.3,
+        "nodes": 3,
+        "triangles": 436,
+        "bytes": 10476,
+        "bounds": [
+          2.704996829179721,
+          4.108184588159725,
+          2.666205622356761
+        ]
+      },
+      {
+        "params": {
+          "branching": 3
+        },
+        "metrics": {
+          "generations": 3,
+          "sweptBranches": 14
+        },
+        "totalMs": 17.8,
+        "engineLoadMs": 0.9,
+        "evalMs": 11,
+        "exportMs": 5.1,
+        "parseMs": 1.1,
+        "renderCpuSubmitMs": 14.4,
+        "renderGpuWaitTotalMs": 14.4,
+        "nodes": 15,
+        "triangles": 2068,
+        "bytes": 45160,
+        "bounds": [
+          5.612967281651985,
+          5.665390465663007,
+          6.963069915771484
+        ]
+      },
+      {
+        "params": {
+          "branching": 5
+        },
+        "metrics": {
+          "generations": 5,
+          "sweptBranches": 62
+        },
+        "totalMs": 64.3,
+        "engineLoadMs": 3.7,
+        "evalMs": 39.2,
+        "exportMs": 20.8,
+        "parseMs": 4.7,
+        "renderCpuSubmitMs": 16.9,
+        "renderGpuWaitTotalMs": 16.9,
+        "nodes": 63,
+        "triangles": 8596,
+        "bytes": 267628,
+        "bounds": [
+          8.044055461883545,
+          6.634292647242546,
+          9.518567564587816
+        ]
+      },
+      {
+        "params": {
+          "branching": 1
+        },
+        "metrics": {
+          "generations": 1,
+          "sweptBranches": 2
+        },
+        "totalMs": 6.1,
+        "engineLoadMs": 0.1,
+        "evalMs": 4.2,
+        "exportMs": 1.4,
+        "parseMs": 3.8,
+        "renderCpuSubmitMs": 28.9,
+        "renderGpuWaitTotalMs": 29,
+        "nodes": 3,
+        "triangles": 436,
+        "bytes": 10476,
+        "bounds": [
+          2.704996829179721,
+          4.108184588159725,
+          2.666205622356761
+        ]
+      },
+      {
+        "params": {
+          "branching": 3
+        },
+        "metrics": {
+          "generations": 3,
+          "sweptBranches": 14
+        },
+        "totalMs": 12.8,
+        "engineLoadMs": 0.7,
+        "evalMs": 8.1,
+        "exportMs": 3.1,
+        "parseMs": 1.2,
+        "renderCpuSubmitMs": 24.1,
+        "renderGpuWaitTotalMs": 24.1,
+        "nodes": 15,
+        "triangles": 2068,
+        "bytes": 45160,
+        "bounds": [
+          5.612967281651985,
+          5.665390465663007,
+          6.963069915771484
+        ]
+      },
+      {
+        "params": {
+          "branching": 5
+        },
+        "metrics": {
+          "generations": 5,
+          "sweptBranches": 62
+        },
+        "totalMs": 88.7,
+        "engineLoadMs": 2.2,
+        "evalMs": 39,
+        "exportMs": 40.1,
+        "parseMs": 24.8,
+        "renderCpuSubmitMs": 35,
+        "renderGpuWaitTotalMs": 35.1,
+        "nodes": 63,
+        "triangles": 8596,
+        "bytes": 267628,
+        "bounds": [
+          8.044055461883545,
+          6.634292647242546,
+          9.518567564587816
+        ]
+      }
+    ]
+  },
+  "corners": {
+    "scaffold": [
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 11,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 3.0215
+        },
+        "totalMs": 93,
+        "engineLoadMs": 0.2,
+        "evalMs": 82.6,
+        "exportMs": 9.5,
+        "parseMs": 1.4,
+        "renderCpuSubmitMs": 51.8,
+        "renderGpuWaitTotalMs": 51.9,
+        "nodes": 1,
+        "triangles": 948,
+        "bytes": 28724,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 3,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 2,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 3,
+          "nominalPorosityPercent": 2.62879
+        },
+        "totalMs": 18.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 15.3,
+        "exportMs": 0.7,
+        "parseMs": 1.2,
+        "renderCpuSubmitMs": 40,
+        "renderGpuWaitTotalMs": 40,
+        "nodes": 1,
+        "triangles": 182,
+        "bytes": 6652,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 1.6
+        },
+        "metrics": {
+          "count": 24,
+          "poreDiameterMm": 1.6,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 6.59236
+        },
+        "totalMs": 340.6,
+        "engineLoadMs": 0.1,
+        "evalMs": 316.1,
+        "exportMs": 18,
+        "parseMs": 1.5,
+        "renderCpuSubmitMs": 26.3,
+        "renderGpuWaitTotalMs": 26.3,
+        "nodes": 1,
+        "triangles": 2036,
+        "bytes": 60168,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      },
+      {
+        "params": {
+          "porosity": 25,
+          "poreSize": 3.5
+        },
+        "metrics": {
+          "count": 19,
+          "poreDiameterMm": 3.5,
+          "targetPorosityPercent": 25,
+          "nominalPorosityPercent": 24.97351
+        },
+        "totalMs": 218.4,
+        "engineLoadMs": 0.2,
+        "evalMs": 206.6,
+        "exportMs": 9.2,
+        "parseMs": 1.1,
+        "renderCpuSubmitMs": 11.1,
+        "renderGpuWaitTotalMs": 11.1,
+        "nodes": 1,
+        "triangles": 1618,
+        "bytes": 48108,
+        "bounds": [
+          0.029999999329447746,
+          0.012000000104308128,
+          0.024000000208616257
+        ]
+      }
+    ],
+    "building": [
+      {
+        "params": {
+          "height": 1,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 10
+        },
+        "totalMs": 4.1,
+        "engineLoadMs": 0.4,
+        "evalMs": 1.9,
+        "exportMs": 0.7,
+        "parseMs": 2.3,
+        "renderCpuSubmitMs": 71.3,
+        "renderGpuWaitTotalMs": 71.3,
+        "nodes": 10,
+        "triangles": 120,
+        "bytes": 7160,
+        "bounds": [
+          5.800000190734863,
+          4.815000057220459,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 1,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 1,
+          "parts": 30
+        },
+        "totalMs": 10.2,
+        "engineLoadMs": 0.2,
+        "evalMs": 2.9,
+        "exportMs": 1.1,
+        "parseMs": 2.5,
+        "renderCpuSubmitMs": 42.1,
+        "renderGpuWaitTotalMs": 42.2,
+        "nodes": 30,
+        "triangles": 360,
+        "bytes": 10888,
+        "bounds": [
+          5.799999834798996,
+          4.869999991753048,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 0
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 18
+        },
+        "totalMs": 4.9,
+        "engineLoadMs": 0.1,
+        "evalMs": 1.6,
+        "exportMs": 0.6,
+        "parseMs": 2.4,
+        "renderCpuSubmitMs": 37.3,
+        "renderGpuWaitTotalMs": 37.3,
+        "nodes": 18,
+        "triangles": 216,
+        "bytes": 7896,
+        "bounds": [
+          5.800000190734863,
+          14.614999771118164,
+          4.75
+        ]
+      },
+      {
+        "params": {
+          "height": 5,
+          "complexity": 3
+        },
+        "metrics": {
+          "stories": 5,
+          "parts": 70
+        },
+        "totalMs": 21.1,
+        "engineLoadMs": 0.5,
+        "evalMs": 17.4,
+        "exportMs": 1.4,
+        "parseMs": 2.9,
+        "renderCpuSubmitMs": 28.8,
+        "renderGpuWaitTotalMs": 28.8,
+        "nodes": 70,
+        "triangles": 840,
+        "bytes": 17236,
+        "bounds": [
+          5.799999834798996,
+          14.669999467084281,
+          4.75
+        ]
+      }
+    ],
+    "gear": [
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 2.08333,
+          "teeth": 12
+        },
+        "totalMs": 16.7,
+        "engineLoadMs": 0.2,
+        "evalMs": 9.5,
+        "exportMs": 6.2,
+        "parseMs": 0.8,
+        "renderCpuSubmitMs": 41.9,
+        "renderGpuWaitTotalMs": 42,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24548,
+        "bounds": [
+          0.02916662022471428,
+          0.006000000052154064,
+          0.02916662022471428
+        ]
+      },
+      {
+        "params": {
+          "diameter": 25,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 25,
+          "moduleMm": 0.59524,
+          "teeth": 42
+        },
+        "totalMs": 35.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 28.9,
+        "exportMs": 6,
+        "parseMs": 2,
+        "renderCpuSubmitMs": 5.5,
+        "renderGpuWaitTotalMs": 5.6,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63436,
+        "bounds": [
+          0.026190560311079025,
+          0.006000000052154064,
+          0.02614593133330345
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 12
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 7.5,
+          "teeth": 12
+        },
+        "totalMs": 13.4,
+        "engineLoadMs": 0.1,
+        "evalMs": 8.8,
+        "exportMs": 2.6,
+        "parseMs": 2.2,
+        "renderCpuSubmitMs": 17.1,
+        "renderGpuWaitTotalMs": 17.1,
+        "nodes": 1,
+        "triangles": 704,
+        "bytes": 24548,
+        "bounds": [
+          0.10499999672174454,
+          0.006000000052154064,
+          0.10499999672174454
+        ]
+      },
+      {
+        "params": {
+          "diameter": 90,
+          "teeth": 42
+        },
+        "metrics": {
+          "pitchDiameterMm": 90,
+          "moduleMm": 2.14286,
+          "teeth": 42
+        },
+        "totalMs": 41.7,
+        "engineLoadMs": 0.1,
+        "evalMs": 28.4,
+        "exportMs": 8.4,
+        "parseMs": 3.8,
+        "renderCpuSubmitMs": 10.2,
+        "renderGpuWaitTotalMs": 10.2,
+        "nodes": 1,
+        "triangles": 1808,
+        "bytes": 63432,
+        "bounds": [
+          0.09428583830595016,
+          0.006000000052154064,
+          0.0941251814365387
+        ]
+      }
+    ],
+    "vascular": [
+      {
+        "params": {
+          "branching": 1
+        },
+        "metrics": {
+          "generations": 1,
+          "sweptBranches": 2
+        },
+        "totalMs": 4.9,
+        "engineLoadMs": 0.1,
+        "evalMs": 2.5,
+        "exportMs": 1.1,
+        "parseMs": 1.1,
+        "renderCpuSubmitMs": 43.4,
+        "renderGpuWaitTotalMs": 43.4,
+        "nodes": 3,
+        "triangles": 436,
+        "bytes": 10476,
+        "bounds": [
+          2.704996829179721,
+          4.108184588159725,
+          2.666205622356761
+        ]
+      },
+      {
+        "params": {
+          "branching": 5
+        },
+        "metrics": {
+          "generations": 5,
+          "sweptBranches": 62
+        },
+        "totalMs": 106.5,
+        "engineLoadMs": 5.4,
+        "evalMs": 74.7,
+        "exportMs": 25.8,
+        "parseMs": 13.6,
+        "renderCpuSubmitMs": 9.7,
+        "renderGpuWaitTotalMs": 9.7,
+        "nodes": 63,
+        "triangles": 8596,
+        "bytes": 267628,
+        "bounds": [
+          8.044055461883545,
+          6.634292647242546,
+          9.518567564587816
+        ]
+      }
+    ]
+  },
+  "frameMetrics": {
+    "scaffold": {
+      "frames": 35,
+      "medianMs": 16.7,
+      "p95Ms": 50
+    },
+    "building": {
+      "frames": 35,
+      "medianMs": 16.7,
+      "p95Ms": 83.3
+    },
+    "gear": {
+      "frames": 35,
+      "medianMs": 16.7,
+      "p95Ms": 66.7
+    },
+    "vascular": {
+      "frames": 35,
+      "medianMs": 16.7,
+      "p95Ms": 150
+    }
+  },
+  "machine": {
+    "platform": "linux",
+    "release": "6.18.64",
+    "arch": "x64",
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "logicalCpus": 9
+  }
+}

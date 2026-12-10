@@ -1,0 +1,268 @@
+{
+  "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.7339.0 Safari/537.36",
+  "three": "180",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "metrics": [
+    {
+      "stem": "game/staff",
+      "meshes": 24,
+      "groups": 6,
+      "uvMeshNodes": 19,
+      "uniqueGeometries": 18,
+      "materials": 8,
+      "transmissiveMaterials": [],
+      "renderCalls": 24,
+      "renderTriangles": 11736,
+      "localRenderMedianMs": 0.9000000000232831,
+      "loadMs": 29.5,
+      "boundsYUp": [
+        [
+          -0.1809999942779541,
+          0.019999999552965164,
+          -0.1953428089618683
+        ],
+        [
+          0.22378680109977722,
+          2.2980000972747803,
+          0.1953428089618683
+        ]
+      ]
+    },
+    {
+      "stem": "game/hammer",
+      "meshes": 33,
+      "groups": 6,
+      "uvMeshNodes": 15,
+      "uniqueGeometries": 16,
+      "materials": 10,
+      "transmissiveMaterials": [],
+      "renderCalls": 33,
+      "renderTriangles": 18904,
+      "localRenderMedianMs": 0.7999999999301508,
+      "loadMs": 19.099999999976717,
+      "boundsYUp": [
+        [
+          -0.4860000014305115,
+          0,
+          -0.23805001378059387
+        ],
+        [
+          0.4860000014305115,
+          1.4739999771118164,
+          0.23804999887943268
+        ]
+      ]
+    },
+    {
+      "stem": "game/workstation",
+      "meshes": 42,
+      "groups": 13,
+      "uvMeshNodes": 38,
+      "uniqueGeometries": 38,
+      "materials": 17,
+      "transmissiveMaterials": [
+        "glass"
+      ],
+      "renderCalls": 80,
+      "renderTriangles": 16128,
+      "localRenderMedianMs": 68,
+      "loadMs": 53.59999999997672,
+      "boundsYUp": [
+        [
+          -1.1200000047683716,
+          -0.004999999888241291,
+          -0.4950000047683716
+        ],
+        [
+          1.1200000047683716,
+          1.6139798164367676,
+          0.4959999918937683
+        ]
+      ]
+    },
+    {
+      "stem": "game/gothic-arch",
+      "meshes": 38,
+      "groups": 9,
+      "uvMeshNodes": 34,
+      "uniqueGeometries": 34,
+      "materials": 5,
+      "transmissiveMaterials": [],
+      "renderCalls": 38,
+      "renderTriangles": 4288,
+      "localRenderMedianMs": 11.099999999976717,
+      "loadMs": 203.59999999997672,
+      "boundsYUp": [
+        [
+          -1.7569999694824219,
+          0,
+          -0.45500001311302185
+        ],
+        [
+          1.7569999694824219,
+          4.440000057220459,
+          0.5080000162124634
+        ]
+      ]
+    },
+    {
+      "stem": "game/apothecary",
+      "meshes": 258,
+      "groups": 19,
+      "uvMeshNodes": 252,
+      "uniqueGeometries": 91,
+      "materials": 15,
+      "transmissiveMaterials": [],
+      "renderCalls": 258,
+      "renderTriangles": 6244,
+      "localRenderMedianMs": 14.699999999953434,
+      "loadMs": 274.30000000004657,
+      "boundsYUp": [
+        [
+          -2.9571757316589355,
+          0,
+          -2.502500057220459
+        ],
+        [
+          2.9571757316589355,
+          5.563499927520752,
+          2.9605000019073486
+        ]
+      ]
+    },
+    {
+      "stem": "game/apothecary-interior",
+      "meshes": 134,
+      "groups": 12,
+      "uvMeshNodes": 128,
+      "uniqueGeometries": 68,
+      "materials": 13,
+      "transmissiveMaterials": [],
+      "renderCalls": 134,
+      "renderTriangles": 4408,
+      "localRenderMedianMs": 8.599999999976717,
+      "loadMs": 273.80000000004657,
+      "boundsYUp": [
+        [
+          -2.805500030517578,
+          0,
+          -2.312999725341797
+        ],
+        [
+          2.805500030517578,
+          4.95359992980957,
+          2.9605000019073486
+        ]
+      ]
+    },
+    {
+      "stem": "architecture/river-market",
+      "meshes": 830,
+      "groups": 79,
+      "uvMeshNodes": 0,
+      "uniqueGeometries": 83,
+      "materials": 23,
+      "transmissiveMaterials": [],
+      "renderCalls": 830,
+      "renderTriangles": 23016,
+      "localRenderMedianMs": 89.30000000004657,
+      "loadMs": 566.2000000000698,
+      "boundsYUp": [
+        [
+          -15,
+          -0.7649999856948853,
+          -12
+        ],
+        [
+          15,
+          6.421386179194416,
+          12
+        ]
+      ]
+    },
+    {
+      "stem": "architecture/ridge-ward",
+      "meshes": 1064,
+      "groups": 88,
+      "uvMeshNodes": 0,
+      "uniqueGeometries": 105,
+      "materials": 21,
+      "transmissiveMaterials": [],
+      "renderCalls": 1064,
+      "renderTriangles": 23364,
+      "localRenderMedianMs": 10.399999999906868,
+      "loadMs": 76.59999999997672,
+      "boundsYUp": [
+        [
+          -14.5,
+          -0.7649999856948853,
+          -11.5
+        ],
+        [
+          14.5,
+          7.131454765796661,
+          11.5
+        ]
+      ]
+    },
+    {
+      "stem": "architecture/abbey-close",
+      "meshes": 813,
+      "groups": 73,
+      "uvMeshNodes": 0,
+      "uniqueGeometries": 80,
+      "materials": 17,
+      "transmissiveMaterials": [],
+      "renderCalls": 813,
+      "renderTriangles": 21760,
+      "localRenderMedianMs": 4.400000000023283,
+      "loadMs": 75.29999999993015,
+      "boundsYUp": [
+        [
+          -15.5,
+          -0.7649999856948853,
+          -12
+        ],
+        [
+          15.5,
+          6.847696423530579,
+          12
+        ]
+      ]
+    }
+  ],
+  "collision": [
+    {
+      "stem": "apothecary",
+      "proxyNodes": 7,
+      "centerRouteColliders": [],
+      "sideControlColliders": [
+        "front_wing_2"
+      ],
+      "firstVisualCenterRayHit": {
+        "name": "Apothecary_rear_wall",
+        "distance": 5.980000019073486
+      },
+      "roofGroup": {
+        "parent": "Apothecary",
+        "pivot": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "stem": "gothic-arch",
+      "proxyNodes": 10,
+      "centerRouteColliders": [],
+      "sideControlColliders": [
+        "east_arch_0",
+        "east_pier"
+      ],
+      "firstVisualCenterRayHit": null,
+      "roofGroup": null
+    }
+  ],
+  "pageErrors": []
+}

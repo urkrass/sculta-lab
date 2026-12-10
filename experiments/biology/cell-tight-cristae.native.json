@@ -1,0 +1,1 @@
+{"error":"line 16: tube(): tube: the segment from (1.87046, -1.2746, 0.25) to (1.8723, -1.21789, 0.25) is too short for the miter joints at its ends, so the sweep self-intersects (lengthen it, soften the turn or shrink the cross-section)","ok":false}

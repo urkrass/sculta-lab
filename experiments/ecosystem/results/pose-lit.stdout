@@ -1,0 +1,13 @@
+OK [409.5ms cpu:fast] 800x680 hash=1b4da7c82d1f6137 strict=PASS
+cam: pos=(1.15,-1.32,1.06) fov=39 clear=1.58m clip=0 nan=0
+photo: Y_p05=0.09 p50=0.12 p95=0.72 | black=0.0% blown=0.0% stdev=0.21 | noise_p95=0.000 (100.0% conv)
+objs(8):
+  axle: uv=[0.46..0.54,0.29..0.45] fill=9x17% vis=69% border=0 dom=#b68e5e
+  base: uv=[0.20..0.80,0.39..0.80] fill=60x41% vis=37% border=0 dom=#6e7171
+  crown: uv=[0.46..0.54,0.25..0.31] fill=8x6% vis=58% border=0 dom=#edd2b5
+  fixed_dial: uv=[0.23..0.77,0.31..0.60] fill=54x29% vis=26% border=0 dom=#caa080
+  orb: uv=[0.47..0.50,0.24..0.27] fill=4x3% vis=6% border=0 dom=#eeb39c
+  pedestal: uv=[0.28..0.72,0.37..0.65] fill=44x28% vis=34% border=0 dom=#7c5d49
+  rotor_annulus: uv=[0.27..0.73,0.28..0.52] fill=46x24% vis=12% border=0 dom=#dcb78c
+  rotor_pointer: uv=[0.48..0.53,0.39..0.44] fill=4x5% vis=7% border=0 dom=#8fb8c0
+lights(3): warm_key=45% cool_rim=34% env=21% (shadow_cov=15%)

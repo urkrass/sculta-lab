@@ -1,0 +1,8 @@
+{
+  "mask": "Render alpha > 127",
+  "silhouette_iou": {
+    "arch": 0.9988979172503969,
+    "gear": 0.9968464542098064,
+    "scaffold": 1.0
+  }
+}

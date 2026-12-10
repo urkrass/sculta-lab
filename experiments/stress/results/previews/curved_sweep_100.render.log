@@ -1,0 +1,4 @@
+OK [14.32ms] parts=1
+- spring: V=2000 F=1982 WT=ok NM=0 B=0 g=0 vol=2.340 bbox=[-2.39,-2.87,-0.12]..[2.41,2.90,9.04] size=[4.80,5.77,9.16]
+  tags: cap_end(1) cap_start(1) sweep(1980)
+diff: +spring (vol=2.340)

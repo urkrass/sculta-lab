@@ -1,0 +1,21 @@
+{
+  "native_binary": null,
+  "manifest_http": 200,
+  "docs_http": 200,
+  "docs_describe_private_repository": true,
+  "public_github_repository_http": 404,
+  "remote_mcp_tools_http": 200,
+  "remote_mcp_tool_names": [
+    "list_engines",
+    "get_engine_docs",
+    "build_mcp_config",
+    "get_agent_setup",
+    "eval_sculta",
+    "eval_clipen"
+  ],
+  "version": "v0.1.0",
+  "advertised_license": "MIT OR Apache-2.0",
+  "advertised_source_url": "https://github.com/wrong-nebula/sculta/blob/main/examples/goal-planner/README.md#rootcause-environments",
+  "public_wasm_url": null,
+  "public_package_name": null
+}

@@ -1,0 +1,5 @@
+OK [1239.37ms] parts=1
+- plate: V=3865 F=8686 WT=ok NM=0 B=0 g=240 vol=780.450 bbox=[-10.00,-10.00,-1.00]..[10.00,10.00,1.00] size=[20.00,20.00,2.00]
+  tags: back(2) bottom(2418) front(2) left(2) right(2) side(3840) top(2420)
+diff: +plate (vol=780.450)
+query: section(plate, z=0.000): loops=241 area=390.2250 perim=256.3405 xy=[-10.000,-10.000]..[10.000,10.000] size=[20.000,20.000]

@@ -1,0 +1,3 @@
+profile = [(0.21*cos(2*pi*i/20),0.13*sin(2*pi*i/20)) for i in range(20)]
+rail = [(2.2*cos(0.20*i),2.7*sin(0.20*i),0.09*i+0.27*sin(0.51*i)) for i in range(100)]
+spring = sweep(profile,rail,scale_end=0.45,twist=160)

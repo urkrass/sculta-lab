@@ -1,0 +1,1 @@
+ERR: line 1: invariant violation on 'zero': empty result: no geometry is left (for cut/intersect the tool contains the part, the operands do not overlap, or what remains is thinner than the boolean tolerance) (auto-rolled back)

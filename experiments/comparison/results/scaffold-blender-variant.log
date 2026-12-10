@@ -1,0 +1,10 @@
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+19:51:31 | INFO: Starting glTF 2.0 export
+19:51:31 | INFO: Extracting primitive: Porous block
+19:51:31 | INFO: Primitives created: 1
+19:51:31 | INFO: Finished glTF 2.0 export in 0.01174306869506836 s
+
+BENCHMARK model_ms=345.339 model_and_export_ms=907.629
+Blender 4.3.2
+
+Blender quit

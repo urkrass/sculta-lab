@@ -1,0 +1,69 @@
+{
+  "cli": "forma 0.4.6",
+  "draw_triangles": {
+    "max": 4840,
+    "median": 3088.0,
+    "min": 1656,
+    "p95": 4456
+  },
+  "engine_ms": {
+    "max": 130.037282,
+    "median": 20.525647499999998,
+    "min": 9.886954999999999,
+    "p95": 61.698715
+  },
+  "execution": "Serial fresh native process per asset. Strict full-scene eval and GLB export timed together. Separate 320/1024 px render excluded. Python setup and GLB byte inspection excluded.",
+  "failure_rate": 0.0,
+  "failures": [],
+  "glb_bytes": {
+    "max": 107320,
+    "median": 82966.0,
+    "min": 60248,
+    "p95": 105924
+  },
+  "mesh_nodes": {
+    "max": 207,
+    "median": 167.0,
+    "min": 73,
+    "p95": 203
+  },
+  "nonmanifold_edges": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "p95": 0
+  },
+  "open_edges": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "p95": 0
+  },
+  "peak_rss_kib": {
+    "max": 33048,
+    "median": 33048.0,
+    "min": 33048,
+    "p95": 33048
+  },
+  "platform": {
+    "cpu": "x86_64",
+    "os_visible_cpus": 9,
+    "python": "3.12.16",
+    "system": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "seeds": 100,
+  "sum_wall_ms": 4090.825,
+  "unique_meshes": {
+    "max": 29,
+    "median": 26.0,
+    "min": 23,
+    "p95": 29
+  },
+  "unique_shape_signatures": 100,
+  "wall_ms": {
+    "max": 189.066,
+    "median": 33.263000000000005,
+    "min": 15.637,
+    "p95": 87.792
+  }
+}

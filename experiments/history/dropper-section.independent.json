@@ -1,0 +1,110 @@
+{
+  "meshes": 3,
+  "material_extensions": [],
+  "materials": [
+    {
+      "name": "vessel section",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.07828832417726517,
+          0.4479884207248688,
+          0.36724650859832764,
+          1.0
+        ],
+        "metallicFactor": 0.11999999731779099,
+        "roughnessFactor": 0.33000001311302185
+      }
+    },
+    {
+      "name": "rubber section",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.19599415361881256,
+          0.06372380256652832,
+          0.0363064743578434,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.5899999737739563
+      }
+    },
+    {
+      "name": "capillary section",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7874123454093933,
+          0.5704815983772278,
+          0.17064493894577026,
+          1.0
+        ],
+        "metallicFactor": 0.07999999821186066,
+        "roughnessFactor": 0.3799999952316284
+      }
+    }
+  ],
+  "parts": {
+    "flask": {
+      "triangles": 4214,
+      "welded_vertices": 2109,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 4383.4828027,
+      "bounds_mm": [
+        [
+          -23.7,
+          -0.0,
+          0.0
+        ],
+        [
+          23.7,
+          23.7,
+          50.15
+        ]
+      ]
+    },
+    "nipple": {
+      "triangles": 2442,
+      "welded_vertices": 1223,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 412.7668517,
+      "bounds_mm": [
+        [
+          -5.05,
+          -0.0,
+          69.0
+        ],
+        [
+          5.05,
+          5.05,
+          99.4
+        ]
+      ]
+    },
+    "pipette": {
+      "triangles": 4896,
+      "welded_vertices": 2450,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflicts": 0,
+      "collapsed_triangles": 0,
+      "signed_volume_mm3": 401.1611936,
+      "bounds_mm": [
+        [
+          -6.02,
+          -0.0,
+          6.0
+        ],
+        [
+          6.02,
+          6.02,
+          71.55
+        ]
+      ]
+    }
+  }
+}

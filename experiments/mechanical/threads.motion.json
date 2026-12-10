@@ -1,0 +1,233 @@
+{
+  "pitch_mm": 1.0,
+  "samples": 25,
+  "clear_samples": 25,
+  "minimum_clearance_mm": 0.0607,
+  "rows": [
+    {
+      "angle_deg": 0,
+      "axial_shift_mm": 0.0,
+      "elapsed_ms": 86.6583,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0712,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0712 closest_a=[47.758,-14.903,1.216] closest_b=[47.757,-14.863,1.275]"
+    },
+    {
+      "angle_deg": 15,
+      "axial_shift_mm": 0.041666666666666664,
+      "elapsed_ms": 63.2807,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[48.078,-19.097,3.730] closest_b=[48.079,-19.137,3.775]"
+    },
+    {
+      "angle_deg": 30,
+      "axial_shift_mm": 0.08333333333333333,
+      "elapsed_ms": 92.3055,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-18.539,4.196] closest_b=[49.459,-18.566,4.150]"
+    },
+    {
+      "angle_deg": 45,
+      "axial_shift_mm": 0.125,
+      "elapsed_ms": 90.0166,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0631,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0631 closest_a=[48.813,-19.325,2.525] closest_b=[48.823,-19.360,2.576]"
+    },
+    {
+      "angle_deg": 60,
+      "axial_shift_mm": 0.16666666666666666,
+      "elapsed_ms": 95.1011,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-15.461,1.104] closest_b=[49.459,-15.434,1.150]"
+    },
+    {
+      "angle_deg": 75,
+      "axial_shift_mm": 0.20833333333333334,
+      "elapsed_ms": 122.1279,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[47.922,-19.097,4.070] closest_b=[47.921,-19.137,4.025]"
+    },
+    {
+      "angle_deg": 90,
+      "axial_shift_mm": 0.25,
+      "elapsed_ms": 80.4599,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0712,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0712 closest_a=[48.242,-14.903,1.584] closest_b=[48.243,-14.863,1.525]"
+    },
+    {
+      "angle_deg": 105,
+      "axial_shift_mm": 0.2916666666666667,
+      "elapsed_ms": 75.0873,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[48.078,-19.097,2.730] closest_b=[48.079,-19.137,2.775]"
+    },
+    {
+      "angle_deg": 120,
+      "axial_shift_mm": 0.3333333333333333,
+      "elapsed_ms": 61.0504,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-18.539,4.196] closest_b=[49.459,-18.566,4.150]"
+    },
+    {
+      "angle_deg": 135,
+      "axial_shift_mm": 0.375,
+      "elapsed_ms": 74.831,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0631,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0631 closest_a=[47.187,-14.675,4.025] closest_b=[47.177,-14.640,4.076]"
+    },
+    {
+      "angle_deg": 150,
+      "axial_shift_mm": 0.4166666666666667,
+      "elapsed_ms": 61.4083,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-15.461,1.104] closest_b=[49.459,-15.434,1.150]"
+    },
+    {
+      "angle_deg": 165,
+      "axial_shift_mm": 0.4583333333333333,
+      "elapsed_ms": 61.7122,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[47.922,-19.097,4.070] closest_b=[47.921,-19.137,4.025]"
+    },
+    {
+      "angle_deg": 180,
+      "axial_shift_mm": 0.5,
+      "elapsed_ms": 154.9947,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0712,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0712 closest_a=[47.758,-14.903,1.216] closest_b=[47.757,-14.863,1.275]"
+    },
+    {
+      "angle_deg": 195,
+      "axial_shift_mm": 0.5416666666666666,
+      "elapsed_ms": 56.2014,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[48.078,-19.097,1.730] closest_b=[48.079,-19.137,1.775]"
+    },
+    {
+      "angle_deg": 210,
+      "axial_shift_mm": 0.5833333333333334,
+      "elapsed_ms": 65.8162,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-18.539,2.196] closest_b=[49.459,-18.566,2.150]"
+    },
+    {
+      "angle_deg": 225,
+      "axial_shift_mm": 0.625,
+      "elapsed_ms": 81.0983,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0631,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0631 closest_a=[47.187,-14.675,4.025] closest_b=[47.177,-14.640,4.076]"
+    },
+    {
+      "angle_deg": 240,
+      "axial_shift_mm": 0.6666666666666666,
+      "elapsed_ms": 72.0019,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-15.461,3.104] closest_b=[49.459,-15.434,3.150]"
+    },
+    {
+      "angle_deg": 255,
+      "axial_shift_mm": 0.7083333333333334,
+      "elapsed_ms": 67.2158,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[47.922,-19.097,4.070] closest_b=[47.921,-19.137,4.025]"
+    },
+    {
+      "angle_deg": 270,
+      "axial_shift_mm": 0.75,
+      "elapsed_ms": 62.0912,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0712,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0712 closest_a=[47.758,-14.903,2.216] closest_b=[47.757,-14.863,2.275]"
+    },
+    {
+      "angle_deg": 285,
+      "axial_shift_mm": 0.7916666666666666,
+      "elapsed_ms": 59.4766,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[48.078,-19.097,1.730] closest_b=[48.079,-19.137,1.775]"
+    },
+    {
+      "angle_deg": 300,
+      "axial_shift_mm": 0.8333333333333334,
+      "elapsed_ms": 73.9864,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-18.539,3.196] closest_b=[49.459,-18.566,3.150]"
+    },
+    {
+      "angle_deg": 315,
+      "axial_shift_mm": 0.875,
+      "elapsed_ms": 71.1098,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0631,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0631 closest_a=[48.813,-19.325,2.525] closest_b=[48.823,-19.360,2.576]"
+    },
+    {
+      "angle_deg": 330,
+      "axial_shift_mm": 0.9166666666666666,
+      "elapsed_ms": 69.9873,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0618,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0618 closest_a=[49.428,-15.461,2.104] closest_b=[49.459,-15.434,2.150]"
+    },
+    {
+      "angle_deg": 345,
+      "axial_shift_mm": 0.9583333333333334,
+      "elapsed_ms": 66.7248,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0607,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0607 closest_a=[47.922,-19.097,4.070] closest_b=[47.921,-19.137,4.025]"
+    },
+    {
+      "angle_deg": 360,
+      "axial_shift_mm": 1.0,
+      "elapsed_ms": 62.9836,
+      "return_code": 0,
+      "relation": "CLEAR",
+      "clearance_mm": 0.0712,
+      "observation": "query: clearance(bolt, nut): CLEAR min_dist=0.0712 closest_a=[47.758,-14.903,2.216] closest_b=[47.757,-14.863,2.275]"
+    }
+  ]
+}

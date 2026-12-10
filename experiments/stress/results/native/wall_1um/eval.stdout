@@ -1,0 +1,1 @@
+{"error":"line 2: invariant violation on 'vessel': empty result: no geometry is left (for cut/intersect the tool contains the part, the operands do not overlap, or what remains is thinner than the boolean tolerance) (auto-rolled back)","ok":false}

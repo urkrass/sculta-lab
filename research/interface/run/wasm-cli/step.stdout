@@ -1,0 +1,8 @@
+OK [233.44ms] parts=2 unit=mm
+- base: V=106 F=216 WT=ok NM=0 B=0 g=2 vol=3472.380 bbox=[-21.00,-11.00,0.00]..[21.00,11.00,4.00] size=[42.00,22.00,4.00]
+  tags: back(2) bottom(55) front(4) left(2) right(2) side(96) top(55)
+- cap: V=128 F=128 WT=ok NM=0 B=0 g=1 vol=618.046 bbox=[-7.00,-7.00,4.00]..[7.00,7.00,10.00] size=[14.00,14.00,6.00]
+  tags: bore(32) bottom(32) side(32) top(32)
+diff: +base (vol=3472.380); +cap (vol=618.046)
+query: uv: charts=12 util=83.5% stretch=1.000 inv=0
+query: uv: charts=10 util=69.7% stretch=1.000 inv=0

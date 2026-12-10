@@ -1,0 +1,11 @@
+# apothecary compound box collision proxy. Units metres. Export separately from visible mesh.
+units("m")
+floor = box(5.56,4.46,0.156) | move(0,0,0.078) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+west_wall = box(0.17,4.3,3.5) | move(-2.615,0,1.75) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+east_wall = box(0.17,4.3,3.5) | move(2.615,0,1.75) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+rear_wall = box(5.06,0.17,3.5) | move(0,2.065,1.75) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+front_wing_0 = box(2.01,0.17,3.5) | move(-1.525,-2.065,1.75) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+front_wing_2 = box(2.01,0.17,3.5) | move(1.525,-2.065,1.75) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+entry_header = box(1.04,0.25,1.38) | move(0,-2.103,2.81) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+entry_step = box(1.34,0.39,0.08) | move(0,-2.34,0.048) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")
+counter = box(0.58,1.51,1.04) | move(-2.2,-0.13,0.64) | mat("limestone", color=(0.66,0.62,0.53), metallic=0.0, roughness=0.84) | group("ApothecaryCollision")

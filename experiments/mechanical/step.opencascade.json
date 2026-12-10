@@ -1,0 +1,369 @@
+{
+  "read_ok": true,
+  "roots": 1,
+  "transferred_roots": 1,
+  "assembly_valid": true,
+  "solids": 27,
+  "valid_solids": 27,
+  "surface_entities": {
+    "PLANE": 9567,
+    "CYLINDRICAL_SURFACE": 34,
+    "CONICAL_SURFACE": 40,
+    "SPHERICAL_SURFACE": 0,
+    "TOROIDAL_SURFACE": 0,
+    "B_SPLINE_SURFACE_WITH_KNOTS": 0
+  },
+  "records": [
+    {
+      "index": 1,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 18,
+      "volume_mm3": 31754.931882613,
+      "centroid_mm": [
+        19.0091958,
+        0.0,
+        -3.0058519
+      ]
+    },
+    {
+      "index": 2,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 15,
+      "volume_mm3": 199.846652359,
+      "centroid_mm": [
+        0.0,
+        0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 3,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 15,
+      "volume_mm3": 324.663195581,
+      "centroid_mm": [
+        -0.0,
+        0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 4,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 15,
+      "volume_mm3": 199.846652359,
+      "centroid_mm": [
+        32.5,
+        0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 5,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 15,
+      "volume_mm3": 324.663195581,
+      "centroid_mm": [
+        32.5,
+        0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 6,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 2688,
+      "volume_mm3": 155.432862791,
+      "centroid_mm": [
+        48.0067835,
+        -17.001239,
+        4.6944353
+      ]
+    },
+    {
+      "index": 7,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 6,
+      "volume_mm3": 1692.164690383,
+      "centroid_mm": [
+        -0.0,
+        -0.0,
+        3.4968295
+      ]
+    },
+    {
+      "index": 8,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 6,
+      "volume_mm3": 1692.164690383,
+      "centroid_mm": [
+        32.5,
+        -0.0,
+        3.4968295
+      ]
+    },
+    {
+      "index": 9,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 2188,
+      "volume_mm3": 196.430629615,
+      "centroid_mm": [
+        47.9936264,
+        -17.0,
+        2.65
+      ]
+    },
+    {
+      "index": 10,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 244,
+      "volume_mm3": 2283.175479978,
+      "centroid_mm": [
+        0.0054567,
+        0.0,
+        11.3
+      ]
+    },
+    {
+      "index": 11,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 5,
+      "volume_mm3": 331.6428636,
+      "centroid_mm": [
+        -0.0615757,
+        0.0,
+        7.2511987
+      ]
+    },
+    {
+      "index": 12,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 5,
+      "volume_mm3": 331.642863664,
+      "centroid_mm": [
+        32.4387208,
+        -0.0060355,
+        7.2511987
+      ]
+    },
+    {
+      "index": 13,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 394,
+      "volume_mm3": 5583.180940946,
+      "centroid_mm": [
+        32.5022207,
+        0.0002187,
+        11.3
+      ]
+    },
+    {
+      "index": 14,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372329,
+      "centroid_mm": [
+        4.85,
+        -0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 15,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372324,
+      "centroid_mm": [
+        3.0239255,
+        3.7918827,
+        5.9
+      ]
+    },
+    {
+      "index": 16,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372318,
+      "centroid_mm": [
+        -1.0792265,
+        4.7284004,
+        5.9
+      ]
+    },
+    {
+      "index": 17,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372315,
+      "centroid_mm": [
+        -4.369699,
+        2.1043361,
+        5.9
+      ]
+    },
+    {
+      "index": 18,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372315,
+      "centroid_mm": [
+        -4.369699,
+        -2.1043361,
+        5.9
+      ]
+    },
+    {
+      "index": 19,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372318,
+      "centroid_mm": [
+        -1.0792265,
+        -4.7284004,
+        5.9
+      ]
+    },
+    {
+      "index": 20,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372324,
+      "centroid_mm": [
+        3.0239255,
+        -3.7918827,
+        5.9
+      ]
+    },
+    {
+      "index": 21,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372329,
+      "centroid_mm": [
+        37.35,
+        -0.0,
+        5.9
+      ]
+    },
+    {
+      "index": 22,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372324,
+      "centroid_mm": [
+        35.5239255,
+        3.7918827,
+        5.9
+      ]
+    },
+    {
+      "index": 23,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372318,
+      "centroid_mm": [
+        31.4207735,
+        4.7284004,
+        5.9
+      ]
+    },
+    {
+      "index": 24,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372315,
+      "centroid_mm": [
+        28.130301,
+        2.1043361,
+        5.9
+      ]
+    },
+    {
+      "index": 25,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372315,
+      "centroid_mm": [
+        28.130301,
+        -2.1043361,
+        5.9
+      ]
+    },
+    {
+      "index": 26,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372318,
+      "centroid_mm": [
+        31.4207735,
+        -4.7284004,
+        5.9
+      ]
+    },
+    {
+      "index": 27,
+      "valid": true,
+      "closed_shells": 1,
+      "shell_count": 1,
+      "face_count": 288,
+      "volume_mm3": 2.244372324,
+      "centroid_mm": [
+        35.5239255,
+        -3.7918827,
+        5.9
+      ]
+    }
+  ]
+}

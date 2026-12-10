@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/79e925f4bae8/sculta-lab/experiments/comparison/blender_baseline.py", line 258, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/scratch/79e925f4bae8/sculta-lab/experiments/comparison/blender_baseline.py", line 241, in main
+    arch(args.variant or 2.40)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/79e925f4bae8/sculta-lab/experiments/comparison/blender_baseline.py", line 156, in arch
+    archivolt(f"{side_name} molding {index + 1}", [(x, y, z) for x, z in coords], 0.022 + 0.005 * index)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/79e925f4bae8/sculta-lab/experiments/comparison/blender_baseline.py", line 98, in archivolt
+    previous = Vector(centers[max(0, i - 1)])
+               ^^^^^^
+NameError: name 'Vector' is not defined
+
+Error: script failed, file: '/workspace/scratch/79e925f4bae8/sculta-lab/experiments/comparison/blender_baseline.py', exiting.
+Blender 4.3.2
+
+Blender quit

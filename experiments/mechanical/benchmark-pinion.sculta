@@ -1,0 +1,4 @@
+# Benchmark specification. Both engines produce the same 20-degree involute class.
+units("mm")
+pinion = gear(20, module=1.25, h=5, pressure_angle=20, bore=2.5)
+  | mat("pinion bronze", color=(0.82, 0.65, 0.36), metallic=0.78, roughness=0.25)

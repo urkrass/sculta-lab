@@ -1,0 +1,83 @@
+{
+  "sculta": {
+    "return_code": 0,
+    "wall_ms": 122.84
+  },
+  "sculta_environment": {
+    "return_code": 0,
+    "wall_ms": 17.79
+  },
+  "hullyeah": {
+    "return_code": 0,
+    "wall_ms": 590.0
+  },
+  "bonedry_strict_failure": {
+    "return_code": 2,
+    "wall_ms": 120.97
+  },
+  "bonedry_recovery": {
+    "return_code": 0,
+    "wall_ms": 32.27
+  },
+  "rigid_adapter": {
+    "wall_ms": 4.49,
+    "links": 8,
+    "samples_per_track": 61,
+    "duration_s": 2.5,
+    "hulls": {
+      "rotor_pointer": [
+        "UCX_rotor_pointer_01"
+      ],
+      "rotor_annulus": [
+        "UCX_rotor_annulus_01"
+      ],
+      "pedestal": [
+        "UCX_pedestal_01"
+      ],
+      "orb": [
+        "UCX_orb_01"
+      ],
+      "fixed_dial": [
+        "UCX_fixed_dial_01"
+      ],
+      "crown": [
+        "UCX_crown_01"
+      ],
+      "base": [
+        "UCX_base_01"
+      ],
+      "axle": [
+        "UCX_axle_01"
+      ]
+    },
+    "approximate_orb_endpoint_delta_m": 0.0016934336163103578,
+    "preserved_embedded_images": 3,
+    "animation_channels": 16
+  },
+  "pose-rest": {
+    "return_code": 0,
+    "wall_ms": 427.59,
+    "sha256": "fc57549bc443444c750a3f90a5f590f1547c4747d3fca6579822564edd537b00"
+  },
+  "pose-24": {
+    "return_code": 0,
+    "wall_ms": 779.1,
+    "sha256": "226e35e346b4b811637d251ee84650b3f44065f3cac0309da1386d8e4b8f6f8e"
+  },
+  "observatory": {
+    "return_code": 0,
+    "wall_ms": 319.84,
+    "sha256": "735149905b3660b987af003d1143a35f6b603cae2bdb7ceff67754b739868392"
+  },
+  "pose-lit": {
+    "return_code": 0,
+    "wall_ms": 531.26,
+    "sha256": "6996d5464f6d5b63644262c8c57199571a85771587682a36d0f6d2cacc51cbfd"
+  },
+  "observatory-lit": {
+    "return_code": 0,
+    "wall_ms": 626.34,
+    "sha256": "24ba46b8202936dd55e5e5dad9c759714877fd571d0608dae2b3831591995538"
+  },
+  "rootcause_binary": null
+}
