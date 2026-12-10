@@ -56,6 +56,7 @@ async function run() {
     });
     const take = async name => {
       if (process.env.SCULTA_QA_CAPTURE) {
+        await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
         await page.screenshot({ path: path.join(process.env.SCULTA_QA_CAPTURE, name) });
       }
     };

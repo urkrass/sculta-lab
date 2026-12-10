@@ -76,8 +76,8 @@ dialog h2 { margin-top: 0; }
 dialog pre { overflow: auto; font: .78rem/1.5 var(--mono); }
 .noscript { margin: 1rem; }
 @media (max-width: 810px) {
-  body { grid-template-columns: 1fr; }
-  .spine { position: relative; min-height: auto; padding: 1.25rem 1rem .85rem; }
+  body { grid-template-columns: minmax(0, 1fr); }
+  .spine { position: relative; min-height: auto; min-width: 0; padding: 1.25rem 1rem .85rem; }
   .wordmark { margin: 0 0 1rem; font-size: 2rem; }
   .wordmark br { display: none; }
   .wordmark br::after { content: ' '; }
@@ -93,4 +93,5 @@ dialog pre { overflow: auto; font: .78rem/1.5 var(--mono); }
   .repo-link { position: static; margin-top: .3rem; }
   .orbit-help { display: none; }
   .plates { grid-template-columns: 1fr; }
+  .specimen h1 { overflow-wrap: anywhere; }
 }
